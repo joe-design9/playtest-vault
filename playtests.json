@@ -1,6 +1,142 @@
 {
   "playtests": [
     {
+      "id": "intercepting-fist-playtest",
+      "title": "Intercepting Fist — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Fighting",
+        "Indie"
+      ],
+      "desc_de": "Over-the-top-Martial-Arts-Brawler von Icarus: Schmiede deinen eigenen Kampfstil, stelle dich den legendären Meistern jeder Schule und beanspruche ihre Techniken für dich. Der Steam-Playtest ist seit dem 29. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "An over-the-top martial arts brawler from Icarus: forge your own fighting style, face the legendary masters of each school and claim their techniques as your own. The Steam playtest opened on November 29, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/4578770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4578770/8fc9ef1b31457d49006fd3a4ed1dadbfe49fe42e/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "babel-rising-reborn-playtest",
+      "title": "Babel Rising Reborn — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "God Game",
+        "Strategy",
+        "Indie"
+      ],
+      "desc_de": "Götter-Spiel von Cosmic Oddity Studio: Die Menschheit will den Himmel erreichen – du bist Gott und sorgst dafür, dass sie es bereut. Entfessle die Elemente und bringe den Turm von Babel zum Einsturz. Das Unreal-Engine-5-Remake des Kult-God-Games erscheint im Q2 2027; der Steam-Playtest ist seit dem 29. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "A god game from Cosmic Oddity Studio: humanity wants to reach the heavens — you're God, and you make them regret it. Unleash the elements and bring the Tower of Babel crashing down. The Unreal Engine 5 remake of a cult god game arrives in Q2 2027; the Steam playtest opened on November 29, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/5140400/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140400/8fd30c239bdd2dd8d1554ef2106a235aaaf6e6d1/header.jpg",
+      "accent": "#F59E0B"
+    },
+    {
+      "id": "yet-another-reality-show-playtest",
+      "title": "Yet Another Reality Show — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Tactical",
+        "Indie"
+      ],
+      "desc_de": "Rundenbasiertes CRPG mit Reality-TV-Twist von Royal Squirrel Studios: Erkunde eine Fantasy-Welt, baue deine Party aus schrulligen Begleitern auf, besiege Feinde in taktischen Kämpfen und überstehe das berühmte Bachelorette-Turnier der Region. Der Steam-Playtest ist seit dem 29. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "A turn-based CRPG with a reality television twist from Royal Squirrel Studios: explore a fantasy world, build your party alongside wacky companions, vanquish enemies in tactical combat and outlast the region's famous Bachelorette Tournament. The Steam playtest opened on November 29, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/4538170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4538170/1d58b0eabf68b41009112f1ffeea04dcee431b32/header.jpg",
+      "accent": "#EC4899"
+    },
+    {
+      "id": "pirate-survivors-playtest",
+      "title": "Pirate Survivors — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Roguelite",
+        "Action",
+        "Bullet Heaven"
+      ],
+      "desc_de": "Bewegungsfokussierter Bullet-Heaven-Roguelite von NightShiftGames: Deine Skelett-Crew kämpft gegen Horden von Seemonstern – stapel Synergien ohne Limit, schalte neue Schiffe und Kapitäne frei und fordere die Sea Legends heraus, während die Tiefen immer gefährlicher werden. Der Steam-Playtest ist seit dem 28. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "A movement-focused bullet-heaven roguelite from NightShiftGames: your skeletal crew battles hordes of sea monsters — stack synergies without limit, unlock new ships and captains, and challenge the Sea Legends as the depths grow ever more dangerous. The Steam playtest opened on November 28, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/3278170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3278170/4171f8fa6a4bf6d0f52f58d47fd3ba0ee0b0594c/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "eightfold-depths-playtest",
+      "title": "Eightfold Depth's — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Roguelike",
+        "Action",
+        "Pixel Art"
+      ],
+      "desc_de": "Pixel-Art-Roguelike von Enchanta: Schnelle Top-Down-Kämpfe durch acht sterbende Reiche – die Tiefe lernt, wie du spielst, und antwortet darauf. Jeder Run schreibt sein eigenes Kapitel, bis deine Glut erlischt. Release 2027; der Steam-Playtest ist seit dem 28. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "A pixel-art roguelike from Enchanta: fast top-down fights through eight dying realms — the deep learns how you play and answers to it. Every run writes its own novel, chapter by chapter, until your ember fades out. Release in 2027; the Steam playtest opened on November 28, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/5650830/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650830/592a1d606422223c65eb1ff743f94b9e85c1059f/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "base-boomers-playtest",
+      "title": "Base Boomers — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "FPS",
+        "Destruction"
+      ],
+      "desc_de": "Chaotischer physikbasierter Zerstörungs-FPS für bis zu 4 Spieler von Bad Mungos Studio: Feuere Kanonen, sprenge Löcher in feindliche Mauern und sieh zu, wie ganze Basen einstürzen – Ressourcen sammeln, Basis bauen und verteidigen, Free-for-all oder im Team. Die letzte Basis gewinnt. Release 2027; der Steam-Playtest ist seit dem 28. November 2026 offen – Zugang auf der Store-Seite anfordern.",
+      "desc_en": "A chaotic physics-based destruction FPS for up to 4 players from Bad Mungos Studio: fire cannons, blast holes through enemy walls and watch entire bases collapse — gather resources, build and defend your base, free-for-all or in teams. The last base standing wins. Release in 2027; the Steam playtest opened on November 28, 2026 — request access on the store page.",
+      "url": "https://store.steampowered.com/app/4661800/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661800/8db1c65fe86e913eb6429cbaf0b9776f4eed0ad2/header.jpg",
+      "accent": "#EAB308"
+    },
+    {
+      "id": "terradune-reclamation-playtest",
+      "title": "Terradune: Reclamation — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Pixel Art",
+        "Indie"
+      ],
+      "desc_de": "Top-Down-Pixel-Action-RPG von SvanDark: Terradune ist niedergebrannt – als Ritter durchquerst du Sumpf, Wald, Mine und gefrorene Küste allein, schickst Holz, Nahrung und Menschen nach Hause und siehst das Dorf wieder aufblühen. Mit Schwertkampf, Ability Tree und überarbeitetem Character Mastery. Release am 5. März 2027; der offene Playtest ist seit dem 28. November 2026 sofort spielbar.",
+      "desc_en": "A top-down pixel-art action RPG from SvanDark: Terradune burned — as the Knight, cross marsh, forest, mine and frozen shore alone, send timber, food and people home, and see the village rise again. With sword combat, an Ability Tree and reforged Character Mastery. Release on March 5, 2027; the open playtest has been instantly playable since November 28, 2026.",
+      "url": "https://store.steampowered.com/app/5375750/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375750/00e57177a1ded24b6e1b1e0de5eb6e0d97a24ed5/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "seikyu-lets-go-playtest",
+      "title": "Seikyu Let's Go! — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Co-op",
+        "Driving"
+      ],
+      "desc_de": "Cozy-Fahr-Abenteuer von ACE Entertainment: Bis zu 4 Spieler fahren gemeinsam online, erkunden und verirren sich zusammen – mit Up-to-4-Player-Online-Koop. Die Anmeldung zum privaten Playtest ist offen, der Zugang wird in Wellen über den Discord vergeben. Release im Q4 2026.",
+      "desc_en": "A cozy driving adventure from ACE Entertainment: up to 4 players drive, explore and get lost together in online co-op. Sign-ups for the private playtest are open, with access handed out in waves via the game's Discord. Release in Q4 2026.",
+      "url": "https://store.steampowered.com/app/4928080/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928080/0d315b9826af378e6d4e3c6866e9c7aae0e0fdaa/header.jpg",
+      "accent": "#38BDF8"
+    },
+    {
       "id": "the-holdouts-playtest",
       "title": "The Holdouts — Playtest",
       "platform": "FirstLook",
@@ -239,17 +375,17 @@
     },
     {
       "id": "beautiful-light-playtest",
-      "title": "Beautiful Light — Playtest (26.–28. Nov.)",
+      "title": "Beautiful Light — Playtest (26.–28. Dez.)",
       "platform": "FirstLook",
       "status": "Signups open",
-      "deadline": "2026-11-28T22:00:00Z",
+      "deadline": null,
       "tags": [
         "Extraction",
         "Horror",
         "Shooter"
       ],
-      "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Der neue Playtest läuft vom 26. November (19:00 Uhr MEZ) bis 28. November 2026 (23:00 Uhr MEZ), rund 2.000 neue Einladungen werden über FirstLook vergeben.",
-      "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. The new playtest runs from November 26 (7 PM CET) to November 28, 2026 (11 PM CET), with around 2,000 fresh invites handed out via FirstLook.",
+      "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Die November-Runde (26.–28. Nov.) ist vorbei; ein neuer kostenloser geschlossener Playtest läuft vom 26. bis 28. Dezember 2026, die Anmeldung dafür ist über FirstLook offen. Der Early Access wurde auf Q3 2027 verschoben.",
+      "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. The November round (Nov 26–28) has ended; a new free closed playtest runs December 26–28, 2026, with sign-ups open via FirstLook. Early Access has been delayed to Q3 2027.",
       "url": "https://beautiful-light.firstlook.gg",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313230/d6c1ffdbbe474c7828365e472481b00e5f239ecd/header.jpg",
       "accent": "#0F766E"
@@ -2966,5 +3102,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-11-28T08:40:43Z"
+  "updated": "2026-11-29T08:42:11Z"
 }
