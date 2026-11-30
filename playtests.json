@@ -1,6 +1,192 @@
 {
   "playtests": [
     {
+      "id": "tower-defense-program-the-fight-playtest",
+      "title": "Tower.defense(): Program The Fight — Playtest (29. Nov.–10. Dez.)",
+      "platform": "FirstLook",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Tower Defense",
+        "Strategy",
+        "Indie"
+      ],
+      "desc_de": "Tower-Defense von SofiaStudio auf FirstLook (player.gg): Programmiere den Kampf – die Testrunde läuft vom 29. November bis 10. Dezember 2026 und ist jetzt live. Anmeldung über die FirstLook-Seite.",
+      "desc_en": "A tower defense game from SofiaStudio on FirstLook (player.gg): program the fight — the test round runs November 29 to December 10, 2026 and is live now. Sign up via the FirstLook page.",
+      "url": "https://player.gg/explore/games/428945-tower-defense-program-the-fight",
+      "image": null,
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "harbor-playtest",
+      "title": "Harbor — Playtest (3.–6. Dez.)",
+      "platform": "FirstLook",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Indie",
+        "Adventure"
+      ],
+      "desc_de": "Neuer Playtest auf FirstLook (player.gg): Harbor von Castilva Games und Wandering Wizard – die Testrunde läuft vom 3. bis 6. Dezember 2026. Anmeldung über die FirstLook-Seite.",
+      "desc_en": "A new playtest on FirstLook (player.gg): Harbor by Castilva Games and Wandering Wizard — the test round runs December 3–6, 2026. Sign up via the FirstLook page.",
+      "url": "https://player.gg/explore/games/431447-harbor",
+      "image": null,
+      "accent": "#2563EB"
+    },
+    {
+      "id": "stillmarch-playtest",
+      "title": "Stillmarch — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "MMO",
+        "RPG",
+        "Sandbox"
+      ],
+      "desc_de": "Dunkles mittelalterliches Sandbox-MMO: Auf einem Kontinent, den das Imperium vor tausend Jahren verlassen hat, landest du mit der Rückkehr in Häfen, die deine Vorfahren flohen. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A dark medieval sandbox MMO set on a continent the empire abandoned a thousand years ago — you arrive as part of The Return, landing in ports your ancestors fled. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5418270/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418270/36b66cfbd4cc070b2e1a84c68dcf1e16d73c602c/header.jpg",
+      "accent": "#57534E"
+    },
+    {
+      "id": "just-another-gambler-playtest",
+      "title": "Just Another Gambler — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Co-op",
+        "Casino"
+      ],
+      "desc_de": "Koop-Spiel um Risiko und Betrug im Casino: Zwei Teams treten an – Gambler, die das Casino ausrauben wollen, ohne erwischt zu werden, und Hunter, die das verhindern. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A co-op game built around risk, deception and catching cheaters, set in a casino: two teams face off — Gamblers trying to rob the casino without being caught, and Hunters trying to stop them. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5491830/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491830/a89709109c5a95ed9c8484d45a1b48b132e32986/header.jpg",
+      "accent": "#A855F7"
+    },
+    {
+      "id": "deep-panic-playtest",
+      "title": "Deep Panic — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Horror",
+        "Co-op",
+        "Adventure"
+      ],
+      "desc_de": "Online-Koop-Horror in einer prozeduralen Unterwasserwelt: Allein oder zu viert erkundest du versunkene Welten, plünderst ihre Schätze und überlebst, was sie bewacht. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "An online co-op horror game set in a procedural underwater world: go solo or with up to four players, explore submerged worlds, scavenge their treasures and survive whatever guards them. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/3473920/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473920/48c93076d12ee1b6eb1e1aa764352443ca60be07/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "omnigun-playtest",
+      "title": "OmniGun — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "FPS",
+        "Action",
+        "Indie"
+      ],
+      "desc_de": "Physikgetriebener FPS: Deine Waffe feuert einfach alles als Munition – kämpfe dich durch prozedural generierte Etagen, jeder Run bringt neue Herausforderungen. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A physics-driven FPS built around a weapon that can fire anything as ammo — fight through procedurally generated floors, with each run presenting its own challenges. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4454630/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4454630/baeac215466fbe7fd180e642ee920515b4b23e93/header.jpg",
+      "accent": "#F59E0B"
+    },
+    {
+      "id": "times-of-survival-playtest",
+      "title": "Times of Survival — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Co-op",
+        "Action"
+      ],
+      "desc_de": "Koop-Survival-Spiel: In jedem Run entscheidest du, ob du tiefer plünderst, Leben rettest oder es rechtzeitig zurück zur Basis schaffst – jede Rettung erweitert deine Basis. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A co-op survival game: each run comes down to a choice — scavenge deeper, save lives, or make it back to base alive, and every rescue expands your base. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/2999040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999040/50672ed2a6c80aa476713d43ad5b9f7da0bdf12b/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "chess-army-playtest",
+      "title": "Chess Army — Multiplayer Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Multiplayer",
+        "Chess"
+      ],
+      "desc_de": "Schach trifft Strategie: Der Multiplayer-Playtest von CHESS ARMY ist seit dem 23. November 2026 offen – baue deine Armee und fordere andere Kommandanten auf der Leiter heraus. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Chess meets strategy: the CHESS ARMY multiplayer playtest opened on November 23, 2026 — build your army and take on other commanders on the ladder. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4971900/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4971900/005928e149a193c61b7c71204ba066349c70170c/header.jpg",
+      "accent": "#B45309"
+    },
+    {
+      "id": "chosen-by-odin-playtest",
+      "title": "Chosen by Odin — Alpha 1",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Roguelite",
+        "Norse"
+      ],
+      "desc_de": "Nordisches Action-Roguelite: Alpha 1 startete am 5. November 2026 mit 5.000 Spielern – Anmeldungen für die Alpha und spätere Playtests laufen weiter. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A Norse action roguelite: Alpha 1 started on November 5, 2026 with 5,000 players — sign-ups for the alpha and later playtests remain open. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/1120230/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/62d1580d82db0080b3e18447b035f564990879e6/header.jpg",
+      "accent": "#3B82F6"
+    },
+    {
+      "id": "ctrl-u-testing-facility-playtest",
+      "title": "CTRL-U: Testing Facility — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Parkour",
+        "FPS"
+      ],
+      "desc_de": "Schneller Parkour-FPS von Stone Shelter: Steuere den Prototyp des K-Series-Androiden durch immer härtere Teststrecken – jede Sekunde zählt. Der Playtest ist seit dem 21. November 2026 live, Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A fast-paced parkour FPS from Stone Shelter: fine-tune the K-Series Auxiliary Android prototype through increasingly challenging test courses — every second counts. The playtest went live on November 21, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4758850/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758850/e014643f76dbe736cd11478382fa55edc99fc8b8/header.jpg",
+      "accent": "#22D3EE"
+    },
+    {
+      "id": "dark-machine-the-game-playtest",
+      "title": "DARK MACHINE THE GAME — Technical Beta Test",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": "2026-12-25T03:00:00Z",
+      "tags": [
+        "Mecha",
+        "Shooter",
+        "Multiplayer"
+      ],
+      "desc_de": "Mecha-Action-Shooter von DARK MACHINE PROJECT und LIONA Interactive: Im 7v7-Modus „Terminal Siege“ kämpfst du mit transformierbaren Maschinen um die gegnerische Basis. Die Technical Beta läuft vom 18. bis 25. Dezember 2026 – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A mecha action shooter from DARK MACHINE PROJECT and LIONA Interactive: in the 7v7 mode \"Terminal Siege\" you fight with transforming machines to destroy the opposing base. The Technical Beta runs December 18–25, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4406410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406410/d419a4d2c8f0c2a0326334eed353614eaa300894/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
       "id": "intercepting-fist-playtest",
       "title": "Intercepting Fist — Playtest",
       "platform": "Steam",
@@ -1394,7 +1580,7 @@
       "id": "hunger-open-beta",
       "title": "HUNGER — Open Beta",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Ended",
       "deadline": "2026-11-29T23:59:00Z",
       "tags": [
         "Extraction",
@@ -3102,5 +3288,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-11-29T08:42:11Z"
+  "updated": "2026-11-30T09:21:15Z"
 }
