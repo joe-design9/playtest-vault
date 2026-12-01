@@ -1,6 +1,176 @@
 {
   "playtests": [
     {
+      "id": "beastopia-raiders-playtest",
+      "title": "BEASTOPIA: RAIDERS — Playtest (4.–6. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": "2026-12-06T06:00:00Z",
+      "tags": [
+        "Extraction",
+        "PvPvE",
+        "Indie"
+      ],
+      "desc_de": "2D-PvPvE-Extraction-Shooter von OFFMOON: Tiere haben nach der Apokalypse die Ruinen übernommen – loote, kämpfe und entkomme lebend. Der kostenlose Playtest läuft vom 4. bis 6. Dezember 2026 (Global-Server täglich 00:00–06:00 UTC), mit zwei neuen Karten. Zugang auf der Steam-Seite anfordern – wird automatisch genehmigt.",
+      "desc_en": "A 2D PvPvE extraction shooter from OFFMOON: after the apocalypse, animals inherited the ruins — loot, fight and escape alive. The free playtest runs December 4–6, 2026 (global servers daily 00:00–06:00 UTC) with two new maps. Request access on the Steam page — auto-approved.",
+      "url": "https://store.steampowered.com/app/4867740/BEASTOPIA_RAIDERS/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867740/596f65173b3daeb2b9a542037fa07c594c0e0469/header_alt_assets_0.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "no-rest-for-the-wicked-open-beta",
+      "title": "No Rest for the Wicked — Open Beta (17. Dez.–4. Jan.)",
+      "platform": "Steam",
+      "status": "Coming soon",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Co-op",
+        "Souls-like"
+      ],
+      "desc_de": "Moon Studios öffnet die Open Beta zum neuen Klassensystem: 24 Klassen mit je eigenem Waffentyp und 384 Traits, die das Attributsystem der 1.0-Version ersetzen. Die Beta läuft vom 17. Dezember 2026 bis 4. Januar 2027 – Details folgen kurz vor Start.",
+      "desc_en": "Moon Studios opens the open beta for the new class system: 24 weapon-defined classes and 384 traits replacing the attribute system of the 1.0 update. The beta runs December 17, 2026 to January 4, 2027 — details to follow closer to launch.",
+      "url": "https://store.steampowered.com/app/1371980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg",
+      "accent": "#6D28D9"
+    },
+    {
+      "id": "mechborn-playtest",
+      "title": "MECHBORN — Playtest",
+      "platform": "FirstLook",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Deckbuilding",
+        "Strategy",
+        "Mecha"
+      ],
+      "desc_de": "Deckbuilding neu gedacht: Das Conveyor-Belt-System ersetzt jede gespielte Karte sofort – plane voraus, kette Piloten-Fähigkeiten und schmiede Mech-Piloten-Synergien für verheerende Angriffskombos. Der Playtest läuft jetzt auf FirstLook (player.gg), Anmeldung über die Warteliste.",
+      "desc_en": "Deckbuilding reimagined: the Conveyor Belt system replaces every card the moment it's played — think ahead, chain pilot abilities and forge mech-pilot synergies for devastating attack combos. The playtest is live now on FirstLook (player.gg); join via the waitlist.",
+      "url": "https://player.gg/explore/games/384809-mechborn/playtest",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531220/1fb3412b45ca52f216f70804caac7693465ae540/header.jpg",
+      "accent": "#F59E0B"
+    },
+    {
+      "id": "firefly-trials-playtest",
+      "title": "Firefly Trials — Early Alpha Playtest",
+      "platform": "FirstLook",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Boss Rush",
+        "Action"
+      ],
+      "desc_de": "3-Spieler-Koop-Boss-Rush im Stil von Endgame-MMO-Raids: 5-Minuten-Kämpfe direkt gegen mythische Bestien – keine Trash-Mobs, keine Dungeons. Die Early Alpha läuft in 2-Stunden-Zeitslots; Anmeldung über FirstLook (Prioritätszugang) oder „Zugang anfordern“ auf Steam.",
+      "desc_en": "A 3-player co-op boss rush inspired by end-game MMO raiding: 5-minute battles straight into fights against mythological beasts — no trash mobs, no dungeon clearing. The early alpha runs in 2-hour timeslots; sign up via FirstLook (priority access) or 'Request Access' on Steam.",
+      "url": "https://player.gg/explore/games/3140970.steam-fireflytrials",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3140970/f1a13f0ee67428e4cfe6a52205773392c3594965/header.jpg",
+      "accent": "#FBBF24"
+    },
+    {
+      "id": "deep-rescue-playtest",
+      "title": "Deep Rescue — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Exploration"
+      ],
+      "desc_de": "Steuere ein kleines Rettungs-U-Boot durch einen dunklen, leuchtenden Ozean: Sammle Glühfisch-Schwärme, überliste Wilderer und weiche dem Gloam aus. Release geplant für März 2027 – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Pilot a small rescue sub through a dark, glowing ocean: gather glowfish schools, outwit poachers and dodge the Gloam. Planned release March 2027 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5568700/Deep_Rescue/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568700/8129c1d4ce98fdb219428f039da0c08c3da4809e/header.jpg",
+      "accent": "#0891B2"
+    },
+    {
+      "id": "tales-of-tirunia-playtest",
+      "title": "Tales Of Tirunia — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Roguelike",
+        "Turn-Based"
+      ],
+      "desc_de": "Armeen aufbauendes Strategie-Roguelike mit rundenbasierten Kämpfen: Überliste den Feind und seine Einheiten schließen sich dir an – führe eine von drei Fraktionen über eine korrumpierte Insel. Der Playtest ist live mit Sofortzugang.",
+      "desc_en": "An army-building strategy roguelike with turn-based battles — outplay the enemy and their units join your side; lead one of three factions across a corrupted island. The playtest is live with instant access.",
+      "url": "https://store.steampowered.com/app/3304590/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3304590/86dc5c60b67903db166950cf1170b9e742304411/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "rootworks-playtest",
+      "title": "Rootworks — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Factory",
+        "Cozy"
+      ],
+      "desc_de": "Gemütliches Koop-Fabrikspiel: Grabe dich mit bis zu drei Freunden durch einen ganzen Planeten, meißle Tunnel, halte Flutwasser zurück, baue und automatisiere Fabriken – und koche und kümmere dich danach um Tiere in deiner Hütte. Der Playtest ist live mit Sofortzugang.",
+      "desc_en": "A cozy co-op factory game: dig through an entire planet with up to three friends, carve tunnels, hold back flooding water, build and automate factories — then cook and care for animals at your cabin. The playtest is live with instant access.",
+      "url": "https://store.steampowered.com/app/5647010/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647010/282c693793e70a521100404576032d0bfbd6a106/header.jpg",
+      "accent": "#84CC16"
+    },
+    {
+      "id": "moving-castle-playtest",
+      "title": "Moving Castle — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Building",
+        "Post-Apocalyptic"
+      ],
+      "desc_de": "Baue eine fahrende Burg oder eine riesige mobile Stadt und erkunde eine postapokalyptische Welt – sammle, grabe, kämpfe, baue Feldfrüchte an und lebe mit deinen Bewohnern an Bord. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Build a moving castle or a vast mobile city and explore a post-apocalyptic world — gather, mine, fight, grow crops and live aboard with your residents. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/1031000/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1031000/ade6d383e539e50834889212f2af680de6669c7e/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "street-hockey-27-playtest",
+      "title": "Street Hockey '27 — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Sports",
+        "Arcade",
+        "Multiplayer"
+      ],
+      "desc_de": "Schnelles Arcade-Hockey im Stil der 90er-/2000er-Sportspiele: harte Checks, Schlagschüsse und Dribblings – erstelle Spieler und Team und spiele online. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Fast-paced arcade hockey inspired by 90s/2000s sports games — huge hits, slap shots and dekes; create a player and team and play online. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5060330/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060330/9ee084280e40192c75205df0266c1f538b78b9f7/header.jpg",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "battleground-cleaner-simulator-playtest",
+      "title": "Battleground Cleaner Simulator — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Medieval",
+        "Indie"
+      ],
+      "desc_de": "Mittelalterliche Putz-Simulation: Schrubbe Blut, schleppe Leichen und räume nach Schlachten auf – Helden kämpfen, du machst sauber. Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A medieval cleaning sim: scrub blood, haul corpses and clean up after battles — heroes fight, you clean up. Request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5527820/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527820/032bbf6bb4c16b188d0a164dd1fa5f602c060d97/header.jpg",
+      "accent": "#991B1B"
+    },
+    {
       "id": "tower-defense-program-the-fight-playtest",
       "title": "Tower.defense(): Program The Fight — Playtest (29. Nov.–10. Dez.)",
       "platform": "FirstLook",
@@ -377,7 +547,7 @@
       "id": "synchro-playtest",
       "title": "Synchro — Open Playtest",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": "2026-11-30T19:00:00Z",
       "tags": [
         "RPG",
@@ -2192,15 +2362,15 @@
       "id": "final-third",
       "title": "Final Third",
       "platform": "FirstLook",
-      "status": "Signups open",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "Sports",
         "Football",
         "PvP"
       ],
-      "desc_de": "Fußball ohne Drehbuch: Physik-basiertes PvP-Fußballspiel bis 4 gegen 4, ohne vorgefertigte Animationen. Playtest-Anmeldung über player.gg.",
-      "desc_en": "Football, unscripted: a physics-driven PvP football game up to 4v4 with no canned animations deciding the goal. Playtest sign-ups via player.gg.",
+      "desc_de": "Fußball ohne Drehbuch: Physik-basiertes PvP-Fußballspiel bis 4 gegen 4, ohne vorgefertigte Animationen. Der Playtest ist beendet – danke an alle Tester.",
+      "desc_en": "Football, unscripted: a physics-driven PvP football game up to 4v4 with no canned animations deciding the goal. The playtest has concluded — thank you to all testers.",
       "url": "https://player.gg/playtests",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3994040/51b05f081e33d6e68275c1dde313407c23045443/header.jpg?t=1793595772",
       "accent": "#34D399"
@@ -2919,7 +3089,7 @@
       "id": "wolcen-2-closed-alpha-2",
       "title": "Wolcen 2 — Closed Alpha 2",
       "platform": "PC",
-      "status": "Signups open",
+      "status": "Ended",
       "deadline": "2026-11-30T22:59:00Z",
       "tags": [
         "ARPG",
@@ -2969,7 +3139,7 @@
       "id": "azalea-playtest",
       "title": "Azalea — Playtester Recruitment",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "RTS",
@@ -3139,15 +3309,15 @@
       "id": "cinder-city-alpha-playtest",
       "title": "CINDER CITY — Alpha Playtest",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Ended",
       "deadline": "2026-12-01T07:59:00Z",
       "tags": [
         "Shooter",
         "Open World",
         "Sci-Fi"
       ],
-      "desc_de": "Alpha-Playtest von NCs (NCSOFT) kinoreifem Open-World-Third-Person-Shooter im zerstörten Seoul der nahen Zukunft (BigFire Games): Anmeldung vom 12. bis 30. November 2026 (PST), Test läuft vom 4. bis 6. Dezember 2026 (PST) auf PC/Steam. Ab 18 Jahren, unter NDA. Spieler in Deutschland, USA, Kanada, UK und Frankreich melden sich über FirstLook an, Spieler in Südkorea, Taiwan und Japan direkt über Steam.",
-      "desc_en": "Alpha playtest for NC's (NCSOFT) cinematic open-world third-person shooter set in a fallen near-future Seoul (BigFire Games): sign-ups run November 12–30, 2026 (PST), with the test itself on December 4–6, 2026 (PST) on PC/Steam. Ages 18+, under NDA. Players in Germany, the US, Canada, the UK and France sign up via FirstLook, while players in South Korea, Taiwan and Japan sign up directly via Steam.",
+      "desc_de": "Alpha-Playtest von NCs (NCSOFT) kinoreifem Open-World-Third-Person-Shooter im zerstörten Seoul der nahen Zukunft (BigFire Games): Die Anmeldung ist seit dem 30. November 2026 (PST) geschlossen – der Test selbst läuft vom 4. bis 6. Dezember 2026 (PST) für ausgewählte Spieler auf PC/Steam. Ab 18 Jahren, unter NDA.",
+      "desc_en": "Alpha playtest for NC's (NCSOFT) cinematic open-world third-person shooter set in a fallen near-future Seoul (BigFire Games): sign-ups closed on November 30, 2026 (PST) — the test itself runs December 4–6, 2026 (PST) for selected players on PC/Steam. Ages 18+, under NDA.",
       "url": "https://store.steampowered.com/app/4651830/CINDER_CITY/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651830/0890d231798f7b24a48c10372187beed241af7f2/header.jpg",
       "accent": "#E85D26"
@@ -3288,5 +3458,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-11-30T09:21:15Z"
+  "updated": "2026-12-01T08:39:53Z"
 }
