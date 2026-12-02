@@ -1,6 +1,74 @@
 {
   "playtests": [
     {
+      "id": "wpca-closed-alpha",
+      "title": "WPCA: World Phasebound Control Authority — Closed Alpha (16.–22. Dez.)",
+      "platform": "PC",
+      "status": "Signups open",
+      "deadline": "2026-12-22T12:00:00Z",
+      "tags": [
+        "Co-op",
+        "Action",
+        "Anomaly"
+      ],
+      "url": "https://wpca.dev",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg",
+      "accent": "#B91C1C",
+      "desc_de": "Kooperatives Anomalie-Jagd-Actionspiel von 5minlab (KRAFTON): Als Agenten der WPCA spürt ihr übernatürliche Anomalien auf und bekämpft sie – solo oder zu dritt im Koop. Die Closed Alpha läuft vom 16. bis 22. Dezember 2026 auf PS5 und PC (Steam); Anmeldung auf der offiziellen Website, Anmeldeschluss 13. Dezember, Keys per Verlosung am 15. Dezember. Release 2028 geplant.",
+      "desc_en": "Co-op anomaly-hunting action from 5minlab (KRAFTON): as WPCA agents you track down and fight supernatural anomalies — solo or in three-player co-op. The closed alpha runs December 16–22, 2026 on PS5 and PC (Steam); sign up on the official website, registration closes December 13, keys drawn on December 15. Full release planned for 2028."
+    },
+    {
+      "id": "systemic-war-playtest",
+      "title": "Systemic War — Public Multiplayer Playtest (10.–17. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "RTS",
+        "Multiplayer"
+      ],
+      "url": "https://store.steampowered.com/app/3270430/Systemic_War/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3270430/b98a675cbef8884cafcbde2e82b4625ad723162e/header.jpg",
+      "accent": "#6B7280",
+      "desc_de": "Moderne Grand-Strategy von Play of Battle (2008–2025): Führt eine Nation mit Makroökonomie, Diplomatie und hybrider Kriegsführung – der erste öffentliche Multiplayer-Playtest läuft vom 10. bis 17. Dezember 2026 mit 1v1-Echtzeitgefechten, sechs Nationen, zehn Armee-Decks und drei Schlachtfeldern. Zugang auf der Steam-Seite anfordern – wird automatisch genehmigt.",
+      "desc_en": "Modern grand strategy from Play of Battle (2008–2025): lead a nation with a macroeconomic model, diplomacy and hybrid warfare — the first public multiplayer playtest runs December 10–17, 2026 with 1v1 real-time battles, six nations, ten army decks and three battlefields. Request access on the Steam page — auto-approved."
+    },
+    {
+      "id": "hordeguard-winds-of-the-north-playtest-2",
+      "title": "Hordeguard: Winds of the North — Playtest #2 (1. Dez.–3. Jan.)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Tower Defense",
+        "Action",
+        "Co-op"
+      ],
+      "url": "https://store.steampowered.com/app/3618000/Hordeguard_Winds_of_the_North/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618000/5886c66def78b1bbd1abdb200cdc8d65a9e493bb/header_alt_assets_1.jpg",
+      "accent": "#5E7994",
+      "desc_de": "Wikinger-Action-Tower-Defense von Black Deer Games (Daedalic): Verteidigt euer Dorf gegen Raids, erkundet die Umgebung und baut eure Helden mit neuen passiven Fähigkeiten aus – solo oder im lokalen Split-Screen-Koop. Der zweite öffentliche Playtest ist seit dem 1. Dezember 2026 live und läuft bis 3. Januar 2027, mit Enemy Raids, Wellen-Fortsetzung und 15 Sprachen. Zugang auf der Steam-Seite anfordern – bisherige Anmeldungen bleiben gültig.",
+      "desc_en": "Viking action tower defense from Black Deer Games (Daedalic): defend your village against raids, explore the surroundings and build up your heroes with new passive abilities — solo or in local split-screen co-op. The second public playtest has been live since December 1, 2026 and runs until January 3, 2027, with enemy raids, wave resumption and 15 languages. Request access on the Steam page — existing sign-ups stay valid."
+    },
+    {
+      "id": "four-loop-closed-beta-2",
+      "title": "4:LOOP — Closed Beta 2 (ab 10. Dez.)",
+      "platform": "PC",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Shooter",
+        "Roguelite"
+      ],
+      "url": "https://play4loop.badrobotgames.com/signup/closed-beta2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355360/3b7bb97ea9a71b0dce82ee64c25d0c5e1a28df9a/header.jpg",
+      "accent": "#14B8A6",
+      "desc_de": "Vier-Spieler-Koop-Shooter von Bad Robot Games (Regie: Mike Booth, Left 4 Dead): Kämpft gegen eine Alien-Invasion, die Menschen in Kristalle verwandelt – jeder gescheiterte Run lehrt euch dazu. Die zweite Closed Beta startet am 10. Dezember 2026 auf PS5 und PC (Steam, mit Cross-Play); Anmeldung weltweit offen, Einladungen in Wellen, ab 18 Jahren, unter NDA. Kein PS Plus nötig.",
+      "desc_en": "Four-player co-op shooter from Bad Robot Games (directed by Mike Booth, Left 4 Dead): fight an alien invasion turning humanity to crystal — every failed run teaches you something. The second closed beta starts December 10, 2026 on PS5 and PC (Steam, with cross-play); sign-ups open worldwide, invites in waves, ages 18+, under NDA. No PS Plus required."
+    },
+    {
       "id": "beastopia-raiders-playtest",
       "title": "BEASTOPIA: RAIDERS — Playtest (4.–6. Dez.)",
       "platform": "Steam",
@@ -3154,17 +3222,17 @@
     },
     {
       "id": "steam-next-fest",
-      "title": "Steam Next Fest",
+      "title": "Steam Next Fest — June 2027 Edition",
       "platform": "Steam",
       "status": "Coming soon",
-      "deadline": "2027-03-01T18:00:00Z",
+      "deadline": "2027-06-21T17:00:00Z",
       "tags": [
         "Demos",
         "Festival",
         "Free"
       ],
-      "desc_de": "Valves wiederkehrendes Demo-Festival: Hunderte kostenlose Demos kommender Spiele sind pro Ausgabe eine Woche lang live. Die nächste Ausgabe läuft bestätigt vom 22. Februar bis 1. März 2027.",
-      "desc_en": "Valve's recurring demo festival: hundreds of free demos for upcoming games go live for one week per edition. The next edition is confirmed for February 22 to March 1, 2027.",
+      "desc_de": "Valves wiederkehrendes Demo-Festival: Hunderte kostenlose Demos kommender Spiele sind pro Ausgabe eine Woche lang live. Die Februar-Ausgabe 2027 wurde von Valve am 30. November 2026 abgesagt – die nächste Ausgabe läuft vom 14. bis 21. Juni 2027.",
+      "desc_en": "Valve's recurring demo festival: hundreds of free demos for upcoming games go live for one week per edition. The February 2027 edition was cancelled by Valve on November 30, 2026 — the next edition runs June 14–21, 2027.",
       "url": "https://store.steampowered.com/sale/nextfest",
       "image": null,
       "accent": "#A855F7"
@@ -3307,10 +3375,10 @@
     },
     {
       "id": "cinder-city-alpha-playtest",
-      "title": "CINDER CITY — Alpha Playtest",
+      "title": "CINDER CITY — Closed Alpha Test II (4.–6. Dez.)",
       "platform": "Steam",
-      "status": "Ended",
-      "deadline": "2026-12-01T07:59:00Z",
+      "status": "Coming soon",
+      "deadline": "2026-12-07T02:00:00Z",
       "tags": [
         "Shooter",
         "Open World",
@@ -3458,5 +3526,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-01T08:39:53Z"
+  "updated": "2026-12-02T08:40:33Z"
 }
