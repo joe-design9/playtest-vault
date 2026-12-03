@@ -1,6 +1,176 @@
 {
   "playtests": [
     {
+      "id": "occam-97-playtest",
+      "title": "OCCAM '97 — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Strategy",
+        "Anomaly"
+      ],
+      "desc_de": "Dispatcher-Dienst bei Lock On Games: Protokolliert Begegnungen mit Anomalien und koordiniert deren Eindämmung – nehmt Anrufe entgegen, prüft Berichte und überwacht eure Agenten und Reaktionszeiten. Der Playtest ist seit dem 3. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Dispatcher duty from Lock On Games: log encounters with anomalies and coordinate their containment — take calls, review reports and monitor your agents and response times. The playtest opened December 3, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5152010/OCCAM_97/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152010/adaaa0e4ddd35a968813b2f7e2c3077a7e131085/header.jpg",
+      "accent": "#0E7490"
+    },
+    {
+      "id": "intercept-course-playtest",
+      "title": "Intercept Course — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Auto Battler",
+        "Space"
+      ],
+      "desc_de": "Taktischer Space-Auto-Battler von Hero Concept: Kommandiert ein Raumschiff, das in einem Zeitriss gefangen ist, und jagt einen Tech-Dieb – rekrutiert eine Crew, überlebt mit knappen Ressourcen und modifiziert euer Schiff. Der Playtest ist seit dem 2. Dezember 2026 offen; Release 2027 geplant.",
+      "desc_en": "A tactical space auto battler from Hero Concept: command a starship caught in a temporal rift while chasing a tech thief — recruit a crew, survive on limited resources and modify your ship. The playtest opened December 2, 2026; release planned for 2027.",
+      "url": "https://store.steampowered.com/app/4554320/Intercept_Course/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4554320/4aab7e69468794bf6362d0b4f791d476ed469c22/header.jpg",
+      "accent": "#6366F1"
+    },
+    {
+      "id": "suck-it-dry-playtest",
+      "title": "Suck It Dry! with Your Friends — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Social Deduction",
+        "Co-op",
+        "Party"
+      ],
+      "desc_de": "Chaotisches Koop-Partyspiel von BlackTea Games: Euer Boss will den Ozean leer haben – schöpft, schleppt und sabotiert euch mit bis zu 16 Freunden durch einen unmöglichen Job, doch einer von euch arbeitet heimlich für NEPTUN Resorts und will, dass das Meer voll bleibt. Der Playtest ist seit dem 3. Dezember 2026 live mit Sofortzugang; Release am 8. April 2027.",
+      "desc_en": "A chaotic co-op party game from BlackTea Games: your boss wants the ocean empty — scoop, schlep and sabotage your way through an impossible job with up to 16 friends, but one of you secretly works for NEPTUN Resorts and wants the sea to stay full. The playtest has been live with instant access since December 3, 2026; release on April 8, 2027.",
+      "url": "https://store.steampowered.com/app/5582870/Suck_It_Dry_with_Your_Friends/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582870/c1377f666b054ddd2dd18d38a7ddea211f0b1847/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "arcfactory-playtest",
+      "title": "Arcfactory — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Automation",
+        "Strategy",
+        "Sci-Fi"
+      ],
+      "desc_de": "Fabrikautomation trifft Megastruktur: Erkundet eine uralte Raumstation auf der Suche nach einem vergrabenen Stern, baut automatisierte Fabriken und verteidigt euch gegen eine lebendige, sich neu ausrichtende Station. Der Playtest von SadMofrog ist seit dem 3. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Factory automation meets megastructure: explore an ancient space station in search of a buried star, build automated factories and defend against a living, realigning station. The playtest from SadMofrog opened December 3, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5032740/Arcfactory/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032740/3a76d00732b8443079efa7ce45084a4b1a9c0c59/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "neoverse-2-playtest",
+      "title": "NEOVERSE 2: Companion Star — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Deckbuilding",
+        "Roguelike",
+        "RPG"
+      ],
+      "desc_de": "Stilvoller Roguelike-Deckbuilder von Tinogames: Zwei Helden kämpfen als einer – verwebt Cross-Kombos, pariert, um die Linie zu halten, und entfesselt Unison-Finisher, während ihr durch ein kollabierendes Multiversum segelt. Der Playtest ist seit dem 3. Dezember 2026 offen; der volle Release folgt am 15. Dezember 2026.",
+      "desc_en": "A stylish roguelike deckbuilder from Tinogames: two heroes fight as one — weave cross-combos, parry to hold the line and unleash Unison finishers as you sail a collapsing multiverse. The playtest opened December 3, 2026; full release follows on December 15, 2026.",
+      "url": "https://store.steampowered.com/app/5219010/NEOVERSE_2_Companion_Star/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/251d49906160b5edaf90137fadf90a26a8663950/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "totality-online-playtest",
+      "title": "Totality Online — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "MMO",
+        "Space",
+        "Sandbox"
+      ],
+      "desc_de": "Space-Sandbox-MMO von Stefan Uhlenberg: Alle Spieler teilen sich eine Galaxie auf einem Server – baut Asteroiden ab, baut Schiffe, transportiert Fracht, handelt mit anderen Spielern, erkundet versteckte Orte und kämpft gegen Piraten. Der Playtest ist seit dem 3. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A space sandbox MMO from Stefan Uhlenberg: all players share one galaxy on one server — mine asteroids, build ships, haul cargo, trade with other players, explore hidden sites and fight pirates. The playtest opened December 3, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4154650/Totality_Online/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154650/475ad5f998a0f5f86a28e7d59796b0dbc45082db/header.jpg",
+      "accent": "#1E40AF"
+    },
+    {
+      "id": "everforge-legacy-playtest",
+      "title": "Everforge Legacy — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Fantasy",
+        "Single-player"
+      ],
+      "desc_de": "Single-Player-Action-RPG von Work Game Design, inspiriert von Final Fantasy XI: Sechs Jobs, Waffenfertigkeiten, Skillchains, Elementtage und Named Hunts – neu aufgebaut für einen Helden mit bis zu zwei Trusts und drei Origin-Storys durch ein komplettes Kapitel 1. Der Playtest ist seit dem 3. Dezember 2026 live mit Sofortzugang; Release im März 2027.",
+      "desc_en": "A single-player action RPG from Work Game Design inspired by Final Fantasy XI: six Jobs, weapon skills, skillchains, elemental days and Named hunts, rebuilt for one hero with up to two Trusts and three origin stories through a complete Chapter 1. The playtest has been live with instant access since December 3, 2026; release in March 2027.",
+      "url": "https://store.steampowered.com/app/3455120/Everforge_Legacy/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455120/f0bdfb79da7a513be240ab6ca1a51ce587d395f4/header.jpg",
+      "accent": "#92400E"
+    },
+    {
+      "id": "silver-lake-national-park-playtest",
+      "title": "Silver Lake National Park — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Supernatural",
+        "Cozy"
+      ],
+      "desc_de": "Gemütliches Supernatural-Abenteuer von Unnatural Freaks: Ranger Logan hält im Silver Lake National Park die Wege frei und die Lagerfeuer warm – und die übernatürliche Gemeinschaft verborgen. Er ist ein Werbär, der längst gelernt hat, nicht gegen das zu kämpfen, was er ist. Der Playtest ist seit dem 3. Dezember 2026 offen; Release 2027 geplant.",
+      "desc_en": "A cozy supernatural adventure from Unnatural Freaks: Ranger Logan keeps the trails clear and the campfires warm in Silver Lake National Park — and the supernatural community hidden. He's a werebear who long ago learned not to fight what he is. The playtest opened December 3, 2026; release planned for 2027.",
+      "url": "https://store.steampowered.com/app/4182280/Silver_Lake_National_Park/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182280/79496362c10bb0dc1c51dafe3f999e71ffcbe4bb/header.jpg",
+      "accent": "#166534"
+    },
+    {
+      "id": "rootknot-playtest",
+      "title": "Rootknot — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Deckbuilding",
+        "Roguelike",
+        "Strategy"
+      ],
+      "desc_de": "Deckbuilding-Roguelite von Daring Deevs: Fordert eure Reaktionszeit heraus und bekämpft mysteriöse Kreaturen – nicht mit Schwertern, sondern mit Jonglierkünsten in einem frischen Kampfmechanik-Mix. Rettet eure Auftrittstruppe und spielt zur lang erwarteten Hochzeit des Königs. Der Playtest ist seit dem 3. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A deckbuilding roguelite from Daring Deevs: challenge your reaction time and fight mysterious creatures — not with swords, but with juggling skills in a fresh combat mechanic. Rescue your performance troupe and perform at the long-awaited king's wedding. The playtest opened December 3, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4564690/Rootknot/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4564690/1071421ebe1d8673b92cada0af4bd34548bde9b1/header.jpg",
+      "accent": "#BE123C"
+    },
+    {
+      "id": "wizards-in-the-sewer-playtest",
+      "title": "Wizards In The Sewer — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "FPS",
+        "Roguelike",
+        "Co-op"
+      ],
+      "desc_de": "FPS-Magie-Mix-Roguelite von Pat Naoum Games: Kämpft solo oder im Koop gegen Zauberer und Kreaturen in prozedural generierten Abwasserkanälen, Wäldern und dystopischen Zukünften – alles von Hand mit echter Farbe und Papier gemalt. Sammelt Samen für euren Garten und züchtet Power-ups für den nächsten Run. Der Playtest ist seit dem 3. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "An FPS magic-mixing roguelite from Pat Naoum Games: fight wizards and creatures solo or in co-op through procedurally generated sewers, forests and dystopian futures — all hand-painted with real paint and paper. Collect seeds for your garden and grow power-ups for your next run. The playtest opened December 3, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5142550/Wizards_In_The_Sewer/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142550/253615fc775f3986978d6cef4c1be82d474a4cad/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
       "id": "wpca-closed-alpha",
       "title": "WPCA: World Phasebound Control Authority — Closed Alpha (16.–22. Dez.)",
       "platform": "PC",
@@ -3526,5 +3696,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-02T08:40:33Z"
+  "updated": "2026-12-03T08:40:09Z"
 }
