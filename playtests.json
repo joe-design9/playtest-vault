@@ -1,6 +1,124 @@
 {
   "playtests": [
     {
+      "id": "vector-front-playtest",
+      "title": "Vector Front — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Space",
+        "Multiplayer"
+      ],
+      "desc_de": "Weltraum-Action von NORREX Games: Steuere einen anpassbaren Jäger in riesigen Flottengefechten, zerlege feindliche Schiffe Stück für Stück und führe Angriffe auf Kriegsschiffe an. Der Playtest ist seit dem 4. Dezember 2026 offen – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Space action from NORREX Games: pilot a customizable starfighter into massive fleet battles, tear enemy ships apart piece by piece, and lead assaults on warships. The playtest opened on December 4, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5304000/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304000/6b9b6c185b7614335972a91584842167d921ece8/header.jpg",
+      "accent": "#38BDF8"
+    },
+    {
+      "id": "kyrie-playtest",
+      "title": "Kyrie — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Parkour",
+        "Roguelite"
+      ],
+      "desc_de": "First-Person-Parkour-Roguelite von Nelio: Sprinte, slide, wall-kicke und pariere dich durch prozedural generierte Welten, entkomme dem, was dich jagt, und besiege den Boss jeder Welt – solo oder im Online-Koop. Der Playtest ist seit dem 3. Dezember 2026 offen – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A first-person parkour roguelite from Nelio, built for speed: sprint, slide, wall-kick and parry through procedurally generated worlds, outrun what hunts you, and beat each world's boss — solo or in online co-op. The playtest opened on December 3, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5615730/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615730/c7b8d1bbe9c6b6a188e2029ba244fb4234abcf60/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "the-circle-of-the-time-playtest",
+      "title": "The circle of the time — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Roguelike",
+        "Dark Fantasy"
+      ],
+      "desc_de": "Dark-Fantasy-Roguelike von White Cougar: Wähle eine von vier Masken, die verschiedene Götter verkörpern, passe Attribute und Fähigkeiten an und kombiniere Waffen und Magie in einer mittelalterlichen Welt im Kreislauf der Zerstörung. Der Playtest ist seit dem 1. Dezember 2026 offen – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A dark fantasy roguelike from White Cougar: choose one of four masks representing different Gods, customize your attributes and abilities, and combine weapons and magic in a medieval world trapped in a cycle of destruction. The playtest opened on December 1, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5203220/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203220/6e85c8e300f4556f2938635f2f57699196b3997d/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "die-fighter-playtest",
+      "title": "Die Fighter — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Roguelike",
+        "Sci-Fi"
+      ],
+      "desc_de": "Sci-Fi-Würfel-Roguelike von Drew G: Jeder Würfel, den du ausgibst, geht an deinen Gegner – baue eine Maschine aus über 80 Kacheln, die aus einem Wurf eine Kettenreaktion macht, und kämpfe dich eine Flotte hinauf, die vor einem schwarzen Loch flieht. Der Playtest ist seit dem 1. Dezember 2026 offen – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A sci-fi dice roguelike from Drew G: every die you spend is handed to your enemy — build a machine of 80+ tiles that turns one roll into a chain reaction, and fight your way up a fleet fleeing a black hole. The playtest opened on December 1, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/3689280/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3689280/89af16143b42abd5f8a0627fcad36ae8c443b5e1/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "bank-life-simulator-playtest",
+      "title": "Bank Life Simulator — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Management"
+      ],
+      "desc_de": "Baue, verwalte und vergrößere deine eigene Bankfiliale: Bearbeite Schaltergeschäfte, erkenne gefälschte Ausweise, vergib Kredite und Einlagen an eine lebendige Bevölkerung, stelle Personal ein und handle an Börse und Schwarzmarkt. Der Playtest ist seit dem 2. Dezember 2026 offen – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Build, manage, and grow your own bank branch: handle teller transactions, spot fake IDs, offer loans and deposits to a living population, hire and train staff, and trade on the stock and black markets. The playtest opened on December 2, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4761280/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761280/19eae628bd3b3eaef29d67c088f99a383bc738b3/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "hitch-happens-playtest",
+      "title": "Hitch Happens — Closed Beta",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Simulation",
+        "Story-Rich"
+      ],
+      "desc_de": "Storygetriebener Hitchhiking-Simulator von PopsiHops (WAYONE): Jede Fahrt wird zum neuen Abenteuer – trampe, lerne schräge Fahrer kennen, triff Entscheidungen und gerate in unvorhersehbare Situationen. Die Closed Beta läuft, Anmeldungen über die Steam-Seite.",
+      "desc_en": "A story-driven hitchhiking simulator from PopsiHops (WAYONE): every ride turns into a new adventure — hitch rides, meet quirky drivers, make choices, and get caught up in unpredictable situations. The closed beta is running, with sign-ups on the Steam page.",
+      "url": "https://store.steampowered.com/app/5398980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5398980/ee29963f449296e2060eb46019c87e1d1eed4b1c/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "the-exhibition-playtest",
+      "title": "The Exhibition — Open Beta",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Puzzle",
+        "Indie"
+      ],
+      "desc_de": "Minimalistisches Knowledge-Vania mit Bullet-Hell-Einlagen von einem sich ständig wandelnden Museum: Erkunde Architektur und Räume, lüfte Geheimnisse und die Erinnerungen, die hier verborgen sind. Die offene Beta läuft auf Steam – etwa 3–5 Stunden Spielzeit.",
+      "desc_en": "A minimalist Knowledge-Vania with a bit of Bullet Hell in the mix, set in an ever-changing museum: explore its architecture and space, uncover its secrets and the memories hidden inside. The open beta is live on Steam — about 3–5 hours of playtime.",
+      "url": "https://store.steampowered.com/app/4613080/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4613080/68a792619d176367300c5cd9d046ffff3bc55f44/header.jpg",
+      "accent": "#A855F7"
+    },
+    {
       "id": "occam-97-playtest",
       "title": "OCCAM '97 — Playtest",
       "platform": "Steam",
@@ -3696,5 +3814,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-03T08:40:09Z"
+  "updated": "2026-12-04T08:38:58Z"
 }
