@@ -1,6 +1,227 @@
 {
   "playtests": [
     {
+      "id": "conan-the-black-pyramid-playtest",
+      "title": "Conan: The Black Pyramid — Closed Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Roguelite",
+        "Co-op"
+      ],
+      "desc_de": "Schwert und Zauberei trifft kosmischen Horror: Als Conan, Solomon Kane oder Dark Agnes kämpft ihr euch durch ein sich ständig wandelndes Labyrinth – Roguelite-Action-RPG von Games Farm (Grindstone) mit Würfel-Loot und 2-Spieler-Online-Koop. Der erste geschlossene Playtest ist seit dem 4. Dezember 2026 live; Zugang auf der Steam-Seite anfordern, Einladungen in Wellen. Release 2027.",
+      "desc_en": "Sword & sorcery meets cosmic horror: fight as Conan, Solomon Kane or Dark Agnes through an ever-changing labyrinth — a roguelite action RPG from Games Farm (Grindstone) with dice loot and 2-player online co-op. The first closed playtest has been live since December 4, 2026; request access on the Steam page, invites in waves. Release in 2027.",
+      "url": "https://store.steampowered.com/app/5367670/Conan_The_Black_Pyramid/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367670/1e224dfc8bf4a3b37197a48be1a40aa1777d26c6/header.jpg",
+      "accent": "#A16207"
+    },
+    {
+      "id": "pirates-of-the-burning-sea-playtest",
+      "title": "Pirates of the Burning Sea — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "MMO",
+        "Naval",
+        "Multiplayer"
+      ],
+      "desc_de": "Rückkehr des Piraten-MMOs von 2008: Kapert euer Schiff in der Karibik von 1720 – taktische Seeschlachten, Degenkämpfe, spielergetriebene Wirtschaft und Eroberung von Häfen im Nationen-Krieg. Free-to-play. Der Playtest ist seit dem 5. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "The 2008 pirate MMO returns: captain your own ship in the Caribbean of 1720 — tactical naval battles, swashbuckling combat, a player-driven economy and nation-vs-nation port conquest. Free to play. The playtest opened December 5, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5091540/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5091540/4e3b7fe78c425a5c16604d6e16edb7899bcd5e35/header.jpg",
+      "accent": "#0E7490"
+    },
+    {
+      "id": "the-war-of-the-worlds-siberia-playtest",
+      "title": "The War of the Worlds: Siberia — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Story-Rich",
+        "Sci-Fi"
+      ],
+      "desc_de": "Story-Adventure von MGLA: Ein junger Student flieht vor dem Gesetz und den Mars-Invasoren der Invasion von 1896, die die Zivilisation bedroht. Der Playtest ist seit dem 4. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern. Release 2027 geplant.",
+      "desc_en": "A story adventure from MGLA: a young student flees the law and the Martian invaders of the 1896 Incursion threatening civilization. The playtest opened December 4, 2026; request access on the Steam page. Release planned for 2027.",
+      "url": "https://store.steampowered.com/app/3276190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276190/header.jpg",
+      "accent": "#6D28D9"
+    },
+    {
+      "id": "hole-squad-playtest",
+      "title": "Hole Squad — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Extraction",
+        "Co-op",
+        "Indie"
+      ],
+      "desc_de": "Schrulliges Extraction-Spiel von PieroTechnical: PROSPERA heißt euch in der Hole Squad willkommen – verpasst eure Quote nicht und seid pünktlich zur Extraction. Der Playtest ist seit dem 4. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A quirky extraction game from PieroTechnical: PROSPERA welcomes you to the Hole Squad — don't miss quota, don't be late for extraction. The playtest opened December 4, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/4698400/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4698400/adc8f60353df148942f866fcd8b48ba34d9ba044/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "ai-dev-tycoon-playtest",
+      "title": "AI Dev Tycoon — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Management",
+        "Indie"
+      ],
+      "desc_de": "Management-Sim von Alexander (Quality Gaming): Startet mit einem Schreibtisch und 70.000 in der Garage – trainiert KI-Modelle, lest Kritiken, stellt ein Team ein und wachst vom Garagen-Startup zum Turm. Der Playtest ist seit dem 4. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A management sim from Alexander (Quality Gaming): start with one desk and 70,000 in a garage — train AI models, read the reviews, hire a team and grow from garage startup to tower. The playtest opened December 4, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5644110/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644110/eabdf662d3776fd401f6aecfb372b5c53e15e5b6/header.jpg",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "shadows-of-chroma-tower-playtest",
+      "title": "Shadows of Chroma Tower — Open Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Co-op",
+        "Dungeon Crawler"
+      ],
+      "desc_de": "ARPG trifft Dungeon Crawler: Wählt eure Fraktion, meistert Crafting und kämpft in PvE-Dungeons um die Kontrolle des Turms – solo oder im Koop. Der offene Playtest von Double Dash Studios (Team17) ist seit dem 3. Dezember 2026 live mit Sofortzugang und läuft bis 14. Dezember 2026. Early Access 2027.",
+      "desc_en": "ARPG meets dungeon crawler: choose your faction, master crafting and fight for control of the Tower in PvE dungeons — solo or in co-op. The open playtest from Double Dash Studios (Team17) has been live with instant access since December 3, 2026 and runs until December 14, 2026. Early Access in 2027.",
+      "url": "https://store.steampowered.com/app/2713380/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713380/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "inari-the-seven-daughters-playtest",
+      "title": "INARI: The Seven Daughters — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Platformer",
+        "Indie"
+      ],
+      "desc_de": "Kunai-Action-Plattformer von 1HP STUDIO (Devolver Digital) in einer östlich inspirierten Steampunk-Welt: Rasante Kämpfe mit Kunai und Blink – ein Leben, sieben Töchter des Hohen Reichs. Der öffentliche Playtest ist seit dem 3. Dezember 2026 live mit Sofortzugang.",
+      "desc_en": "A kunai action-platformer from 1HP STUDIO (Devolver Digital) in an Eastern-inspired steampunk world: breakneck combat with kunai and blink — one life, seven daughters of the High Realm. The public playtest has been live with instant access since December 3, 2026.",
+      "url": "https://store.steampowered.com/app/3910680/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "earths-vanguard-playtest",
+      "title": "Earth's Vanguard — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Sandbox",
+        "Sci-Fi",
+        "MMO"
+      ],
+      "desc_de": "Sci-Fi-Sandbox-RPG: Erkundet eine fremde Welt, baut Fabriken, konstruiert Fahrzeuge und entwickelt eure Talente – Entdeckung und Industrie treiben den Fortschritt. Der Playtest ist seit dem 4. Dezember 2026 offen; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A sci-fi sandbox RPG: explore an unfamiliar world, build factories, engineer vehicles and develop your talents — discovery and industry fuel your progress. The playtest opened December 4, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5529520/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529520/c572d2c515c9b7db0c9bb9f21f4cbe2a72b41dfb/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "rescue-drone-simulator-playtest",
+      "title": "Rescue Drone Simulator: Second Chance — Playtest (9.–20. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Co-op",
+        "Rescue"
+      ],
+      "desc_de": "Drohnen-Rettungssimulator von The Farm 51 (Anraga Studios): Steuert Drohnen in brennende Gebäude, gefrorene Wahrzeichen und einstürzende Tunnel, rettet Überlebende und baut eure Flotte aus. Der Playtest läuft vom 9. bis 20. Dezember 2026; Anmeldung seit 1. Dezember offen. Release Q1 2027.",
+      "desc_en": "A drone rescue simulator from The Farm 51 (Anraga Studios): pilot drones into burning buildings, frozen landmarks and collapsing tunnels, rescue survivors and build your fleet. The playtest runs December 9–20, 2026; sign-ups open since December 1. Release in Q1 2027.",
+      "url": "https://store.steampowered.com/app/4498520/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4498520/a374232747938a936b0faea748dd4741502ae930/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "void-dungeon-playtest",
+      "title": "Void Dungeon — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Co-op",
+        "Dungeon Crawler"
+      ],
+      "desc_de": "Chaotischer 2D-Hack-&-Slash-ARPG von TRIK Soft: Verkleidet euren Helden und stürzt euch in Koop-Dungeon-Runs für 1–4 Spieler – Monster bekämpfen, Builds craften, gefährliche Tiefen erkunden. Der kostenlose Koop-Playtest ist seit dem 11. November 2026 live mit Sofortzugang.",
+      "desc_en": "A chaotic 2D hack & slash ARPG from TRIK Soft: dress up your hero and dive into co-op dungeon runs for 1–4 players — battle monsters, craft builds and explore dangerous depths. The free co-op playtest has been live with instant access since November 11, 2026.",
+      "url": "https://store.steampowered.com/app/3258590/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258590/60c1eab9b11c7d7959ff8740033d25fc601b22c8/header.jpg",
+      "accent": "#8B5CF6"
+    },
+    {
+      "id": "nightholme-playtest",
+      "title": "Nightholme — Closed Playtest (17.–20. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Horror",
+        "Extraction",
+        "PvPvE"
+      ],
+      "desc_de": "12-Spieler-PvEvP-Extraction-Horror von Studio Ellipsis: Jagt solo oder zu zweit durch eine sich ständig wandelnde Stadt – kämpft mit Fähigkeiten statt Waffen und verwandelt euch in ein Monster, auf Kosten eures Verstands. Der erste geschlossene Playtest läuft vom 17. bis 20. Dezember 2026; Zugang auf der Steam-Seite anfordern. Release Q1 2027.",
+      "desc_en": "A 12-player PvEvP extraction horror game from Studio Ellipsis: hunt solo or in duos through an ever-changing city — fight with abilities, not guns, and transform into a monster at the cost of your sanity. The first closed playtest runs December 17–20, 2026; request access on the Steam page. Release in Q1 2027.",
+      "url": "https://store.steampowered.com/app/4108680/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108680/43a12c07b5af9fe75d499fb6624f5803b3c1678a/header.jpg",
+      "accent": "#991B1B"
+    },
+    {
+      "id": "darkswarm-playtest",
+      "title": "DarkSwarm — Closed Alpha (8.–22. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Shooter",
+        "Co-op",
+        "Top-Down"
+      ],
+      "desc_de": "Taktischer Top-Down-Koop-Shooter von Bitfire Games (Ghost Ship Publishing): 1–4 Spieler landen auf verlorenen Kolonien, stellen sich Tausenden Gegnern und extrahieren Ressourcen aus prozeduralen Levels. Die nächste Closed Alpha läuft vom 8. bis 22. Dezember 2026; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A top-down tactical co-op shooter from Bitfire Games (Ghost Ship Publishing): 1–4 players deploy to lost colonies, face thousands of enemies and extract resources from procedurally generated levels. The next closed alpha runs December 8–22, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/2303200/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303200/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "the-division-resurgence-horde-experiment",
+      "title": "The Division Resurgence — The Horde Experiment (8.–23. Dez.)",
+      "platform": "Mobile",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Shooter",
+        "Co-op",
+        "Mobile"
+      ],
+      "desc_de": "Neuer Modus für The Division Resurgence (Ubisoft): Haltet mit eurem Squad gegen immer härtere Gegnerwellen stand – ohne Loot und XP, dafür mit Bestenliste. Der zeitlich begrenzte Test läuft vom 8. bis 23. Dezember 2026 für eine kleine Spielerzahl; Interesse über die Ubisoft-Seite registrieren, ausgewählte Spieler werden per Mail informiert. Alle Registrierten erhalten den Empty-File-Waffenskin und die Grey-Puffer-Jacke.",
+      "desc_en": "A new mode for The Division Resurgence (Ubisoft): hold your ground with your squad against ever-tougher waves of enemies — no loot or XP, but a leaderboard. The time-limited test runs December 8–23, 2026 for a small number of players; register interest on the Ubisoft page, selected players are notified by email. All registrants get the Empty File weapon skin and the Grey Puffer Jacket.",
+      "url": "https://register.ubisoft.com/TDR-horde-experiment",
+      "image": "https://clan.akamai.steamstatic.com/images/46148359/ff474c878a0337876fb8c8c4f4d8263cf1dd6e51.png",
+      "accent": "#EA580C"
+    },
+    {
       "id": "vector-front-playtest",
       "title": "Vector Front — Playtest",
       "platform": "Steam",
@@ -156,15 +377,15 @@
       "id": "suck-it-dry-playtest",
       "title": "Suck It Dry! with Your Friends — Playtest",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "Social Deduction",
         "Co-op",
         "Party"
       ],
-      "desc_de": "Chaotisches Koop-Partyspiel von BlackTea Games: Euer Boss will den Ozean leer haben – schöpft, schleppt und sabotiert euch mit bis zu 16 Freunden durch einen unmöglichen Job, doch einer von euch arbeitet heimlich für NEPTUN Resorts und will, dass das Meer voll bleibt. Der Playtest ist seit dem 3. Dezember 2026 live mit Sofortzugang; Release am 8. April 2027.",
-      "desc_en": "A chaotic co-op party game from BlackTea Games: your boss wants the ocean empty — scoop, schlep and sabotage your way through an impossible job with up to 16 friends, but one of you secretly works for NEPTUN Resorts and wants the sea to stay full. The playtest has been live with instant access since December 3, 2026; release on April 8, 2027.",
+      "desc_de": "Chaotisches Koop-Partyspiel von BlackTea Games: Euer Boss will den Ozean leer haben – schöpft, schleppt und sabotiert euch mit bis zu 16 Freunden durch einen unmöglichen Job, doch einer von euch arbeitet heimlich für NEPTUN Resorts und will, dass das Meer voll bleibt. Der Playtest lief am 3. Dezember 2026 mit Sofortzugang und schloss bereits am 4. Dezember wieder; Release am 8. April 2027.",
+      "desc_en": "A chaotic co-op party game from BlackTea Games: your boss wants the ocean empty — scoop, schlep and sabotage your way through an impossible job with up to 16 friends, but one of you secretly works for NEPTUN Resorts and wants the sea to stay full. The playtest ran on December 3, 2026 with instant access and closed again on December 4; release on April 8, 2027.",
       "url": "https://store.steampowered.com/app/5582870/Suck_It_Dry_with_Your_Friends/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582870/c1377f666b054ddd2dd18d38a7ddea211f0b1847/header.jpg",
       "accent": "#0EA5E9"
@@ -292,7 +513,7 @@
       "id": "wpca-closed-alpha",
       "title": "WPCA: World Phasebound Control Authority — Closed Alpha (16.–22. Dez.)",
       "platform": "PC",
-      "status": "Signups open",
+      "status": "Coming soon",
       "deadline": "2026-12-22T12:00:00Z",
       "tags": [
         "Co-op",
@@ -302,8 +523,8 @@
       "url": "https://wpca.dev",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg",
       "accent": "#B91C1C",
-      "desc_de": "Kooperatives Anomalie-Jagd-Actionspiel von 5minlab (KRAFTON): Als Agenten der WPCA spürt ihr übernatürliche Anomalien auf und bekämpft sie – solo oder zu dritt im Koop. Die Closed Alpha läuft vom 16. bis 22. Dezember 2026 auf PS5 und PC (Steam); Anmeldung auf der offiziellen Website, Anmeldeschluss 13. Dezember, Keys per Verlosung am 15. Dezember. Release 2028 geplant.",
-      "desc_en": "Co-op anomaly-hunting action from 5minlab (KRAFTON): as WPCA agents you track down and fight supernatural anomalies — solo or in three-player co-op. The closed alpha runs December 16–22, 2026 on PS5 and PC (Steam); sign up on the official website, registration closes December 13, keys drawn on December 15. Full release planned for 2028."
+      "desc_de": "Kooperatives Anomalie-Jagd-Actionspiel von 5minlab (KRAFTON): Als Agenten der WPCA spürt ihr übernatürliche Anomalien auf und bekämpft sie – solo oder zu dritt im Koop. Die Closed Alpha läuft vom 16. bis 22. Dezember 2026 auf PS5 und PC (Steam); die Anmeldung auf der offiziellen Website wurde vorzeitig geschlossen – die Verlosung der Keys erfolgt bis 15. Dezember. Release 2028 geplant.",
+      "desc_en": "Co-op anomaly-hunting action from 5minlab (KRAFTON): as WPCA agents you track down and fight supernatural anomalies — solo or in three-player co-op. The closed alpha runs December 16–22, 2026 on PS5 and PC (Steam); sign-ups on the official website closed early — keys are drawn by December 15. Full release planned for 2028."
     },
     {
       "id": "systemic-war-playtest",
@@ -360,7 +581,7 @@
       "id": "beastopia-raiders-playtest",
       "title": "BEASTOPIA: RAIDERS — Playtest (4.–6. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": "2026-12-06T06:00:00Z",
       "tags": [
         "Extraction",
@@ -2735,14 +2956,14 @@
       "id": "gang-of-frogs",
       "title": "Gang of Frogs",
       "platform": "FirstLook",
-      "status": "Live now",
+      "status": "Signups open",
       "deadline": null,
       "tags": [
         "Co-op",
         "Shooter"
       ],
-      "desc_de": "Neue Playtest-Runde des Koop-Shooters von Aska Studios: große Systemänderungen und neue Gameplay-Inhalte. Der Playtest ist seit dem 12. November 2026 live, die Anmeldung läuft über FirstLook.",
-      "desc_en": "A new playtest round for Aska Studios' co-op shooter, with big system changes and new gameplay content. The playtest has been live since November 12, 2026 — sign-ups run via FirstLook.",
+      "desc_de": "Koop-Shooter von Aska Studios: Der öffentliche Playtest ist für Mitte Dezember 2026 bestätigt – Anmeldung für Elite-Tester läuft über FirstLook, ein genaues Datum steht noch aus.",
+      "desc_en": "A co-op shooter from Aska Studios: the public playtest is confirmed for mid-December 2026 — elite-tester sign-ups run via FirstLook, with no exact date yet.",
       "url": "https://gang-of-frogs.firstlook.gg/",
       "image": "https://gang-of-frogs.firstlook.gg/api/assets/header",
       "accent": "#22C55E"
@@ -3665,7 +3886,7 @@
       "id": "cinder-city-alpha-playtest",
       "title": "CINDER CITY — Closed Alpha Test II (4.–6. Dez.)",
       "platform": "Steam",
-      "status": "Coming soon",
+      "status": "Live now",
       "deadline": "2026-12-07T02:00:00Z",
       "tags": [
         "Shooter",
@@ -3814,5 +4035,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-04T08:38:58Z"
+  "updated": "2026-12-05T08:42:42Z"
 }
