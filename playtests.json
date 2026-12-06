@@ -1,6 +1,142 @@
 {
   "playtests": [
     {
+      "id": "wyrmspan-playtest",
+      "title": "Wyrmspan — First Public Playtest (10.–14. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": "2026-12-14T22:00:00Z",
+      "tags": [
+        "Strategy",
+        "Card Game",
+        "Board Game"
+      ],
+      "desc_de": "Digitale Adaption des Drachen-Brettspiels von Monster Couch (Stonemaier Games): Baut euer Drachen-Heiligtum in drei Höhlen, lockt über 180 Drachen an und punktet auf dem Drachen-Gilden-Brett – solo gegen die Automa, gegen Bots, lokal oder online. Der erste öffentliche Playtest läuft vom 10. bis 14. Dezember 2026; Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "The digital adaptation of the dragon board game from Monster Couch (Stonemaier Games): build your dragon sanctuary across three caves, entice over 180 dragons and score on the Dragon Guild board — solo against the Automa, against bots, locally or online. The first public playtest runs December 10–14, 2026; request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/3339080/Wyrmspan/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339080/69cf01816994dfceaa78cf9eaaf759d0940c5f43/header.jpg",
+      "accent": "#B45309"
+    },
+    {
+      "id": "lop-whitefall-playtest",
+      "title": "LOP: Whitefall — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Destruction",
+        "Metroidvania"
+      ],
+      "desc_de": "2D-Actionspiel von TU Studio, neu definiert durch extreme Zerstörung: Jeder Treffer ist physisch – vernichtet Gegner komplett oder zerlegt sie, bis sie nicht mehr kämpfen können, und öffnet so neue Wege durch eine in Eis versiegelte Welt. Der Playtest ist seit dem 1. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A 2D action game from TU Studio redefined through extreme destruction: every impact is physical — destroy enemies outright or dismantle them until they can't fight back, opening new routes through a world sealed in ice. The playtest has been live with instant access since December 1, 2026.",
+      "url": "https://store.steampowered.com/app/4360240/LOP_Whitefall/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4360240/5c38e2fa6e6ecf6fa143894ea515b15de570aa80/header.jpg",
+      "accent": "#38BDF8"
+    },
+    {
+      "id": "echoes-of-fire-playtest",
+      "title": "Echoes of Fire — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Adventure",
+        "Indie"
+      ],
+      "desc_de": "Survival-Adventure von Faktory Studios: Die Welt ist eingefroren, eure Schwester ist entkommen – ihr seid geblieben. Haltet sieben Nächte lang ein Feuer in einem dunklen, gefrorenen Tal am Leben: Durchsucht die tote Stadt, haltet die Glühhunde fern und folgt Noras Straße nach Norden. Der Playtest ist seit dem 6. Dezember 2026 mit Sofortzugang live; Release am 18. März 2027.",
+      "desc_en": "A survival adventure from Faktory Studios: the world froze, your sister made it out — you stayed behind. Keep one fire alive for seven nights in a dark, frozen valley: search the dead town, keep the glowhounds at bay and follow Nora's road north. The playtest has been live with instant access since December 6, 2026; release on March 18, 2027.",
+      "url": "https://store.steampowered.com/app/3990000/Echoes_of_Fire/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990000/b5ec0f054f7d29aa70d26a69bff31170a88b1f59/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "duck-duck-goal-playtest",
+      "title": "Duck Duck GOAL! — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Sports",
+        "Party",
+        "Multiplayer"
+      ],
+      "desc_de": "Team-Ballspiel von Duck Empire: Hopst, taucht, sprintet und punktet – Duck Splash ist ein Ballspiel für Gummienten, gespielt auf dem Wasser in einer riesigen Glaskugel. Der Playtest ist seit dem 6. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A team ball game from Duck Empire: hop, dive, dash and score — Duck Splash is a ball game for rubber ducks, played on the water inside a giant glass sphere. The playtest has been live with instant access since December 6, 2026.",
+      "url": "https://store.steampowered.com/app/5533370/Duck_Duck_GOAL/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533370/372d634370e71cb2aaaa84693e778c4f736057d4/header.jpg",
+      "accent": "#EAB308"
+    },
+    {
+      "id": "dam-fools-playtest",
+      "title": "Dam Fools — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Action",
+        "Indie"
+      ],
+      "desc_de": "Koop-Spiel von Dam Fools: Gut gekleidete Biber halten mit Eimern voller Sand das Meer zurück – schöpft, baut Dämme, grabt Gräben und schaufelt wie verrückt, während das Wasser jede Lücke findet. Für 1–4 Spieler. Der Playtest ist seit dem 6. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A co-op game from Dam Fools: well-dressed beavers hold back the sea with buckets of sand — scoop, build dams, dig ditches and bail like mad as the water finds every gap. For 1–4 players. The playtest has been live with instant access since December 6, 2026.",
+      "url": "https://store.steampowered.com/app/5575120/Dam_Fools/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575120/0eda74f1b97a33e907d005436b7454e2c96797c3/header.jpg",
+      "accent": "#92400E"
+    },
+    {
+      "id": "riskbound-playtest",
+      "title": "Riskbound — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Roguelite",
+        "Strategy"
+      ],
+      "desc_de": "Dice-Builder-RPG-Roguelite von HearMeOutKyle: Würfelt um Risiko und Belohnung, um die Kreaturen des Schlunds zu besiegen – sammelt mächtige Würfel und Kombos, um eure Chancen im Kampf zu erhöhen. Der Playtest ist seit dem 6. Dezember 2026 mit Sofortzugang live; Release am 16. März 2027.",
+      "desc_en": "A dice-builder RPG roguelite from HearMeOutKyle: roll for risk and reward to defeat the creatures of the Maw — collect powerful dice and combos to raise your odds in battle. The playtest has been live with instant access since December 6, 2026; release on March 16, 2027.",
+      "url": "https://store.steampowered.com/app/5672550/Riskbound/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672550/566717a67b669e4babb1ec2d89d2ac06d5898ead/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "solarpunk-tactics-playtest",
+      "title": "Solarpunk Tactics — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Card Game",
+        "Tactical"
+      ],
+      "desc_de": "Taktisches Kartenspiel von Obnoxious Genius Games in der zerbrochenen Welt von Lumnia: Baut euer Deck, manipuliert die Zeit und überlistet eure Rivalen in 1v1-Kämpfen ohne Zufall – mit storygetriebener Kampagne oder Multiplayer-Ligen. Der Playtest ist seit dem 6. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A tactical card game from Obnoxious Genius Games set in the fractured world of Lumnia: build your deck, warp time and outplay your rival in 1v1 battles with no RNG — a narrative-driven campaign or multiplayer leagues that shape the world. The playtest has been live with instant access since December 6, 2026.",
+      "url": "https://store.steampowered.com/app/2877140/Solarpunk_Tactics/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877140/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "no-bad-answers-playtest",
+      "title": "No Bad Answers — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Party",
+        "Multiplayer",
+        "Casual"
+      ],
+      "desc_de": "Party-Quizshow von Agapo Games für 3–16 Spieler: Eure Handys sind die Buzzer, euer Fernseher das Studio – Dr. Von Fusion moderiert neun Spiele mit witzigen Antworten, Bluffen, Zeichnen und Lügner-Erkennen. Der Playtest ist seit dem 5. Dezember 2026 mit Sofortzugang live; Release im Juni 2027.",
+      "desc_en": "A party game show from Agapo Games for 3–16 players: your phones are the buzzers, your TV is the studio — Dr. Von Fusion hosts nine games of funny answers, bluffing, drawing and spotting the liar. The playtest has been live with instant access since December 5, 2026; release in June 2027.",
+      "url": "https://store.steampowered.com/app/5586580/No_Bad_Answers/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586580/cef1353e321972283e4f4c2ba5c44e99b0b08c65/header.jpg",
+      "accent": "#DB2777"
+    },
+    {
       "id": "conan-the-black-pyramid-playtest",
       "title": "Conan: The Black Pyramid — Closed Playtest",
       "platform": "Steam",
@@ -581,15 +717,15 @@
       "id": "beastopia-raiders-playtest",
       "title": "BEASTOPIA: RAIDERS — Playtest (4.–6. Dez.)",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": "2026-12-06T06:00:00Z",
       "tags": [
         "Extraction",
         "PvPvE",
         "Indie"
       ],
-      "desc_de": "2D-PvPvE-Extraction-Shooter von OFFMOON: Tiere haben nach der Apokalypse die Ruinen übernommen – loote, kämpfe und entkomme lebend. Der kostenlose Playtest läuft vom 4. bis 6. Dezember 2026 (Global-Server täglich 00:00–06:00 UTC), mit zwei neuen Karten. Zugang auf der Steam-Seite anfordern – wird automatisch genehmigt.",
-      "desc_en": "A 2D PvPvE extraction shooter from OFFMOON: after the apocalypse, animals inherited the ruins — loot, fight and escape alive. The free playtest runs December 4–6, 2026 (global servers daily 00:00–06:00 UTC) with two new maps. Request access on the Steam page — auto-approved.",
+      "desc_de": "2D-PvPvE-Extraction-Shooter von OFFMOON: Tiere haben nach der Apokalypse die Ruinen übernommen – loote, kämpfe und entkomme lebend. Der kostenlose Playtest lief vom 4. bis 6. Dezember 2026 (Global-Server täglich 00:00–06:00 UTC), mit zwei neuen Karten.",
+      "desc_en": "A 2D PvPvE extraction shooter from OFFMOON: after the apocalypse, animals inherited the ruins — loot, fight and escape alive. The free playtest ran December 4–6, 2026 (global servers daily 00:00–06:00 UTC) with two new maps.",
       "url": "https://store.steampowered.com/app/4867740/BEASTOPIA_RAIDERS/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867740/596f65173b3daeb2b9a542037fa07c594c0e0469/header_alt_assets_0.jpg",
       "accent": "#16A34A"
@@ -4035,5 +4171,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-05T08:42:42Z"
+  "updated": "2026-12-06T08:40:37Z"
 }
