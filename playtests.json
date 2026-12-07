@@ -1,6 +1,74 @@
 {
   "playtests": [
     {
+      "id": "po-una-playtest",
+      "title": "Po Una: Idle Tower RPG — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Idle",
+        "RPG",
+        "Free to Play"
+      ],
+      "desc_de": "Free-to-play Idle-RPG von Gruuw: Eine gefallene Göttin hinterließ einen endlosen Turm – eure Party kämpft sich Etage für Etage selbstständig nach oben, während euer Camp auch offline Gold und Ressourcen sammelt. Greift mit Zaubern ein, verstärkt über 20 Gefährten und knackt die Bosse. Der kostenlose Steam-Playtest für Windows ist seit dem 7. Dezember 2026 offen und sofort spielbar; die Beta umfasst 10 Etagen plus Challenge-Dungeons.",
+      "desc_en": "A free-to-play idle RPG from Gruuw: a fallen goddess left behind an endless tower — your party battles its way up floor after floor on its own while your camp keeps gathering gold and resources offline. Step in with spells, power up over 20 companions and break past the bosses. The free Steam playtest for Windows opened December 7, 2026 and is playable right away; the beta spans 10 floors plus challenge dungeons.",
+      "url": "https://store.steampowered.com/app/5566860/Po_Una_Idle_Tower_RPG/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566860/e71be48cd74a836e1195980276d4de720a1ad5a7/header.jpg",
+      "accent": "#0891B2"
+    },
+    {
+      "id": "koshmar-the-last-reverie-playtest",
+      "title": "Koshmar: The Last Reverie — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action-Adventure",
+        "Roguelite",
+        "RPG"
+      ],
+      "desc_de": "Dunkles Singleplayer-Action-Adventure von Purple Ray Studio: Violet, Tochter eines Bestatters und Klarträumerin, wagt sich in die Albträume der gotischen Stadt Radwan, die eine mysteriöse Schlafseuche heimsucht – mit schnellem Kampf, Roguelite- und RPG-Elementen, Rätseln und einem Sanity-System, das Violet nach euren Entscheidungen verändert. Die Anmeldung zum ersten Steam-Playtest ist offen (Zugang auf der Steam-Seite anfordern); Start und Dauer der ersten Session sind noch nicht angekündigt.",
+      "desc_en": "A dark single-player action-adventure from Purple Ray Studio: Violet, a mortician's daughter who can lucid dream, ventures into the nightmares of the gothic city of Radwan as a mysterious sleeping plague takes hold — fast-paced combat, roguelite and RPG elements, puzzles and a sanity system that changes Violet based on your decisions. Sign-ups for the first Steam playtest are open (request access on the Steam page); the first session's start and duration have not been announced yet.",
+      "url": "https://store.steampowered.com/app/2882720/Koshmar_The_Last_Reverie/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882720/0bb0754e74e5a90fad6c7d349ad5535c018d2a5e/header.jpg",
+      "accent": "#6D28D9"
+    },
+    {
+      "id": "wild-wild-eden-playtest",
+      "title": "Wild Wild Eden — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Crafting",
+        "Co-op"
+      ],
+      "desc_de": "Anime-inspiriertes Open-World-Survival-Crafting-RPG von Magnus Games Studio (Shueisha Games): Erkundet eine primitive Welt mit schwebenden Inseln, zähmt Monster mit Fallen und Traumbier statt sie zu besiegen, baut eine Siedlung und kämpft solo oder im Koop gegen riesige Bosse. Die Anmeldung zum Steam-Playtest ist seit dem 3. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern); der Playtest-Termin steht noch nicht fest, Early Access ist für Frühjahr 2027 geplant.",
+      "desc_en": "An anime-inspired open-world survival crafting RPG from Magnus Games Studio (Shueisha Games): explore a primitive world of floating islands, tame monsters with traps and Dream Brew instead of defeating them, build a settlement and fight giant bosses solo or in co-op. Registration for the Steam playtest opened December 3, 2026 (request access on the Steam page); the playtest schedule is not set yet, with Early Access planned for spring 2027.",
+      "url": "https://store.steampowered.com/app/2478130/Wild_Wild_Eden/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478130/a8c532d442301208ff92c9522902d86d36045586/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "miresi-invisible-future-cbt",
+      "title": "MIRESI: Invisible Future — Closed Beta",
+      "platform": "PC",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Collectible",
+        "Time Travel"
+      ],
+      "desc_de": "Collectible Zeitreise-RPG von CONTROL9 (Ex-NIKKE- und Seven-Knights-2-Team), Publisher Smilegate: Als Councilor kämpft ihr mit den Returnern gegen das wiederkehrende Aussterben der Menschheit – rundenbasierte Echtzeitkämpfe mit Zeit-Stopp und Turn-Rewind. Die Bewerbung für die erste Closed Beta läuft seit dem 3. Dezember 2026 weltweit über die offizielle CBT-Seite (STOVE-Account nötig, Auswahl später per E-Mail); die Beta selbst findet nur auf PC via STOVE statt, ein Termin ist noch nicht angekündigt.",
+      "desc_en": "A collectible time-travel RPG from CONTROL9 (ex-NIKKE and Seven Knights 2 staff), published by Smilegate: as the Councilor you fight alongside the Returners against humanity's recurring extinction — real-time turn-based battles with time stops and turn rewinds. Applications for the first closed beta opened worldwide on December 3, 2026 via the official CBT page (STOVE account required, selection later by email); the beta itself runs on PC via STOVE only, with dates yet to be announced.",
+      "url": "https://miresi.onstove.com/ja/event/cbt",
+      "image": "https://static-pubcomm.onstove.com/live/template/STOVE_MIRESI/229/1/meta/img_og_ja.jpg",
+      "accent": "#DB2777"
+    },
+    {
       "id": "wyrmspan-playtest",
       "title": "Wyrmspan — First Public Playtest (10.–14. Dez.)",
       "platform": "Steam",
@@ -547,15 +615,15 @@
       "id": "neoverse-2-playtest",
       "title": "NEOVERSE 2: Companion Star — Playtest",
       "platform": "Steam",
-      "status": "Signups open",
-      "deadline": null,
+      "status": "Live now",
+      "deadline": "2026-12-14T15:00:00Z",
       "tags": [
         "Deckbuilding",
         "Roguelike",
         "RPG"
       ],
-      "desc_de": "Stilvoller Roguelike-Deckbuilder von Tinogames: Zwei Helden kämpfen als einer – verwebt Cross-Kombos, pariert, um die Linie zu halten, und entfesselt Unison-Finisher, während ihr durch ein kollabierendes Multiversum segelt. Der Playtest ist seit dem 3. Dezember 2026 offen; der volle Release folgt am 15. Dezember 2026.",
-      "desc_en": "A stylish roguelike deckbuilder from Tinogames: two heroes fight as one — weave cross-combos, parry to hold the line and unleash Unison finishers as you sail a collapsing multiverse. The playtest opened December 3, 2026; full release follows on December 15, 2026.",
+      "desc_de": "Stilvoller Roguelike-Deckbuilder von Tinogames: Zwei Helden kämpfen als einer – verwebt Cross-Kombos, pariert, um die Linie zu halten, und entfesselt Unison-Finisher, während ihr durch ein kollabierendes Multiversum segelt. Der Playtest läuft in zwei Runden (Runde 1: 3.–7. Dezember, Runde 2: 10.–14. Dezember 2026, jeweils PST; dazwischen geschlossen); der volle Release folgt am 15. Dezember 2026.",
+      "desc_en": "A stylish roguelike deckbuilder from Tinogames: two heroes fight as one — weave cross-combos, parry to hold the line and unleash Unison finishers as you sail a collapsing multiverse. The playtest runs in two rounds (Round 1: December 3–7, Round 2: December 10–14, 2026, PST; closed in between); full release follows on December 15, 2026.",
       "url": "https://store.steampowered.com/app/5219010/NEOVERSE_2_Companion_Star/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/251d49906160b5edaf90137fadf90a26a8663950/header.jpg",
       "accent": "#7C3AED"
@@ -656,11 +724,11 @@
         "Action",
         "Anomaly"
       ],
+      "desc_de": "Kooperatives Anomalie-Jagd-Actionspiel von 5minlab (KRAFTON): Als Agenten der WPCA spürt ihr übernatürliche Anomalien auf und bekämpft sie – solo oder zu dritt im Koop. Die Closed Alpha läuft vom 16. bis 22. Dezember 2026 auf PS5 und PC (Steam); die Anmeldung auf der offiziellen Website wurde vorzeitig geschlossen – die Verlosung der Keys erfolgt bis 15. Dezember. Release 2028 geplant.",
+      "desc_en": "Co-op anomaly-hunting action from 5minlab (KRAFTON): as WPCA agents you track down and fight supernatural anomalies — solo or in three-player co-op. The closed alpha runs December 16–22, 2026 on PS5 and PC (Steam); sign-ups on the official website closed early — keys are drawn by December 15. Full release planned for 2028.",
       "url": "https://wpca.dev",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg",
-      "accent": "#B91C1C",
-      "desc_de": "Kooperatives Anomalie-Jagd-Actionspiel von 5minlab (KRAFTON): Als Agenten der WPCA spürt ihr übernatürliche Anomalien auf und bekämpft sie – solo oder zu dritt im Koop. Die Closed Alpha läuft vom 16. bis 22. Dezember 2026 auf PS5 und PC (Steam); die Anmeldung auf der offiziellen Website wurde vorzeitig geschlossen – die Verlosung der Keys erfolgt bis 15. Dezember. Release 2028 geplant.",
-      "desc_en": "Co-op anomaly-hunting action from 5minlab (KRAFTON): as WPCA agents you track down and fight supernatural anomalies — solo or in three-player co-op. The closed alpha runs December 16–22, 2026 on PS5 and PC (Steam); sign-ups on the official website closed early — keys are drawn by December 15. Full release planned for 2028."
+      "accent": "#B91C1C"
     },
     {
       "id": "systemic-war-playtest",
@@ -673,11 +741,11 @@
         "RTS",
         "Multiplayer"
       ],
+      "desc_de": "Moderne Grand-Strategy von Play of Battle (2008–2025): Führt eine Nation mit Makroökonomie, Diplomatie und hybrider Kriegsführung – der erste öffentliche Multiplayer-Playtest läuft vom 10. bis 17. Dezember 2026 mit 1v1-Echtzeitgefechten, sechs Nationen, zehn Armee-Decks und drei Schlachtfeldern. Zugang auf der Steam-Seite anfordern – wird automatisch genehmigt.",
+      "desc_en": "Modern grand strategy from Play of Battle (2008–2025): lead a nation with a macroeconomic model, diplomacy and hybrid warfare — the first public multiplayer playtest runs December 10–17, 2026 with 1v1 real-time battles, six nations, ten army decks and three battlefields. Request access on the Steam page — auto-approved.",
       "url": "https://store.steampowered.com/app/3270430/Systemic_War/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3270430/b98a675cbef8884cafcbde2e82b4625ad723162e/header.jpg",
-      "accent": "#6B7280",
-      "desc_de": "Moderne Grand-Strategy von Play of Battle (2008–2025): Führt eine Nation mit Makroökonomie, Diplomatie und hybrider Kriegsführung – der erste öffentliche Multiplayer-Playtest läuft vom 10. bis 17. Dezember 2026 mit 1v1-Echtzeitgefechten, sechs Nationen, zehn Armee-Decks und drei Schlachtfeldern. Zugang auf der Steam-Seite anfordern – wird automatisch genehmigt.",
-      "desc_en": "Modern grand strategy from Play of Battle (2008–2025): lead a nation with a macroeconomic model, diplomacy and hybrid warfare — the first public multiplayer playtest runs December 10–17, 2026 with 1v1 real-time battles, six nations, ten army decks and three battlefields. Request access on the Steam page — auto-approved."
+      "accent": "#6B7280"
     },
     {
       "id": "hordeguard-winds-of-the-north-playtest-2",
@@ -690,11 +758,11 @@
         "Action",
         "Co-op"
       ],
+      "desc_de": "Wikinger-Action-Tower-Defense von Black Deer Games (Daedalic): Verteidigt euer Dorf gegen Raids, erkundet die Umgebung und baut eure Helden mit neuen passiven Fähigkeiten aus – solo oder im lokalen Split-Screen-Koop. Der zweite öffentliche Playtest ist seit dem 1. Dezember 2026 live und läuft bis 3. Januar 2027, mit Enemy Raids, Wellen-Fortsetzung und 15 Sprachen. Zugang auf der Steam-Seite anfordern – bisherige Anmeldungen bleiben gültig.",
+      "desc_en": "Viking action tower defense from Black Deer Games (Daedalic): defend your village against raids, explore the surroundings and build up your heroes with new passive abilities — solo or in local split-screen co-op. The second public playtest has been live since December 1, 2026 and runs until January 3, 2027, with enemy raids, wave resumption and 15 languages. Request access on the Steam page — existing sign-ups stay valid.",
       "url": "https://store.steampowered.com/app/3618000/Hordeguard_Winds_of_the_North/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618000/5886c66def78b1bbd1abdb200cdc8d65a9e493bb/header_alt_assets_1.jpg",
-      "accent": "#5E7994",
-      "desc_de": "Wikinger-Action-Tower-Defense von Black Deer Games (Daedalic): Verteidigt euer Dorf gegen Raids, erkundet die Umgebung und baut eure Helden mit neuen passiven Fähigkeiten aus – solo oder im lokalen Split-Screen-Koop. Der zweite öffentliche Playtest ist seit dem 1. Dezember 2026 live und läuft bis 3. Januar 2027, mit Enemy Raids, Wellen-Fortsetzung und 15 Sprachen. Zugang auf der Steam-Seite anfordern – bisherige Anmeldungen bleiben gültig.",
-      "desc_en": "Viking action tower defense from Black Deer Games (Daedalic): defend your village against raids, explore the surroundings and build up your heroes with new passive abilities — solo or in local split-screen co-op. The second public playtest has been live since December 1, 2026 and runs until January 3, 2027, with enemy raids, wave resumption and 15 languages. Request access on the Steam page — existing sign-ups stay valid."
+      "accent": "#5E7994"
     },
     {
       "id": "four-loop-closed-beta-2",
@@ -707,11 +775,11 @@
         "Shooter",
         "Roguelite"
       ],
+      "desc_de": "Vier-Spieler-Koop-Shooter von Bad Robot Games (Regie: Mike Booth, Left 4 Dead): Kämpft gegen eine Alien-Invasion, die Menschen in Kristalle verwandelt – jeder gescheiterte Run lehrt euch dazu. Die zweite Closed Beta startet am 10. Dezember 2026 auf PS5 und PC (Steam, mit Cross-Play); Anmeldung weltweit offen, Einladungen in Wellen, ab 18 Jahren, unter NDA. Kein PS Plus nötig.",
+      "desc_en": "Four-player co-op shooter from Bad Robot Games (directed by Mike Booth, Left 4 Dead): fight an alien invasion turning humanity to crystal — every failed run teaches you something. The second closed beta starts December 10, 2026 on PS5 and PC (Steam, with cross-play); sign-ups open worldwide, invites in waves, ages 18+, under NDA. No PS Plus required.",
       "url": "https://play4loop.badrobotgames.com/signup/closed-beta2",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355360/3b7bb97ea9a71b0dce82ee64c25d0c5e1a28df9a/header.jpg",
-      "accent": "#14B8A6",
-      "desc_de": "Vier-Spieler-Koop-Shooter von Bad Robot Games (Regie: Mike Booth, Left 4 Dead): Kämpft gegen eine Alien-Invasion, die Menschen in Kristalle verwandelt – jeder gescheiterte Run lehrt euch dazu. Die zweite Closed Beta startet am 10. Dezember 2026 auf PS5 und PC (Steam, mit Cross-Play); Anmeldung weltweit offen, Einladungen in Wellen, ab 18 Jahren, unter NDA. Kein PS Plus nötig.",
-      "desc_en": "Four-player co-op shooter from Bad Robot Games (directed by Mike Booth, Left 4 Dead): fight an alien invasion turning humanity to crystal — every failed run teaches you something. The second closed beta starts December 10, 2026 on PS5 and PC (Steam, with cross-play); sign-ups open worldwide, invites in waves, ages 18+, under NDA. No PS Plus required."
+      "accent": "#14B8A6"
     },
     {
       "id": "beastopia-raiders-playtest",
@@ -904,14 +972,14 @@
       "id": "harbor-playtest",
       "title": "Harbor — Playtest (3.–6. Dez.)",
       "platform": "FirstLook",
-      "status": "Signups open",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "Indie",
         "Adventure"
       ],
-      "desc_de": "Neuer Playtest auf FirstLook (player.gg): Harbor von Castilva Games und Wandering Wizard – die Testrunde läuft vom 3. bis 6. Dezember 2026. Anmeldung über die FirstLook-Seite.",
-      "desc_en": "A new playtest on FirstLook (player.gg): Harbor by Castilva Games and Wandering Wizard — the test round runs December 3–6, 2026. Sign up via the FirstLook page.",
+      "desc_de": "Playtest auf FirstLook (player.gg): Harbor von Castilva Games und Wandering Wizard – die finale geschlossene Alpha-Testrunde lief vom 3. bis 6. Dezember 2026 und ist beendet.",
+      "desc_en": "A playtest on FirstLook (player.gg): Harbor by Castilva Games and Wandering Wizard — the final closed alpha test round ran December 3–6, 2026 and has ended.",
       "url": "https://player.gg/explore/games/431447-harbor",
       "image": null,
       "accent": "#2563EB"
@@ -4022,15 +4090,15 @@
       "id": "cinder-city-alpha-playtest",
       "title": "CINDER CITY — Closed Alpha Test II (4.–6. Dez.)",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": "2026-12-07T02:00:00Z",
       "tags": [
         "Shooter",
         "Open World",
         "Sci-Fi"
       ],
-      "desc_de": "Alpha-Playtest von NCs (NCSOFT) kinoreifem Open-World-Third-Person-Shooter im zerstörten Seoul der nahen Zukunft (BigFire Games): Die Anmeldung ist seit dem 30. November 2026 (PST) geschlossen – der Test selbst läuft vom 4. bis 6. Dezember 2026 (PST) für ausgewählte Spieler auf PC/Steam. Ab 18 Jahren, unter NDA.",
-      "desc_en": "Alpha playtest for NC's (NCSOFT) cinematic open-world third-person shooter set in a fallen near-future Seoul (BigFire Games): sign-ups closed on November 30, 2026 (PST) — the test itself runs December 4–6, 2026 (PST) for selected players on PC/Steam. Ages 18+, under NDA.",
+      "desc_de": "Alpha-Playtest von NCs (NCSOFT) kinoreifem Open-World-Third-Person-Shooter im zerstörten Seoul der nahen Zukunft (BigFire Games): Die Anmeldung ist seit dem 30. November 2026 (PST) geschlossen – der Test selbst lief vom 4. bis 6. Dezember 2026 (PST) für ausgewählte Spieler auf PC/Steam. Ab 18 Jahren, unter NDA.",
+      "desc_en": "Alpha playtest for NC's (NCSOFT) cinematic open-world third-person shooter set in a fallen near-future Seoul (BigFire Games): sign-ups closed on November 30, 2026 (PST) — the test itself ran December 4–6, 2026 (PST) for selected players on PC/Steam. Ages 18+, under NDA.",
       "url": "https://store.steampowered.com/app/4651830/CINDER_CITY/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651830/0890d231798f7b24a48c10372187beed241af7f2/header.jpg",
       "accent": "#E85D26"
@@ -4171,5 +4239,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-06T08:40:37Z"
+  "updated": "2026-12-07T08:38:53Z"
 }
