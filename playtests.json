@@ -1,6 +1,142 @@
 {
   "playtests": [
     {
+      "id": "rewinding-cadence-closed-beta",
+      "title": "Rewinding Cadence — First Loop Closed Beta",
+      "platform": "PC",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Time Loop",
+        "Open World"
+      ],
+      "desc_de": "Zeitreise-Open-World-RPG von Saroasis Studios, am 8. Dezember 2026 enthüllt: Als Recursor sterbt ihr und schreibt mit jedem Tod neu, was geschehen ist – Würfelwürfe formen die Story, an eurer Seite kämpft ein Eidolon. Die Anmeldung für den First Loop Closed Beta Test (PC, Englisch/Japanisch) ist seit dem 8. Dezember 2026 über die offizielle Seite offen; ein Beta-Termin ist noch nicht angekündigt.",
+      "desc_en": "A time-loop open-world RPG from Saroasis Studios, revealed on December 8, 2026: as the Recursor you die and rewrite what happened with every death — dice rolls shape the story and an Eidolon fights at your side. Sign-ups for the First Loop Closed Beta Test (PC, English/Japanese) opened on December 8, 2026 via the official site; beta dates have not been announced yet.",
+      "url": "https://rewindingcadence.com/landing",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808620/740919227fc2b3f2be8797a1521ccf66e57aa534/header.jpg",
+      "accent": "#9333EA"
+    },
+    {
+      "id": "fortune-teller-simulator-playtest",
+      "title": "Fortune Teller Simulator — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "Indie",
+        "Occult"
+      ],
+      "desc_de": "Okkulte Simulation von Antagonist Studio (Publisher Shoreline Games): Im viktorianischen London lest ihr Nacht für Nacht die Seelen eurer Besucher, deckt ihre Geheimnisse auf und schreibt ihr Schicksal. Der offene Playtest ist am 7. Dezember 2026 im Rahmen des Choose-Wisely-Festivals gestartet – Zugang auf der Steam-Seite anfordern; Release 2027.",
+      "desc_en": "An occult simulation from Antagonist Studio (publisher Shoreline Games): in Victorian London you read your visitors' souls night after night, uncover their secrets and write their fate. The open playtest launched on December 7, 2026 as part of the Choose Wisely festival — request access on the Steam page; release in 2027.",
+      "url": "https://store.steampowered.com/app/3908130/Fortune_Teller_Simulator/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3908130/b0127a2e50c029a6b97de8dc29bce19b73543cd1/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "the-peninsulas-downfall-playtest",
+      "title": "The Peninsula's Downfall — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Strategy",
+        "Simulation",
+        "Indie"
+      ],
+      "desc_de": "Grand-Strategy-Simulation von DNCG: Nach einem brutalen Bürgerkrieg in den 2020ern ist die Republik Korea Geschichte – auf der geteilten Halbinsel des Jahres 2030 führt ihr eine Nation mit eigenem Schicksal, kommandiert Divisionen und baut eure Streitkräfte auf. Die Anmeldung zum Steam-Playtest ist seit dem 7. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern); Release ist für Q1 2027 geplant.",
+      "desc_en": "A grand strategy simulation from DNCG: after a brutal civil war in the 2020s, the Republic of Korea is gone — on the divided peninsula of 2030 you lead a nation with a fate of its own, command your divisions and build up your forces. Registration for the Steam playtest opened December 7, 2026 (request access on the Steam page); release is planned for Q1 2027.",
+      "url": "https://store.steampowered.com/app/5517510/The_Peninsulas_Downfall/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517510/31fddfb02931be107aab37d0ff53277f7126527d/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "elroy-king-of-the-jungle-playtest",
+      "title": "Elroy: King of the Jungle — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Point & Click",
+        "Casual"
+      ],
+      "desc_de": "Ein brandneues 30 Jahre altes Spiel von Headbone Interactive: Das animierte Point-&-Click-Abenteuer im 90er-Stil – Bruchlandung im gefährlichen Dschungel mit Elroy, seinem Sidekick Blue und seinem nervigen kleinen Bruder Slim. Löst Rätsel, überlebt verrückte Katastrophen und bringt alle sicher nach Hause. Die Anmeldung zum Steam-Playtest ist seit dem 7. Dezember 2026 offen; Release im Januar 2027.",
+      "desc_en": "A brand-new 30-year-old game from Headbone Interactive: the animated 90s-style point-and-click adventure — crash-land in a dangerous jungle with Elroy, his sidekick Blue and his annoying little brother Slim. Solve puzzles, survive crazy calamities and bring everyone home safe. Registration for the Steam playtest opened December 7, 2026; release in January 2027.",
+      "url": "https://store.steampowered.com/app/5244970/Elroy_King_of_the_Jungle/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244970/d194804df009a6757230875d7d7850f02ac29e3f/header.jpg",
+      "accent": "#059669"
+    },
+    {
+      "id": "seven-nights-on-the-steppe-playtest",
+      "title": "Seven Nights on the Steppe — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Simulation",
+        "Cozy"
+      ],
+      "desc_de": "Gemütliches Story-Spiel von dokind über einen Sommer bei den Großeltern in der mongolischen Steppe: Tagsüber lernt ihr die alten Wege mit euren eigenen Händen, nachts erzählt Großvater ein Märchen und ihr träumt euch hinein – in die Geschichte eines fünfzehnköpfigen Mangas. Die Anmeldung zum Steam-Playtest ist seit dem 7. Dezember 2026 offen; Release im Juli 2027.",
+      "desc_en": "A cozy story game from dokind about one summer with your grandparents on the Mongolian steppe: by day you learn the old ways with your own hands, by night Grandpa tells a folktale and you dream your way into it — the tale of a fifteen-headed mangas. Registration for the Steam playtest opened December 7, 2026; release in July 2027.",
+      "url": "https://store.steampowered.com/app/5245480/Seven_Nights_on_the_Steppe/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245480/851944226bf659dcfc2c54dd35fefb2a53189301/header.jpg",
+      "accent": "#D97706"
+    },
+    {
+      "id": "code-grid-playtest",
+      "title": "Code Grid — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Puzzle",
+        "Programming",
+        "Strategy"
+      ],
+      "desc_de": "Programmier-Puzzle von NanQi ganz ohne echtes Coding: Platziert Anweisungen auf einem Raster, plant den Weg und lasst die Maschine eurer Logik folgen – mit einfachen Befehlen baut ihr Schleifen, Bedingungen und Datenverarbeitung auf immer weniger Platz. Die Anmeldung zum Steam-Playtest ist seit dem 7. Dezember 2026 offen; Release im Juli 2027.",
+      "desc_en": "A programming puzzle game from NanQi with no traditional coding required: place instructions on a grid, plan the path and let the machine follow your logic — simple commands build loops, conditions and data processing in increasingly limited space. Registration for the Steam playtest opened December 7, 2026; release in July 2027.",
+      "url": "https://store.steampowered.com/app/5177880/Code_Grid/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177880/4c5a8daf79f3feb86c046c6b1ca987c802ba9b66/header.jpg",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "tiny-paws-big-shadows-playtest",
+      "title": "Tiny Paws, Big Shadows — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Stealth",
+        "Exploration"
+      ],
+      "desc_de": "Abenteuer von Studio 90 aus der Sicht einer winzigen Prärie-Maus: Schleicht durch hohes Gras, versteckt euch in den Schatten, überlistet jagende Vögel und findet sichere Wege durch eine wunderschöne, aber gefährliche Wildnis. Die Anmeldung zum Steam-Playtest ist seit dem 6. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern).",
+      "desc_en": "An adventure from Studio 90 seen through the eyes of a tiny prairie mouse: sneak through tall grass, hide in the shadows, outsmart hunting birds and find safe paths through a beautiful but dangerous wilderness. Registration for the Steam playtest opened December 6, 2026 (request access on the Steam page).",
+      "url": "https://store.steampowered.com/app/5433390/Tiny_Paws_Big_Shadows/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433390/f766554daebdf4e8f3e895e6cc408b72a8f7488a/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "new-science-playtest",
+      "title": "New Science — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Card Game",
+        "Discovery",
+        "Casual"
+      ],
+      "desc_de": "Entdeckungs-Kartenspiel von Agapo Games: Kombiniert illustrierte Karten in einer offenen Welt der Entdeckungen, folgt Zielen durch 16 Zeitalter oder experimentiert frei mit jeder gefundenen Karte – baut eure Sammlung auf, handelt mit anderen Spielern und macht Entdeckungen, die noch niemand gemacht hat. Die Anmeldung zum Steam-Playtest ist seit dem 5. Dezember 2026 offen; Release im März 2027.",
+      "desc_en": "A discovery card game from Agapo Games: combine illustrated cards in an open-ended world of discovery, follow targets through 16 Ages or experiment freely with every card you find — build your collection, trade with other players and make discoveries nobody has made before. Registration for the Steam playtest opened December 5, 2026; release in March 2027.",
+      "url": "https://store.steampowered.com/app/4731610/New_Science/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731610/bd8e3977167f38bac93cf6f3a0a96cb7639054b1/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
       "id": "po-una-playtest",
       "title": "Po Una: Idle Tower RPG — Playtest",
       "platform": "Steam",
@@ -395,7 +531,7 @@
       "id": "darkswarm-playtest",
       "title": "DarkSwarm — Closed Alpha (8.–22. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Shooter",
@@ -412,7 +548,7 @@
       "id": "the-division-resurgence-horde-experiment",
       "title": "The Division Resurgence — The Horde Experiment (8.–23. Dez.)",
       "platform": "Mobile",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Shooter",
@@ -4073,7 +4209,7 @@
       "id": "embers-of-the-uncrowned-playtest",
       "title": "Embers of the Uncrowned — Global Steam Playtest",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": "2026-12-11T14:59:00Z",
       "tags": [
         "MMORPG",
@@ -4225,19 +4361,19 @@
       "id": "the-bell-tolls-playtest",
       "title": "The Bell Tolls — Playtest",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "RPG",
         "Roguelike",
         "Turn-Based"
       ],
-      "desc_de": "Rundenbasiertes Party-Roguelike-RPG von Nooro Games auf Basis des 5e-Regelwerks: Jede Mitternacht läutet die Glocke und die Korruption breitet sich aus. Die Anmeldung für den Playtest (Start im Dezember) ist auf der Steam-Seite offen – Zugang kommt in Wellen, enthalten ist der Goblin-Sumpf-Dungeon mit Kämpfer, Magier und Kleriker.",
-      "desc_en": "Turn-based party roguelike RPG from Nooro Games built on the 5e ruleset: every midnight the Bell tolls and the Corruption spreads. Sign-ups for the playtest (starting in December) are open on the Steam page — access goes out in waves, and the build includes the Goblin Swamp dungeon with the Fighter, Wizard and Cleric.",
+      "desc_de": "Rundenbasiertes Party-Roguelike-RPG von Nooro Games auf Basis des 5e-Regelwerks: Jede Mitternacht läutet die Glocke und die Korruption breitet sich aus. Der kostenlose Steam-Playtest ist seit dem 7. Dezember 2026 für alle offen (während des Dark Academia Fair auf Steam, 7.–14. Dezember) – enthalten ist das Goblin-Sumpf-Biom mit Kämpfer, Magier und Kleriker; Release ist für 2027 geplant.",
+      "desc_en": "Turn-based party roguelike RPG from Nooro Games built on the 5e ruleset: every midnight the Bell tolls and the Corruption spreads. The free Steam playtest opened to everyone on December 7, 2026 (during Steam's Dark Academia Fair, December 7–14) — it includes the Goblin Swamp biome with the Fighter, Wizard and Cleric; release is planned for 2027.",
       "url": "https://store.steampowered.com/app/5123990/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123990/77d98a895dc5b206da0904354890889a7b2b9049/header.jpg",
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-07T08:38:53Z"
+  "updated": "2026-12-08T11:53:45Z"
 }
