@@ -1,6 +1,202 @@
 {
   "playtests": [
     {
+      "id": "station-58-playtest",
+      "title": "Station 58 — Playtest",
+      "platform": "Steam",
+      "status": "Coming soon",
+      "deadline": null,
+      "tags": [
+        "Puzzle",
+        "Adventure",
+        "Cozy",
+        "Co-op"
+      ],
+      "desc_de": "Gemütliches Puzzle-Abenteuer von Amber Originals (Amber): Als Park-Rangerin Starla Pines und ihr riesiger Roboter-Freund Shorty setzt ihr den Barcadero National Park wieder zusammen, nachdem eine Katastrophe ganze Landstücke in den Himmel gerissen hat – solo oder im Couch-Koop, mit Alien-Würfel-Rätseln. Der kostenlose Steam-Playtest öffnet am 9. Dezember 2026 um 15:00 Uhr MEZ für alle.",
+      "desc_en": "A cozy puzzle adventure from Amber Originals (Amber): as park ranger Starla Pines and her giant robot friend Shorty, you piece Barcadero National Park back together after a disaster tore whole sections of it into the sky — solo or in couch co-op, solving alien cube puzzles. The free Steam playtest opens for everyone on December 9, 2026 at 3 PM CET.",
+      "url": "https://store.steampowered.com/app/3757660/Station_58/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3757660/96a57461ef399862cc32bfcb33d2fcbfc1376ecb/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "the-archives-of-trevosa-playtest",
+      "title": "The Archives of Trevosa — Open Playtest (until Dec 17)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Puzzle",
+        "Narrative",
+        "Deduction",
+        "Indie"
+      ],
+      "desc_de": "Narratives Deduktions- und Übersetzungs-Puzzle von Jamwitch (Publisher Inner Pocket): Durchsucht das königliche Archiv, entschlüsselt die Sprache Trevosas und findet den wahren Thronerben – die erweiterte Steam-Version bringt neue Illustrationen, Musik und einen nie gesehenen Epilog. Der offene Playtest läuft auf Steam bis zum 17. Dezember 2026; Release 2027.",
+      "desc_en": "A narrative deduction and translation puzzle from Jamwitch (publisher Inner Pocket): search the royal archives, decipher the Trevosan language and uncover the true heir to the throne — the expanded Steam edition adds new illustrations, music and a never-before-seen epilogue. The open playtest runs on Steam until December 17, 2026; full release in 2027.",
+      "url": "https://store.steampowered.com/app/5308420/The_Archives_of_Trevosa/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308420/67f7bdd5a4c04b7622dcd4d049786a44663dcb54/header.jpg",
+      "accent": "#92400E"
+    },
+    {
+      "id": "nutopia-playtest",
+      "title": "Nutopia — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Simulation",
+        "City Builder",
+        "Survival",
+        "Strategy"
+      ],
+      "desc_de": "Eichhörnchen-Survival-City-Builder von Irregular Shapes: Jede Ressource rollt – baut schwerkraftgetriebene Nuss-Bahnen durch die Äste eines riesigen lebenden Baums, lasst eure Eichhörnchen-Kolonie wachsen und bunkert genug Vorräte, um den Winter zu überstehen und das Grey Creep zu heilen. Die Anmeldung zum Steam-Playtest ist seit dem 8. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern).",
+      "desc_en": "A squirrel survival city-builder from Irregular Shapes where every resource rolls: design gravity-driven nut-tracks across the branches of a giant living tree, grow a squirrel colony and stockpile enough to outlast the winter while healing the Grey Creep. Registration for the Steam playtest opened December 8, 2026 (request access on the Steam page).",
+      "url": "https://store.steampowered.com/app/4459870/Nutopia/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459870/af42ea4eee012d18b6b1db8e4da90b8101776441/header.jpg",
+      "accent": "#D97706"
+    },
+    {
+      "id": "battle-shrimp-playtest",
+      "title": "BATTLE SHRIMP — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Shooter",
+        "Casual"
+      ],
+      "desc_de": "Chaotisches Unterwasser-Shooting von KAYAC Inc.: Wenn du eine Garnele bist, kämpfe! Bewaffnete Shrimps, ein Kampfsystem, bei dem Angriff und Ausweichen eins sind, und eine Vielzahl an Waffen auf dem Weg zur stärksten Garnele. Der Steam-Playtest ist seit dem 8. Dezember 2026 mit Sofortzugang live; Release im Dezember 2026.",
+      "desc_en": "A chaotic underwater shooting battle game from KAYAC Inc.: if you're a shrimp, fight! Gun-toting shrimp, a variety of weapons and a unique combat system where attack and evasion are one, on the way to becoming the strongest shrimp. The Steam playtest has been live with instant access since December 8, 2026; release in December 2026.",
+      "url": "https://store.steampowered.com/app/5212790/BATTLE_SHRIMP/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212790/c4d536147c33e6888fc7f1e46a3f998feb538c5c/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "luna-playtest",
+      "title": "L.U.N.A. — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Free to Play",
+        "Space",
+        "Idle",
+        "Simulation"
+      ],
+      "desc_de": "Free-to-play-Weltraumspiel von Luna Interactive: Baut die Raumstation Nova Prime Deck für Deck aus, brütet Haustiere aus, fangt goldene Frachter und springt durchs Wurmloch ins Herz der Galaxis – eure Crew arbeitet weiter, während ihr weg seid. Der Steam-Playtest ist seit dem 8. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A free-to-play space game from Luna Interactive: build the Nova Prime space station deck by deck, hatch pets, catch golden freighters and jump through the wormhole to the heart of the galaxy — your crew keeps working while you're away. The Steam playtest has been live with instant access since December 8, 2026.",
+      "url": "https://store.steampowered.com/app/5694980/LUNA/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5694980/30dc720aea1e09b2eaf0b1034fbaf478ff6ea336/header.jpg",
+      "accent": "#6366F1"
+    },
+    {
+      "id": "nitrania-playtest",
+      "title": "Nitrania — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Racing",
+        "Arcade",
+        "Split-Screen"
+      ],
+      "desc_de": "Arcade-Racer von Daniel Dorotik im 90er-Stil: Race. Boost. Unlock. – ein rasend schneller Grip-Racer mit 4-Spieler-Splitscreen. Meistert den Nitro, überholt 19 Rivalen, sammelt Punkte und schaltet Autos, Upgrades und mehr frei. Der Steam-Playtest ist seit dem 8. Dezember 2026 mit Sofortzugang live; Release 2027.",
+      "desc_en": "A 90s-inspired arcade racer from Daniel Dorotik: Race. Boost. Unlock. — a blazing-fast grip racer with 4-player split-screen. Master nitro to overtake 19 rivals, collect points and unlock cars and upgrades. The Steam playtest has been live with instant access since December 8, 2026; release in 2027.",
+      "url": "https://store.steampowered.com/app/3980930/Nitrania/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3980930/f876faac6d8e3e639f9a3963eb88e728de259245/header.jpg",
+      "accent": "#EC4899"
+    },
+    {
+      "id": "whisp-woods-playtest",
+      "title": "Whisp Woods — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Horror",
+        "Survival",
+        "Action",
+        "Indie"
+      ],
+      "desc_de": "Mystischer Third-Person-Survival-Horror von aftertone games: Ein Ermittler kehrt in seine Heimatstadt zurück, um eine Serie von Entführungen aufzuklären – und gerät in einen Fall, der mit einem Kult und Regierungsgeheimnissen verknüpft ist. Die Anmeldung zum Steam-Playtest ist seit dem 8. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern).",
+      "desc_en": "A mystical third-person survival horror game from aftertone games: an investigator returns to his hometown to look into a string of abductions and finds himself caught in a case tied to a cult and government secrets. Registration for the Steam playtest opened December 8, 2026 (request access on the Steam page).",
+      "url": "https://store.steampowered.com/app/3743700/Whisp_Woods/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743700/595cc5fc062b0c1734047ad523a36154ed297b62/header.jpg",
+      "accent": "#166534"
+    },
+    {
+      "id": "tiny-miners-playtest",
+      "title": "Tiny Miners — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Automation",
+        "Simulation",
+        "Casual",
+        "Incremental"
+      ],
+      "desc_de": "Automatisierungs-Simulation von Tiny Goblins: Baut Erze ab, automatisiert die Produktion und errichtet eine riesige unterirdische Fabrik – managt Zwerge, erstellt Produktionsketten, schaltet inkrementelle Upgrades frei und lasst euer Bergbau-Imperium wachsen. Der Steam-Playtest ist seit dem 8. Dezember 2026 mit Sofortzugang live; Release 2027.",
+      "desc_en": "An automation simulation from Tiny Goblins: mine ores, automate production and build a massive underground factory — manage dwarves, create production chains, unlock incremental upgrades and grow your mining empire. The Steam playtest has been live with instant access since December 8, 2026; release in 2027.",
+      "url": "https://store.steampowered.com/app/4130640/Tiny_Miners/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4130640/7a3979e372b4c28144c71f213560d59babad5bd7/header.jpg",
+      "accent": "#B45309"
+    },
+    {
+      "id": "footy-strategy-playtest",
+      "title": "Footy Strategy — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Sports",
+        "Strategy",
+        "Free to Play",
+        "Turn-Based"
+      ],
+      "desc_de": "Free-to-play rundenbasiertes Taktik-Fußballspiel von ToniGames: Positionierung, Passwege und kluge Raumnutzung zählen mehr als Reflexe – gründet euren Club und denkt eure Gegner in fokussierten Matches aus. Der Steam-Playtest ist seit dem 8. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A free-to-play turn-based tactical football game from ToniGames where positioning, passing lanes and smart use of space matter more than reflexes: create your club and outthink opponents in focused matches. The Steam playtest has been live with instant access since December 8, 2026.",
+      "url": "https://store.steampowered.com/app/4719040/Footy_Strategy/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719040/4853ef9ae61a84c3b55528ced8766c5b7879bd40/header.jpg",
+      "accent": "#16A34A"
+    },
+    {
+      "id": "hardwood-life-playtest",
+      "title": "HardWood Life — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Sports",
+        "RPG",
+        "Simulation",
+        "Basketball"
+      ],
+      "desc_de": "Basketball-Karriere-RPG von Tallen games: Startet als Highschool-Hoffnung und spielt euch über die Draft Night und die Profis bis in die Hall of Fame – gewinnt das Vertrauen eures Coaches, übersteht Verletzungen und Trades und baut euch ein Leben abseits des Courts auf. Die Anmeldung zum Steam-Playtest ist seit dem 9. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern).",
+      "desc_en": "A basketball career RPG from Tallen games: start as a high school hopeful and play your way through draft night, the pros and into the Hall of Fame — earn your coach's trust, survive injuries and trades and build a life off the court. Registration for the Steam playtest opened December 9, 2026 (request access on the Steam page).",
+      "url": "https://store.steampowered.com/app/5319980/HardWood_Life/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319980/e034d307224bb9f15fb81ba847a775b3c84dd684/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "elroys-costume-closet-playtest",
+      "title": "Elroy's Costume Closet — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Casual",
+        "Retro",
+        "Dress-Up"
+      ],
+      "desc_de": "Der Headbone-Interactive-Klassiker von 1996 ist zurück, restauriert: Helft Elroy und Syd, das Camelian Theater zu retten – mixt wilde Outfits, um über 75 witzige, voll vertonte Szenen freizuschalten. Die Anmeldung zum Steam-Playtest ist seit dem 9. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern); Release im Januar 2027.",
+      "desc_en": "The 1996 Headbone Interactive classic is back, restored: help Elroy and Syd save the Camelian Theater — mix wild outfits to unlock 75+ funny, fully voiced scenes. Registration for the Steam playtest opened December 9, 2026 (request access on the Steam page); release in January 2027.",
+      "url": "https://store.steampowered.com/app/5233100/Elroys_Costume_Closet/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233100/29d8ad17f3496a05e4d569b68ba854ace22b6e3c/header.jpg",
+      "accent": "#DB2777"
+    },
+    {
       "id": "rewinding-cadence-closed-beta",
       "title": "Rewinding Cadence — First Loop Closed Beta",
       "platform": "PC",
@@ -480,7 +676,7 @@
       "id": "rescue-drone-simulator-playtest",
       "title": "Rescue Drone Simulator: Second Chance — Playtest (9.–20. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Simulation",
@@ -3937,17 +4133,17 @@
     {
       "id": "volt-survivors",
       "title": "V.O.L.T. Survivors",
-      "platform": "FirstLook",
-      "status": "Signups open",
+      "platform": "Steam",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Survivors",
         "Action",
         "Sci-fi"
       ],
-      "desc_de": "Stoppe eine galaxieweite Infestation: Als V.O.L.T.-Operator kombinierst du absurde Aufsätze zu bildschirmleerenden Builds. Playtest-Anmeldung über player.gg.",
-      "desc_en": "Stop a galaxy-wide infestation: deploy as a V.O.L.T. operator and combine game-breaking attachments into screen-clearing builds. Playtest sign-ups via player.gg.",
-      "url": "https://player.gg/playtests",
+      "desc_de": "Sci-Fi-Roguelike-Action von MeepMeep Games: Stoppt als V.O.L.T.-Operatoren allein oder im 4-Spieler-Koop eine galaxieweite Infestation und kombiniert absurde Aufsätze zu bildschirmleerenden Builds. Der neueste öffentliche Steam-Playtest läuft seit dem 9. Dezember 2026 mit Sofortzugang für alle (automatisch genehmigt, inkl. japanischer Sprachunterstützung); Release 2027.",
+      "desc_en": "A sci-fi roguelike action game from MeepMeep Games: deploy solo or in 4-player co-op as V.O.L.T. Operators, stop a galaxy-wide infestation and combine game-breaking attachments into screen-clearing builds. The latest public Steam playtest has been live since December 9, 2026 with instant access for everyone (auto-approved, Japanese language support included); release in 2027.",
+      "url": "https://store.steampowered.com/app/4934810/VOLT_Survivors/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934810/ff4b2657e29d156d4303152e88ef0529e51e254d/header.jpg?t=1793637369",
       "accent": "#00E5FF"
     },
@@ -4375,5 +4571,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-08T11:53:45Z"
+  "updated": "2026-12-09T08:39:57Z"
 }
