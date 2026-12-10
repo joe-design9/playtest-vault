@@ -1,10 +1,219 @@
 {
   "playtests": [
     {
+      "id": "robots-everywhere-playtest",
+      "title": "ROBOTS EVERYWHERE! — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Hidden Object",
+        "Point & Click",
+        "Relaxing",
+        "Solarpunk"
+      ],
+      "desc_de": "Entspanntes Wimmelbild-Abenteuer von Nova Ilha Estúdio: Durchsuche wunderschöne isometrische Szenen nach versteckten Objekten, während die Menschheit leise verschwindet und Roboter die Erde erben – eine Solarpunk-Reise, in der jedes Objekt eine Geschichte erzählt. Die Anmeldung zum Steam-Playtest ist seit dem 9. Dezember 2026 offen (Zugang anfordern).",
+      "desc_en": "A relaxing hidden-object journey from Nova Ilha Estúdio: search beautiful isometric scenes as humanity quietly fades and robots inherit the Earth — a solarpunk journey where every object tells a story. Registration for the Steam playtest opened December 9, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/4502980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502980/65fff81ea14ee3d0d70e15f2b03b6ee354b6c601/header.jpg",
+      "accent": "#059669"
+    },
+    {
+      "id": "3souls-playtest",
+      "title": "3Souls — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action RPG",
+        "Isometric",
+        "Adventure"
+      ],
+      "desc_de": "Isometrisches Action-RPG von Next Genuim an der Kreuzung vergessener Technologie und Magie: Führe drei Helden durch die Geheimnisse eines schwebenden Archipels, baue dein Lager aus und schalte ihr Potenzial frei. Die Anmeldung zum Steam-Playtest ist offen (Zugang auf der Steam-Seite anfordern); Release 2027 geplant.",
+      "desc_en": "An isometric action RPG from Next Genuim set at the crossroads of forgotten technology and magic: guide three heroes through the mysteries of a floating archipelago, upgrade your camp and unlock their potential. Registration for the Steam playtest is open (request access on the Steam page); release planned for 2027.",
+      "url": "https://store.steampowered.com/app/3586730/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586730/310f40fcdb62cf752af243fa6c67f7b1507f635a/header.jpg",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "gigglebone-gang-pantsylvania-playtest",
+      "title": "The Gigglebone Gang: Pantsylvania — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Point & Click",
+        "Retro",
+        "Family"
+      ],
+      "desc_de": "Restaurierter Point-&-Click-Edutainment-Klassiker von 1995 von Headbone Interactive: In Pantsylvania sind Hosen ernsthafte Angelegenheit – zehn Orte und 50 Aktivitäten mit Mitsing-Songs, Wimmelbildern und interaktiven Geschichten. Die Anmeldung zum Steam-Playtest ist seit dem 10. Dezember 2026 offen (Zugang anfordern).",
+      "desc_en": "A fully restored 1995 point-and-click edutainment classic from Headbone Interactive: in Pantsylvania everybody's pants are serious business — ten locales and 50 activities with sing-along songs, hidden-object hunts and interactive stories. Registration for the Steam playtest opened December 10, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/5442080/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442080/adc559cdd4278d13e0d0482cbbab9917360a38b9/header.jpg",
+      "accent": "#DB2777"
+    },
+    {
+      "id": "loaded-bones-playtest",
+      "title": "Loaded Bones — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Roguelite",
+        "Dice",
+        "Deckbuilder"
+      ],
+      "desc_de": "Push-your-luck-Poker-Würfel-Roguelite von Hen House Studios: Baue starke Synergien, manipuliere deine Würfel, riskiere deine Gewinne für absurde Scores und besiege den Teufel in acht verwunschenen Zielen. Die Anmeldung zum Steam-Playtest ist seit dem 10. Dezember 2026 offen (Zugang anfordern); Release am 18. Januar 2027 geplant.",
+      "desc_en": "A push-your-luck poker dice roguelite from Hen House Studios: build powerful synergies, manipulate your dice, unleash supernatural abilities and risk your winnings for outrageous scores across eight haunted destinations to beat the Devil. Registration for the Steam playtest opened December 10, 2026 (request access); release planned for January 18, 2027.",
+      "url": "https://store.steampowered.com/app/5482580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482580/ca10b431378562b899fd397e27f652012b92e891/header.jpg",
+      "accent": "#991B1B"
+    },
+    {
+      "id": "hoot-playtest",
+      "title": "Hoot — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Adventure",
+        "Exploration",
+        "Cozy"
+      ],
+      "desc_de": "Abenteuer von ustwo games: Schwing dich als süße kleine Eule in die Lüfte, die Tieren helfen will, aber kein Desaster vorhersehen kann – fliege über die französische Landschaft und erledige skurrile Jobs auf prekäre, chaotische Weise. Die Anmeldung zum Steam-Playtest ist seit dem 9. Dezember 2026 offen (Zugang anfordern).",
+      "desc_en": "An adventure from ustwo games: take to the skies as a cute little owl with a passion for helping fellow animals and an inability to predict disaster — fly around the French countryside taking on peculiar jobs in precarious, chaotic ways. Registration for the Steam playtest opened December 9, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/4536860/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4536860/eb4ad2f170dff1159aa745751ad2206563faaeb2/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "golden-tides-playtest",
+      "title": "Golden Tides — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "MOBA",
+        "Action",
+        "Pirates",
+        "Multiplayer"
+      ],
+      "desc_de": "Piraten-MOBA von Psychedelic Games: Vergiss alles, was du über MOBAs weißt – sammle deine Crew und stürze dich in explosive 4v4-Schlachten zu Land und zur See, mit epischen Schiffskämpfen in 20–25-minütigen Fahrten. Die Anmeldung zum Steam-Playtest ist seit dem 10. Dezember 2026 offen (Zugang anfordern).",
+      "desc_en": "A pirate MOBA from Psychedelic Games: forget everything you know about MOBAs — gather your crew and charge into explosive 4v4 battles across land and sea, with epic ship battles in 20–25 minute voyages. Registration for the Steam playtest opened December 10, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/3650580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3650580/a32aa4f5ec399fd14f1676b9fb145e00d4a5ed98/header.jpg",
+      "accent": "#0284C7"
+    },
+    {
+      "id": "hollowlight-playtest",
+      "title": "Hollowlight — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Tower Defense",
+        "Bullet Hell",
+        "Survivors-like"
+      ],
+      "desc_de": "Mix aus Tower Defense, Bullet-Hell und Survivors-like von Somewhat Incognito: Sammle tagsüber Materialien, kämpfe gegen Monster und werde stärker – nachts baust du Türme, um Lanes gegen Horden zu verteidigen. Der Steam-Playtest ist seit dem 10. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "A blend of tower defense, bullet-hell and survivors-like from Somewhat Incognito: by day gather materials, battle monsters and gain power; by night assemble towers to defend lanes against hordes. The Steam playtest went live with instant access on December 10, 2026.",
+      "url": "https://store.steampowered.com/app/5639540/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639540/d0beaeb35040a6a15130f1005c6a0ee83071c034/header.jpg",
+      "accent": "#CA8A04"
+    },
+    {
+      "id": "ardenfall-playtest",
+      "title": "Ardenfall — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Open World",
+        "First-Person"
+      ],
+      "desc_de": "First-Person-Open-World-RPG von Spellcast Studios, inspiriert von klassischen Elder-Scrolls-Spielen: Erkunde windgepeitschte Ebenen und vergessene Dungeons und forme dein Schicksal mit Stahl, Magie oder Überredungskunst. Die Anmeldung zum Steam-Playtest ist seit dem 10. Dezember 2026 offen (Zugang anfordern); Release am 25. Januar 2027 geplant.",
+      "desc_en": "A first-person open-world RPG from Spellcast Studios inspired by classic Elder Scrolls games: explore windswept plains and forgotten dungeons and forge your path with steel, magic or persuasion. Registration for the Steam playtest opened December 10, 2026 (request access); release planned for January 25, 2027.",
+      "url": "https://store.steampowered.com/app/1154960/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154960/e5395b0ab67ba7477771edb19fe1b4427d783b0e/header.jpg",
+      "accent": "#0F766E"
+    },
+    {
+      "id": "traffic-check-playtest",
+      "title": "Traffic Check — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Racing",
+        "Arcade",
+        "Multiplayer"
+      ],
+      "desc_de": "Arcade-Racer von Dream Mix Games, in dem Verkehr deine Waffe ist: Ramme Autos ineinander, schalte Rivalen aus und sammle auch nach dem Crash weiter Punkte – auf prozedural generierten Strecken, solo, online oder im 4-Spieler-Splitscreen. Der Steam-Playtest ist seit dem 10. Dezember 2026 mit Sofortzugang live.",
+      "desc_en": "An arcade racer from Dream Mix Games where traffic is your weapon: slam cars together, take out rivals, cause pile-ups and keep scoring after you crash — on procedurally generated tracks, solo, online or in 4-player splitscreen. The Steam playtest went live with instant access on December 10, 2026.",
+      "url": "https://store.steampowered.com/app/5201440/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5201440/4d61ed111e46c75c7efcdd0a9cd257cf2020d287/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "ascendants-of-midian-playtest",
+      "title": "Ascendants of Midian — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Deckbuilder",
+        "Roguelike",
+        "Strategy",
+        "Dark Fantasy"
+      ],
+      "desc_de": "Dark-Fantasy-Roguelike-Deckbuilder mit Auto-Battles von RedBoon: Stelle eine Armee auf und reise in die Vergangenheit, um eine Welt zurückzuerobern, die von der Brut eines gefallenen Sterns überrannt wurde. Die Anmeldung zum Steam-Playtest ist seit dem 10. Dezember 2026 offen (Zugang auf der Steam-Seite anfordern).",
+      "desc_en": "A dark fantasy roguelike deckbuilder with automatic battles from RedBoon: raise an army and travel into the past to reclaim a world overrun by the spawn of a fallen star. Registration for the Steam playtest opened December 10, 2026 (request access on the Steam page).",
+      "url": "https://store.steampowered.com/app/5590100/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590100/5c7296d15d96b119b8952b4a5e6e6c4fc5f69b8d/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "everbloom-playtest",
+      "title": "Everbloom — Closed Playtest",
+      "platform": "FirstLook",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Farming",
+        "Cozy",
+        "Simulation",
+        "Co-op"
+      ],
+      "desc_de": "Süße, gemütliche Social-Farming-Sim von Torbie: Züchte Popcorn direkt an der Pflanze, mache Schokomilch, indem du Kühe mit Schokoriegeln fütterst, und baue, dekoriere und erkunde allein oder mit Freunden. Die geschlossenen Playtests laufen über FirstLook (everbloom.firstlook.gg) – Anmeldung offen, Einladungen in Wellen, Plätze begrenzt.",
+      "desc_en": "A cute, cozy social farming sim from Torbie: grow popcorn right on the plant, make chocolate milk by feeding cows candy bars, and grow, build, decorate and explore solo or with friends. Closed playtests run via FirstLook (everbloom.firstlook.gg) — sign-ups open, invites in waves, spots limited.",
+      "url": "https://everbloom.firstlook.gg",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891280/e4c9dbb41de275cf368ec8fec98ca4b66a7f00b4/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "enginefall-playtest",
+      "title": "Enginefall — December Community Playtest (10.–14. Dez.)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Multiplayer",
+        "Trains"
+      ],
+      "desc_de": "Session-basiertes Survival von Red Rover Interactive: Lebe auf deinem eigenen Zug, boarde kolossale Titan Trains und kämpfe, baue und plündere Ressourcen. Der geschlossene Community-Playtest läuft vom 10. bis 14. Dezember 2026 (Server NA & EU, Friend Invites aktiv) – den garantierten Key gibt es über die Enginefall-Rewards-Seite, Steam-Anfragen allein garantieren keinen Zugang.",
+      "desc_en": "Session-based survival from Red Rover Interactive: live aboard your own train, board colossal Titan Trains to fight, build, craft and steal resources. The closed community playtest runs December 10–14, 2026 (NA & EU servers, friend invites enabled) — get a guaranteed key via the Enginefall Rewards site; requesting on Steam alone does not guarantee access.",
+      "url": "https://store.steampowered.com/app/2437390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437390/908cf21a5f3bec81694fcd8ac3c4e2c6f335e94e/header.jpg",
+      "accent": "#B45309"
+    },
+    {
       "id": "station-58-playtest",
       "title": "Station 58 — Playtest",
       "platform": "Steam",
-      "status": "Coming soon",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Puzzle",
@@ -12,8 +221,8 @@
         "Cozy",
         "Co-op"
       ],
-      "desc_de": "Gemütliches Puzzle-Abenteuer von Amber Originals (Amber): Als Park-Rangerin Starla Pines und ihr riesiger Roboter-Freund Shorty setzt ihr den Barcadero National Park wieder zusammen, nachdem eine Katastrophe ganze Landstücke in den Himmel gerissen hat – solo oder im Couch-Koop, mit Alien-Würfel-Rätseln. Der kostenlose Steam-Playtest öffnet am 9. Dezember 2026 um 15:00 Uhr MEZ für alle.",
-      "desc_en": "A cozy puzzle adventure from Amber Originals (Amber): as park ranger Starla Pines and her giant robot friend Shorty, you piece Barcadero National Park back together after a disaster tore whole sections of it into the sky — solo or in couch co-op, solving alien cube puzzles. The free Steam playtest opens for everyone on December 9, 2026 at 3 PM CET.",
+      "desc_de": "Gemütliches Puzzle-Abenteuer von Amber Originals (Amber): Als Park-Rangerin Starla Pines und ihr riesiger Roboter-Freund Shorty setzt ihr den Barcadero National Park wieder zusammen, nachdem eine Katastrophe ganze Landstücke in den Himmel gerissen hat – solo oder im Couch-Koop, mit Alien-Würfel-Rätseln. Der kostenlose Steam-Playtest ist seit dem 9. Dezember 2026 (15:00 Uhr MEZ) für alle offen.",
+      "desc_en": "A cozy puzzle adventure from Amber Originals (Amber): as park ranger Starla Pines and her giant robot friend Shorty, you piece Barcadero National Park back together after a disaster tore whole sections of it into the sky — solo or in couch co-op, solving alien cube puzzles. The free Steam playtest has been open to everyone since December 9, 2026 at 3 PM CET.",
       "url": "https://store.steampowered.com/app/3757660/Station_58/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3757660/96a57461ef399862cc32bfcb33d2fcbfc1376ecb/header.jpg",
       "accent": "#0EA5E9"
@@ -404,7 +613,7 @@
       "id": "wyrmspan-playtest",
       "title": "Wyrmspan — First Public Playtest (10.–14. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": "2026-12-14T22:00:00Z",
       "tags": [
         "Strategy",
@@ -1066,7 +1275,7 @@
       "id": "systemic-war-playtest",
       "title": "Systemic War — Public Multiplayer Playtest (10.–17. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Strategy",
@@ -1100,15 +1309,15 @@
       "id": "four-loop-closed-beta-2",
       "title": "4:LOOP — Closed Beta 2 (ab 10. Dez.)",
       "platform": "PC",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Co-op",
         "Shooter",
         "Roguelite"
       ],
-      "desc_de": "Vier-Spieler-Koop-Shooter von Bad Robot Games (Regie: Mike Booth, Left 4 Dead): Kämpft gegen eine Alien-Invasion, die Menschen in Kristalle verwandelt – jeder gescheiterte Run lehrt euch dazu. Die zweite Closed Beta startet am 10. Dezember 2026 auf PS5 und PC (Steam, mit Cross-Play); Anmeldung weltweit offen, Einladungen in Wellen, ab 18 Jahren, unter NDA. Kein PS Plus nötig.",
-      "desc_en": "Four-player co-op shooter from Bad Robot Games (directed by Mike Booth, Left 4 Dead): fight an alien invasion turning humanity to crystal — every failed run teaches you something. The second closed beta starts December 10, 2026 on PS5 and PC (Steam, with cross-play); sign-ups open worldwide, invites in waves, ages 18+, under NDA. No PS Plus required.",
+      "desc_de": "Vier-Spieler-Koop-Shooter von Bad Robot Games (Regie: Mike Booth, Left 4 Dead): Kämpft gegen eine Alien-Invasion, die Menschen in Kristalle verwandelt – jeder gescheiterte Run lehrt euch dazu. Die zweite Closed Beta ist am 10. Dezember 2026 gestartet auf PS5 und PC (Steam, mit Cross-Play); Anmeldung weltweit offen, Einladungen in Wellen, ab 18 Jahren, unter NDA. Kein PS Plus nötig.",
+      "desc_en": "Four-player co-op shooter from Bad Robot Games (directed by Mike Booth, Left 4 Dead): fight an alien invasion turning humanity to crystal — every failed run teaches you something. The second closed beta started December 10, 2026 on PS5 and PC (Steam, with cross-play); sign-ups open worldwide, invites in waves, ages 18+, under NDA. No PS Plus required.",
       "url": "https://play4loop.badrobotgames.com/signup/closed-beta2",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355360/3b7bb97ea9a71b0dce82ee64c25d0c5e1a28df9a/header.jpg",
       "accent": "#14B8A6"
@@ -4571,5 +4780,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-09T08:39:57Z"
+  "updated": "2026-12-10T08:39:55Z"
 }
