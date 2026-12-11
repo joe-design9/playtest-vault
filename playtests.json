@@ -1,6 +1,74 @@
 {
   "playtests": [
     {
+      "id": "monster-hunter-wilds-ascendance-open-beta",
+      "title": "Monster Hunter Wilds: Ascendance — Open Beta Test",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": "2026-12-15T04:59:00Z",
+      "tags": [
+        "Action RPG",
+        "Co-op",
+        "Open Beta"
+      ],
+      "desc_de": "Capcoms offene Beta zur großen Erweiterung Ascendance (2027) für Monster Hunter Wilds – angekündigt bei The Game Awards 2026: Jage den neuen Araketa und den wiederkehrenden Ältesten Drachen Teostra und teste den neuen Boost Bracer. Der Test läuft vom 11. Dezember 2026, 05:00 UTC, bis 15. Dezember 2026, 04:59 UTC auf Steam, PS5 und Xbox Series X|S – kostenlos, Grundspiel nicht erforderlich.",
+      "desc_en": "Capcom's open beta for Monster Hunter Wilds' major Ascendance expansion (2027) — announced at The Game Awards 2026: hunt the new Araketa and the returning Elder Dragon Teostra and try the new Boost Bracer. The test runs from December 11, 2026, 05:00 UTC, to December 15, 2026, 04:59 UTC on Steam, PS5 and Xbox Series X|S — free, base game not required.",
+      "url": "https://store.steampowered.com/app/2246340/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c23f56f792a888e18851a9cc045f01d8d6eedf6c/header.jpg",
+      "accent": "#D97706"
+    },
+    {
+      "id": "nakwon-last-paradise-playtest",
+      "title": "NAKWON: LAST PARADISE — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Zombie",
+        "Survival",
+        "Multiplayer"
+      ],
+      "desc_de": "Multiplayer-Zombie-Survival von NEXON im urbanen Südkorea: Ziehe nachts in die Stadt, um Ressourcen zu sammeln, und verwalte tagsüber dein Shelter – vertraue niemandem, nicht einmal den Lebenden. Die Anmeldung zum Steam-Playtest ist seit dem 11. Dezember 2026 offen (Zugang anfordern); Release 2027 geplant.",
+      "desc_en": "A multiplayer zombie survival game from NEXON set in urban South Korea: venture into the city at night to scavenge and manage your shelter by day — trust no one, not even the living. Registration for the Steam playtest opened December 11, 2026 (request access); release planned for 2027.",
+      "url": "https://store.steampowered.com/app/2582960/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/bc08e9d47d7d2233680aa09e63eacf3b5384f2a5/header.jpg",
+      "accent": "#4D7C0F"
+    },
+    {
+      "id": "back-4-blood-2-playtest",
+      "title": "Back 4 Blood 2 — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "FPS",
+        "Co-op",
+        "Zombies"
+      ],
+      "desc_de": "Actiongeladener Koop-Horden-Shooter von Turtle Rock Studios: Erstelle deinen eigenen Cleaner mit persönlichem Loadout, halte die Horde mit einzigartigen Kampf-Fähigkeiten zurück und hilf der Gesellschaft, die Kontrolle über die Ridden zurückzugewinnen. Die Anmeldung zum Steam-Playtest ist seit dem 11. Dezember 2026 offen (Zugang anfordern); Release am 27. Mai 2027 geplant.",
+      "desc_en": "An action-packed first-person co-operative horde shooter from Turtle Rock Studios: create a custom Cleaner with a personalized loadout, hold back the horde with unique combat abilities and help society regain control over the Ridden. Registration for the Steam playtest opened December 11, 2026 (request access); release planned for May 27, 2027.",
+      "url": "https://store.steampowered.com/app/2411680/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411680/6ba12a972d1cba6c548321d53b4ca29acec4180b/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "cinder-city-global-cbt-2027",
+      "title": "CINDER CITY — Global Closed Beta (März 2027)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Shooter",
+        "Open World",
+        "Sci-Fi"
+      ],
+      "desc_de": "NCSOFT und BigFire Games haben bei The Game Awards 2026 eine globale Closed Beta für ihren Open-World-Third-Person-Shooter im zerstörten Seoul für März 2027 angekündigt: Die Anmeldung ist ab sofort über die Steam-Seite offen (Zugang anfordern) – ein genaues Testdatum wurde noch nicht genannt.",
+      "desc_en": "NCSOFT and BigFire Games announced a global closed beta for their open-world third-person shooter set in a fallen Seoul at The Game Awards 2026, taking place in March 2027: registration is now open via the Steam page (request access) — no exact test date has been announced yet.",
+      "url": "https://store.steampowered.com/app/4651830/CINDER_CITY/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651830/0890d231798f7b24a48c10372187beed241af7f2/header.jpg",
+      "accent": "#E85D26"
+    },
+    {
       "id": "robots-everywhere-playtest",
       "title": "ROBOTS EVERYWHERE! — Playtest",
       "platform": "Steam",
@@ -1496,15 +1564,15 @@
       "id": "tower-defense-program-the-fight-playtest",
       "title": "Tower.defense(): Program The Fight — Playtest (29. Nov.–10. Dez.)",
       "platform": "FirstLook",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "Tower Defense",
         "Strategy",
         "Indie"
       ],
-      "desc_de": "Tower-Defense von SofiaStudio auf FirstLook (player.gg): Programmiere den Kampf – die Testrunde läuft vom 29. November bis 10. Dezember 2026 und ist jetzt live. Anmeldung über die FirstLook-Seite.",
-      "desc_en": "A tower defense game from SofiaStudio on FirstLook (player.gg): program the fight — the test round runs November 29 to December 10, 2026 and is live now. Sign up via the FirstLook page.",
+      "desc_de": "Tower-Defense von SofiaStudio auf FirstLook (player.gg): Programmiere den Kampf – die Testrunde lief vom 29. November bis 10. Dezember 2026 und ist beendet. Anmeldung über die FirstLook-Seite.",
+      "desc_en": "A tower defense game from SofiaStudio on FirstLook (player.gg): program the fight — the test round ran November 29 to December 10, 2026 and has ended. Sign up via the FirstLook page.",
       "url": "https://player.gg/explore/games/428945-tower-defense-program-the-fight",
       "image": null,
       "accent": "#7C3AED"
@@ -4780,5 +4848,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-10T08:39:55Z"
+  "updated": "2026-12-11T11:21:22Z"
 }
