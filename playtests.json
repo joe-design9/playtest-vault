@@ -1,6 +1,74 @@
 {
   "playtests": [
     {
+      "id": "primordial-empire-playtest",
+      "title": "Primordial Empire — Open Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Colony Sim",
+        "Strategy",
+        "Indie"
+      ],
+      "desc_de": "2D-Kolonie-Simulation im Mikrokosmos von Solo-Entwickler Marc A. Züst (Feisty Cyst) und Slug Disco: Baue aus Stammzellen ein mikroskopisches Imperium und entwickle Pflanzen und Mikroorganismen zu einem komplexen Netz des Lebens. Der erste offene Playtest startete am 11. Dezember 2026 und läuft bis zum 8. Januar 2027 – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A 2D colony sim on a microscopic scale by solo developer Marc A. Züst (Feisty Cyst) and Slug Disco: build a microscopic empire from stem cells and evolve plants and microorganisms into an intricate web of life. The first open playtest began on December 11, 2026 and runs until January 8, 2027 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/3450780/Primordial_Empire/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450780/62106940777d59decdab89e0cc2f48b8a2c1a5bd/header.jpg",
+      "accent": "#65A30D"
+    },
+    {
+      "id": "tidy-keep-bring-the-wizard-home-playtest",
+      "title": "Tidy Keep: Bring the Wizard Home — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Casual",
+        "Simulation",
+        "Indie"
+      ],
+      "desc_de": "Gemütliches Aufräum-Abenteuer von Off the Map Games: Der Zauberer ist gestrandet – restauriere seine Festung, finde die drei Zauberkomponenten und teleportiere ihn nach Hause, in einer verspielten Bilderbuchwelt voller seelengebundener Schädel und Frösche. Der Playtest öffnete am 12. Dezember 2026 – Zugang auf der Steam-Seite anfordern, Release ist für Februar 2027 geplant.",
+      "desc_en": "A cozy tidy-up adventure from Off the Map Games: the wizard is stranded — restore his Keep, find the three spell components and teleport him home in a whimsical storybook world full of soul-bound skulls and frogs. The playtest opened on December 12, 2026 — request access on the Steam page; release is planned for February 2027.",
+      "url": "https://store.steampowered.com/app/5535280/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535280/9419cb9e6c7b1e2b9319344ae8fd4ab2221a7e21/header.jpg",
+      "accent": "#8B5CF6"
+    },
+    {
+      "id": "noctuaria-playtest",
+      "title": "NOCTUARIA — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "desc_de": "Narrativer psychologischer Horror von Three Pixels: In einem Dorf wiederholt sich ein einziger Tag endlos – du kommst verwundet und unerwünscht an, lernst die Routinen der Bewohner und deckst auf, was das Dorf verbirgt und warum der Tag dich nicht gehen lässt. Der Playtest öffnete am 11. Dezember 2026 – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Narrative-driven psychological horror from Three Pixels: in a village where a single day repeats, you arrive wounded and unwelcome — learn the villagers' routines, uncover what the village is hiding and find out why the day will not let you leave. The playtest opened on December 11, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5776480/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776480/ccb3427342c11ccb0a0a3b5193d963c565ec204d/header.jpg",
+      "accent": "#7F1D1D"
+    },
+    {
+      "id": "dataclysm-playtest",
+      "title": "Dataclysm — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Card Battler",
+        "Strategy",
+        "Indie"
+      ],
+      "desc_de": "Digital-Fantasy-Sammelkartenspiel von Pet The Dog, das in einem verlassenen Computer lebt: Stelle aus über 100 Karten Armeen aus Truppen, Methoden und Cheats zusammen und kämpfe gegen deine Gegner – Einzelspieler und Online-PvP. Der Playtest öffnete am 11. Dezember 2026 – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A digital-fantasy trading card game from Pet The Dog that lives inside an abandoned computer: build armies of Troops, Methods and Cheats from 100+ cards and battle your enemies — single-player and online PvP. The playtest opened on December 11, 2026 — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/3303720/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303720/header.jpg",
+      "accent": "#0891B2"
+    },
+    {
       "id": "monster-hunter-wilds-ascendance-open-beta",
       "title": "Monster Hunter Wilds: Ascendance — Open Beta Test",
       "platform": "Steam",
@@ -630,15 +698,15 @@
       "id": "koshmar-the-last-reverie-playtest",
       "title": "Koshmar: The Last Reverie — Playtest",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Action-Adventure",
         "Roguelite",
         "RPG"
       ],
-      "desc_de": "Dunkles Singleplayer-Action-Adventure von Purple Ray Studio: Violet, Tochter eines Bestatters und Klarträumerin, wagt sich in die Albträume der gotischen Stadt Radwan, die eine mysteriöse Schlafseuche heimsucht – mit schnellem Kampf, Roguelite- und RPG-Elementen, Rätseln und einem Sanity-System, das Violet nach euren Entscheidungen verändert. Die Anmeldung zum ersten Steam-Playtest ist offen (Zugang auf der Steam-Seite anfordern); Start und Dauer der ersten Session sind noch nicht angekündigt.",
-      "desc_en": "A dark single-player action-adventure from Purple Ray Studio: Violet, a mortician's daughter who can lucid dream, ventures into the nightmares of the gothic city of Radwan as a mysterious sleeping plague takes hold — fast-paced combat, roguelite and RPG elements, puzzles and a sanity system that changes Violet based on your decisions. Sign-ups for the first Steam playtest are open (request access on the Steam page); the first session's start and duration have not been announced yet.",
+      "desc_de": "Dunkles Singleplayer-Action-Adventure von Purple Ray Studio: Violet, Tochter eines Bestatters und Klarträumerin, wagt sich in die Albträume der gotischen Stadt Radwan, die eine mysteriöse Schlafseuche heimsucht – mit schnellem Kampf, Roguelite- und RPG-Elementen, Rätseln und einem Sanity-System. Der erste öffentliche Playtest ist jetzt live auf Steam und läuft bis zum 23. Dezember 2026; Zugang wird in Wellen vergeben – auf der Steam-Seite anfordern.",
+      "desc_en": "A dark single-player action-adventure from Purple Ray Studio: Violet, a mortician's daughter who can lucid dream, ventures into the nightmares of the gothic city of Radwan as a mysterious sleeping plague takes hold — fast-paced combat, roguelite and RPG elements, puzzles and a sanity system. The first public playtest is live now on Steam and runs until December 23, 2026; access is granted in waves — request access on the Steam page.",
       "url": "https://store.steampowered.com/app/2882720/Koshmar_The_Last_Reverie/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882720/0bb0754e74e5a90fad6c7d349ad5535c018d2a5e/header.jpg",
       "accent": "#6D28D9"
@@ -4682,7 +4750,7 @@
       "id": "embers-of-the-uncrowned-playtest",
       "title": "Embers of the Uncrowned — Global Steam Playtest",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": "2026-12-11T14:59:00Z",
       "tags": [
         "MMORPG",
@@ -4848,5 +4916,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-11T11:21:22Z"
+  "updated": "2026-12-12T08:39:16Z"
 }
