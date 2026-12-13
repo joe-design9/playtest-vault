@@ -1,6 +1,159 @@
 {
   "playtests": [
     {
+      "id": "atomic-heart-the-cube-playtest",
+      "title": "Atomic Heart: The CUBE — Playtest",
+      "platform": "PC",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Shooter",
+        "RPG",
+        "Multiplayer"
+      ],
+      "desc_de": "Shared-World-RPG-Shooter von Mundfish im Atomic Heart-Universum: Erkunde den riesigen rotierenden Cube, dessen Drehungen Welt, Bedrohungen und Bedingungen verändern. Nach dem ersten Gameplay bei The Game Awards 2026 ist die Registrierung für kommende Playtests auf thecube.game/playtest offen – vorerst nur PC, Plätze begrenzt, Einladungen in Wellen; ein Testdatum wurde noch nicht genannt.",
+      "desc_en": "A shared-world RPG shooter from Mundfish set in the Atomic Heart universe: explore the vast rotating Cube, where each turn changes its world, threats and conditions. After its first gameplay reveal at The Game Awards 2026, registration for upcoming playtests is open at thecube.game/playtest — PC only for now, spots limited, invites in waves; no test date announced yet.",
+      "url": "https://thecube.game/playtest",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/9ab218547970734bb8d12c95ce1936ed76342596/header.jpg",
+      "accent": "#E8442E"
+    },
+    {
+      "id": "lufona-liors-nocturne-playtest",
+      "title": "LUFONA: Lior's Nocturne — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Puzzle"
+      ],
+      "desc_de": "3D-Action-Puzzle-Abenteuer von UNBOUND (Shinji Mikamis Studio) und SHIFT UP: Als Lior, Träger des Lichts, erkundest du ein Schloss in ewiger Nacht und rettest die acht Kinder des Lichts – doch jede Interaktion lässt dich leuchten und macht dich zum Ziel, und am Ende des Zyklus setzt sich das Schloss zurück. Bei The Game Awards 2026 enthüllt; die Playtest-Anmeldung läuft über player.gg (FirstLook), Release 2027 geplant.",
+      "desc_en": "A 3D action-puzzle adventure from UNBOUND (Shinji Mikami's studio) and SHIFT UP: as Lior, wielder of light, you explore a castle in eternal night and rescue the eight Children of Light — but every interaction makes you shine and a target, and when the clock's cycle ends the castle resets. Revealed at The Game Awards 2026; playtest sign-ups run via player.gg (FirstLook), release planned for 2027.",
+      "url": "https://store.steampowered.com/app/4924600/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924600/b819e082324cce3fb4000a93ce9f15e03b622947/header.jpg",
+      "accent": "#F59E0B"
+    },
+    {
+      "id": "sundown-playtest",
+      "title": "SUNDOWN — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Card Battler",
+        "Strategy",
+        "PvP"
+      ],
+      "desc_de": "Sci-Fi-Western-Kartenduell von Post Malone und Gylee Games: Baue dein Deck, manövriere Roboter-Gunslinger auf einem taktischen Grid und verwalte deine HEAT – beide Spieler planen ihre Züge gleichzeitig. Bei The Game Awards 2026 enthüllt; die Playtest-Anmeldung läuft über player.gg (FirstLook), Early Access auf Steam für 2027 geplant (Free-to-play).",
+      "desc_en": "A sci-fi western card dueler from Post Malone and Gylee Games: build your deck, maneuver robot gunslingers on a tactical grid and manage your HEAT — both players queue their actions simultaneously. Revealed at The Game Awards 2026; playtest sign-ups run via player.gg (FirstLook), with Steam Early Access planned for 2027 (free-to-play).",
+      "url": "https://store.steampowered.com/app/4316620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316620/96a2412253044df384eb3a579e288da22f5c1106/header.jpg",
+      "accent": "#EA580C"
+    },
+    {
+      "id": "nekome-nazi-hunter-playtest",
+      "title": "Nekome: Nazi Hunter — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Stealth",
+        "Story"
+      ],
+      "desc_de": "Einzelspieler-Third-Person-Action von ProbablyMonsters: Als Vano Nastasu, dessen Familie von Nazi-Soldaten ermordet wurde, jagst du im Zweiten Weltkrieg deine Peiniger – mit Stealth und brutalem Nahkampf. Bei The Game Awards 2026 gezeigt; die Playtest-Anmeldung läuft über player.gg (FirstLook), Release für Q1 2027 geplant (Steam, PS5, Xbox Series).",
+      "desc_en": "A single-player third-person action game from ProbablyMonsters: as Vano Nastasu, whose family was murdered by Nazi soldiers, you hunt down your tormentors in World War II — with stealth and brutal melee combat. Shown at The Game Awards 2026; playtest sign-ups run via player.gg (FirstLook), release planned for Q1 2027 (Steam, PS5, Xbox Series).",
+      "url": "https://store.steampowered.com/app/4200110/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200110/e83850231b28a06bb57543b802b299d71871d350/header.jpg",
+      "accent": "#991B1B"
+    },
+    {
+      "id": "adventarum-playtest",
+      "title": "Adventarum — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Idle",
+        "RPG",
+        "Fantasy"
+      ],
+      "desc_de": "Fantasy-Idle-RPG von Baomont: Erlebe dasselbe Leben immer wieder und komme jedes Mal ein Stück weiter – sammle, crafte, baue deine Gilde auf und dringe tiefer in den Dungeon vor. Die Anmeldung zum Steam-Playtest ist seit dem 11. Dezember 2026 offen (Zugang anfordern); die erste Welle ist auf 100 Spieler begrenzt.",
+      "desc_en": "A fantasy idle RPG from Baomont about reliving the same life and getting a little further each time: gather, craft, build up your guild and push deeper into the dungeon. Registration for the Steam playtest opened on December 11, 2026 (request access); the first wave is limited to 100 players.",
+      "url": "https://store.steampowered.com/app/4049030/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049030/61bdde698181a5fce97d9751fb16eed254091686/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "autonomous-air-combat-playtest",
+      "title": "Autonomous Air Combat — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Roguelite",
+        "Arcade"
+      ],
+      "desc_de": "Arena-Action-Roguelite von Saihaj: Steuere einen Kampfjet in einer digitalen Kampfsimulation, erstelle synergistische Builds aus Projektilen, Modifikatoren und stapelbaren Passiva und halte Wellen von Gegnern stand. Der Playtest ist seit dem 12. Dezember 2026 auf Steam offen – mit Sofortzugang, ganz ohne Anfrage; Release für Q2 2027 geplant.",
+      "desc_en": "An arena action roguelite from Saihaj: pilot a fighter jet in a digital combat simulation, create synergistic builds from projectiles, modifiers and stackable passives, and fight off waves of enemy forces. The playtest opened on Steam on December 12, 2026 — with instant access, no request needed; release planned for Q2 2027.",
+      "url": "https://store.steampowered.com/app/4581570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581570/bdb3c61ebc4a5c1969ff8f9188dcbc67bd012b60/header.jpg",
+      "accent": "#0284C7"
+    },
+    {
+      "id": "formind-playtest",
+      "title": "ForMind — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Horror",
+        "Shooter",
+        "Indie"
+      ],
+      "desc_de": "Horror-Shooter von NextGenium im Unterwasserkomplex von ZiroTech: Kämpfe dich Sektor für Sektor gegen die Infizierten, nutze die Umgebung, hacke Terminals und lerne aus deinen Fehlern – eine Zeitanomalie gibt dir weitere Chancen. Die Anmeldung zum Steam-Playtest ist seit dem 12. Dezember 2026 offen (Zugang anfordern); Release für Q1 2027 geplant.",
+      "desc_en": "A horror shooter from NextGenium set in the ZiroTech underwater complex: fight the infected sector by sector, use the environment, hack terminals and learn from your mistakes — a time anomaly gives you another chance. Registration for the Steam playtest opened on December 12, 2026 (request access); release planned for Q1 2027.",
+      "url": "https://store.steampowered.com/app/2680770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680770/f5f1fc5289c7ad809f1cd86e987296a26515386c/header.jpg",
+      "accent": "#0D9488"
+    },
+    {
+      "id": "we-need-more-guts-playtest",
+      "title": "We Need More GUTS — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Comedy",
+        "Action"
+      ],
+      "desc_de": "Online-Koop-Spiel von StoneWellGames: Als winzige Aliens arbeitet ihr für das Wesen, das euch gefressen hat – reißt den Kreaturen da unten die Gliedmaßen ab, schleppt die Stücke zurück und füttert das Loch, bis es aufhört zu fordern. Koop für bis zu 6 Spieler. Die Anmeldung zum Steam-Playtest ist seit dem 12. Dezember 2026 offen (Zugang anfordern); Release 2027 geplant.",
+      "desc_en": "An online co-op game from StoneWellGames about tiny aliens working for the thing that ate them: pull the limbs off whatever lives down there, drag the pieces back and feed the hole until it stops asking for more. Co-op for up to 6 players. Registration for the Steam playtest opened on December 12, 2026 (request access); release planned for 2027.",
+      "url": "https://store.steampowered.com/app/4929160/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929160/f4dada9e70251a14856f834ffb5df34ba4ccc39f/header.jpg",
+      "accent": "#84CC16"
+    },
+    {
+      "id": "in-my-living-room-playtest",
+      "title": "In My Living Room — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Party",
+        "Shooter",
+        "Multiplayer"
+      ],
+      "desc_de": "5v5-Party-Shooter von Edward Evanosich auf einem Brettspiel auf dem Couchtisch: Die Würfel rollen von selbst – kämpfe dich zu deinem Feld vor und gewinne dessen Spiel, während alle auf dich schießen. Die Anmeldung zum Steam-Playtest ist seit dem 12. Dezember 2026 offen (Zugang anfordern); Release für Q1 2027 geplant.",
+      "desc_en": "A 5v5 party shooter from Edward Evanosich played on a board game on the coffee table: the dice roll themselves, so fight your way to your square and win its game while everyone is shooting at you. Registration for the Steam playtest opened on December 12, 2026 (request access); release planned for Q1 2027.",
+      "url": "https://store.steampowered.com/app/5559490/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559490/1e3d95ca0aa688cc3a716ac1272509d006372ac5/header.jpg",
+      "accent": "#C026D3"
+    },
+    {
       "id": "primordial-empire-playtest",
       "title": "Primordial Empire — Open Playtest",
       "platform": "Steam",
@@ -4916,5 +5069,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-12T08:39:16Z"
+  "updated": "2026-12-13T08:40:27Z"
 }
