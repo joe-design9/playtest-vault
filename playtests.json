@@ -1,10 +1,78 @@
 {
  "playtests": [
   {
+   "id": "uh-oh-airlines-playtest",
+   "title": "Uh Oh Airlines — Fall Playtest (17. Dez.–1. Jan.)",
+   "platform": "Steam",
+   "status": "Live now",
+   "deadline": null,
+   "tags": [
+    "Simulation",
+    "Co-op",
+    "Comedy"
+   ],
+   "desc_de": "Flugbegleiter-Simulator (solo oder Koop): Getränke servieren, Passagiere bändigen und Turbulenzen überstehen, während von losen Haustieren bis zum Kabinen-Chaos alles schiefgeht. Der öffentliche Fall-Playtest läuft vom 17. Dezember 2026 bis 1. Januar 2027; Zugang über den Test-Branch in den Steam-Beta-Einstellungen mit dem Code uhohairlinestest.",
+   "desc_en": "A flight attendant simulator (solo or co-op): serve drinks, wrangle passengers and survive turbulence while everything goes hilariously wrong, from loose pets to cabin chaos. The public Fall Playtest runs from December 17, 2026 to January 1, 2027; join via the test branch in Steam's beta settings using the code uhohairlinestest.",
+   "url": "https://store.steampowered.com/app/3582430/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3582430/d43cacecff76df968678e9388b0f4725d8e4733e/header.jpg",
+   "accent": "#0284C7"
+  },
+  {
+   "id": "grilluminati-playtest",
+   "title": "Grilluminati — Playtest (bis 31. Dez.)",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "Co-op",
+    "Simulation",
+    "Dark Comedy"
+   ],
+   "desc_de": "Koop-Spiel von Anaxanthia und Godspear Games für 2–4 Spieler (auch solo): Ihr betreibt ein Grillrestaurant als Tarnung für einen Kult und führt dunkle Rituale für einen von drei rivalisierenden Göttern aus, ohne dass die Gäste Verdacht schöpfen. Die Anmeldung läuft über „Request Access“ auf der Steam-Seite, Einladungen rollen über die Feiertage aus, der Playtest läuft bis zum 31. Dezember.",
+   "desc_en": "A co-op game from Anaxanthia and Godspear Games for 2–4 players (solo supported): run a grill restaurant as cover for a cult, performing dark rituals for one of three rival gods without alerting the guests. Sign up via Request Access on the Steam page; invites roll out gradually through the holidays and the playtest runs through December 31.",
+   "url": "https://store.steampowered.com/app/4703930/Grilluminati/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703930/4d834808315a73b50a1b320b259903722babe881/header.jpg",
+   "accent": "#D97706"
+  },
+  {
+   "id": "zorcmaw-playtest",
+   "title": "ZorcMaw — Playtest",
+   "platform": "Steam",
+   "status": "Live now",
+   "deadline": null,
+   "tags": [
+    "Strategy",
+    "RTS",
+    "Zombies"
+   ],
+   "desc_de": "Horde-Offense-Spiel von VOXELMANA: Mit einem Klick schickt ihr eine lebende Lavaflut hungriger Zombie-Orks durch echte Straßen und verschlingt Gebäude, um eure Horde zu vermehren – Time-Attack statt Basisbau. Der Steam-Playtest ist seit dem 21. Dezember 2026 offen und für alle sofort kostenlos spielbar.",
+   "desc_en": "A horde-offense game from VOXELMANA: one click sends a living lava flow of starving zombie-orcs through real streets, devouring buildings to multiply your horde in a time-attack format. The Steam playtest opened on December 21, 2026 and anyone can join instantly for free.",
+   "url": "https://store.steampowered.com/app/5825150/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825150/f9ed28037de0a018dd00c82a355f5ce9e41f7d8e/header.jpg",
+   "accent": "#DC2626"
+  },
+  {
+   "id": "dealt-in-the-dark-playtest",
+   "title": "Dealt in the Dark — Playtest",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "RPG",
+    "Roguelike",
+    "Deckbuilder"
+   ],
+   "desc_de": "Deckbuilding-Roguelike-RPG von Juvty Worlds: Tagsüber normal, nachts Superheld – mit einem einzigen Deck kämpft, ermittelt und verhandelt ihr in der mittelalterlichen Stadt Saltwick. Der Steam-Playtest ist seit dem 21. Dezember 2026 offen; Zugang wird auf Anfrage über die Steam-Seite in Wellen vergeben. Release 2027 geplant.",
+   "desc_en": "A deckbuilding roguelike RPG from Juvty Worlds: a superhero by night, you fight, investigate and negotiate your way through medieval Saltwick with a single deck. The Steam playtest opened on December 21, 2026; request access on the Steam page and the developer lets players in in batches. Planned release 2027.",
+   "url": "https://store.steampowered.com/app/5870850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870850/e8be55a4bcc0483e058ec13d574d1b1df690ac27/header.jpg",
+   "accent": "#6D28D9"
+  },
+  {
    "id": "tactical-commanders-r-open-beta",
    "title": "Tactical Commanders R — Open Beta (bis 20. Dez.)",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": "2026-12-20T13:00:00Z",
    "tags": [
     "Strategy",
@@ -208,7 +276,7 @@
    "id": "construction-simulator-evolution-multiplayer-playtest",
    "title": "Construction Simulator: Evolution — Closed Multiplayer Playtest (17.–20. Dez.)",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": null,
    "tags": [
     "Simulation",
@@ -1837,7 +1905,7 @@
    "id": "rescue-drone-simulator-playtest",
    "title": "Rescue Drone Simulator: Second Chance — Playtest (9.–20. Dez.)",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": null,
    "tags": [
     "Simulation",
@@ -1871,7 +1939,7 @@
    "id": "nightholme-playtest",
    "title": "Nightholme — Closed Playtest (17.–20. Dez.)",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": null,
    "tags": [
     "Horror",
@@ -3170,7 +3238,7 @@
    "id": "haul-playtest",
    "title": "HAUL — Playtest (bis 21. Dez.)",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": "2026-12-21T06:00:00Z",
    "tags": [
     "Indie",
@@ -5732,5 +5800,5 @@
    "accent": "#5B21B6"
   }
  ],
- "updated": "2026-12-20T08:40:23Z"
+ "updated": "2026-12-21T08:38:45Z"
 }
