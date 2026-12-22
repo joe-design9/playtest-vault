@@ -1,6 +1,90 @@
 {
  "playtests": [
   {
+   "id": "nice-try-officer-playtest",
+   "title": "Nice Try, Officer! — Public Playtest (bis 18. Jan.)",
+   "platform": "Steam",
+   "status": "Live now",
+   "deadline": null,
+   "tags": [
+    "Co-op",
+    "Simulation"
+   ],
+   "desc_de": "Koop-Speakeasy-Simulator von Sliva Group und Targem Games im Amerika der Prohibition: Betreibe allein oder mit bis zu vier Spielern eine geheime Bar, wähle aus sechs Rollen (Barkeeper, Kellnerin, Türsteher, Azubi, Reinigung, Concierge), braue eigenen Moonshine und halte mit dem Röntgen-Scanner Undercover-Cops draußen. Der öffentliche Playtest läuft auf Steam bis zum 18. Januar – ganz ohne Anmeldung oder Einladung, Streamen und Videos sind erlaubt.",
+   "desc_en": "A co-op speakeasy simulator from Sliva Group and Targem Games set in Prohibition-era America: run an underground bar solo or with up to four players, pick from six roles (bartender, waitress, bouncer, trainee, cleaner, concierge), distill your own moonshine and keep undercover cops out with an X-ray scanner. The public playtest runs on Steam until January 18 — no sign-up or invitation needed, and streaming and videos are allowed.",
+   "url": "https://store.steampowered.com/app/5608990/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608990/e51c8b7f8457da7715bfe4dc4c7011c518c85cee/header.jpg",
+   "accent": "#B45309"
+  },
+  {
+   "id": "bib-rush-playtest",
+   "title": "BIB RUSH — Playtest",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "Party",
+    "Co-op",
+    "Multiplayer"
+   ],
+   "desc_de": "Party-Spiel von Get Wrapped Up Inc. im Stil einer japanischen Gameshow der 80er: Ein Host versucht, alle anderen aus dem Rennen zu werfen – laufe durch Reisfelder und über seifige Hänge, weiche Baumstämmen, Wasserschläuchen und Riesenbällen aus, öffne im Team Koop-Abkürzungen und stürzt gemeinsam den Turm des Hosts. Der Steam-Playtest ist seit dem 22. Dezember 2026 offen; Zugang über „Request Access“ auf der Steam-Seite anfragen.",
+   "desc_en": "A party game from Get Wrapped Up Inc. styled as an 80s Japanese game show: one host tries to wipe everyone out — run through rice paddies and soapy slopes, dodge logs, water hoses and giant balls, open co-op shortcuts as a team and topple the host's tower together. The Steam playtest opened on December 22, 2026; request access via the Steam page.",
+   "url": "https://store.steampowered.com/app/5811000/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811000/40831b6e0462d924345ada768c113f3c58c2c544/header.jpg",
+   "accent": "#DC2626"
+  },
+  {
+   "id": "sail-on-playtest",
+   "title": "Sail On — Playtest",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "Roguelite",
+    "Naval Combat",
+    "Action"
+   ],
+   "desc_de": "Stilisiertes Piraten-Roguelite von Indiego: Die Schiffe anderer Spieler spuken als Geister durch deine Runs. Verlege Kanonenkugeln und verdrahte Geräte zu verheerenden Kombos – und dominiere die Runs anderer Spieler noch lange nach deinem eigenen Ende. Der Steam-Playtest ist seit dem 22. Dezember 2026 offen; Zugang über „Request Access“ auf der Steam-Seite anfragen.",
+   "desc_en": "A stylized pirate roguelite from Indiego where other players' ships haunt your runs as ghosts. Pipe your cannonballs and wire your devices into devastating combos, and keep dominating other players' runs long after yours ends. The Steam playtest opened on December 22, 2026; request access via the Steam page.",
+   "url": "https://store.steampowered.com/app/4664860/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664860/caced70ba0c88228585dd3d417e58c7de4b77385/header.jpg",
+   "accent": "#0EA5E9"
+  },
+  {
+   "id": "top-of-that-thing-called-mountain-playtest",
+   "title": "Top of That Thing Called Mountain — Playtest",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "Co-op",
+    "Platformer",
+    "2D"
+   ],
+   "desc_de": "2D-Koop-Plattformer von AirBike für zwei Spieler: Führe zwei Delfine gemeinsam einen unmöglichen Berg hinauf – mit Harpunen, Luftkanonen und Teamwork. Der Steam-Playtest ist seit dem 22. Dezember 2026 offen; Zugang über „Request Access“ auf der Steam-Seite anfragen.",
+   "desc_en": "A 2-player 2D co-op platformer from AirBike: guide two dolphins up an impossible mountain together, using harpoons, air cannons and teamwork. The Steam playtest opened on December 22, 2026; request access via the Steam page.",
+   "url": "https://store.steampowered.com/app/4224370/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224370/f500bce15200a7877542c889e842ce0a80691101/header.jpg",
+   "accent": "#0891B2"
+  },
+  {
+   "id": "heartbeat-ensemble-playtest",
+   "title": "Heartbeat Ensemble — Playtest",
+   "platform": "Steam",
+   "status": "Signups open",
+   "deadline": null,
+   "tags": [
+    "Rhythm",
+    "Multiplayer",
+    "Music"
+   ],
+   "desc_de": "Vierspuriges Rhythmus-Actionspiel, in dem Erhu, Suona, Pipa und Synth denselben Refrain teilen: 39 Tracks mit Easy-, Normal- und Hard-Charts, sechs Bühnen und Räume für bis zu sechs Spieler, die denselben Run um die Wette spielen. Der Steam-Playtest ist seit dem 22. Dezember 2026 offen; Zugang über „Request Access“ auf der Steam-Seite anfragen.",
+   "desc_en": "Four-lane rhythm action where erhu, suona, pipa and synth share the same chorus: 39 tracks with Easy, Normal and Hard charts, six stages, and rooms for up to six players racing on the same run. The Steam playtest opened on December 22, 2026; request access via the Steam page.",
+   "url": "https://store.steampowered.com/app/5784850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784850/49f0f4982ab45b3f9a39b6f41ccfc53e73342f9b/header.jpg",
+   "accent": "#DB2777"
+  },
+  {
    "id": "uh-oh-airlines-playtest",
    "title": "Uh Oh Airlines — Fall Playtest (17. Dez.–1. Jan.)",
    "platform": "Steam",
@@ -1198,7 +1282,7 @@
    "id": "everbloom-playtest",
    "title": "Everbloom — Closed Playtest",
    "platform": "FirstLook",
-   "status": "Signups open",
+   "status": "Ended",
    "deadline": null,
    "tags": [
     "Farming",
@@ -3990,7 +4074,7 @@
    "id": "the-ashen-oz-closed-playtest",
    "title": "The Ashen OZ — First Closed Playtest",
    "platform": "Steam",
-   "status": "Signups open",
+   "status": "Ended",
    "deadline": "2026-12-21T14:59:00Z",
    "tags": [
     "Action",
@@ -4721,7 +4805,7 @@
    "id": "gang-of-frogs",
    "title": "Gang of Frogs",
    "platform": "Steam",
-   "status": "Live now",
+   "status": "Ended",
    "deadline": "2026-12-21T16:30:00Z",
    "tags": [
     "Co-op",
@@ -5800,5 +5884,5 @@
    "accent": "#5B21B6"
   }
  ],
- "updated": "2026-12-21T08:38:45Z"
+ "updated": "2026-12-22T09:08:25Z"
 }
