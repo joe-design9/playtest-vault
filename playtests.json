@@ -1,6 +1,148 @@
 {
   "playtests": [
     {
+      "id": "grid-brawlers-playtest",
+      "title": "Grid Brawlers — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Auto Battler",
+        "Strategy",
+        "Free to Play"
+      ],
+      "desc_de": "Kostenloser Pixel-Art-Auto-Battler: Stelle dein Team aus einem rotierenden Roster zusammen, würfle neu für das entscheidende Upgrade, spare dein Gold oder wechsle die Strategie. Der Steam-Playtest ist seit dem 24. Dezember 2026 offen und gibt sofort Zugang – einfach über die Steam-Seite beitreten.",
+      "desc_en": "A free-to-play pixel-art auto battler: draft your squad from a rotating roster, reroll for that crucial upgrade, save your gold or pivot to a new strategy. The Steam Playtest opened on December 24, 2026 with instant access — just join via the Steam page.",
+      "url": "https://store.steampowered.com/app/1829530/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829530/97ca36021e3dafa016847f9c3fd4d99f567706d9/header.jpg",
+      "accent": "#F59E0B"
+    },
+    {
+      "id": "k-mighty-playtest",
+      "title": "K-Mighty: Korean Trick-Taking Game — Playtest",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Card Game",
+        "Strategy",
+        "Casual"
+      ],
+      "desc_de": "Mighty, das legendäre koreanische Stichspiel für 5 Spieler aus den 1980er-Jahren, jetzt online: Niemand weiß, wer auf wessen Seite steht – die Psychospielchen beginnen. Der Steam-Playtest ist seit dem 24. Dezember 2026 offen und gibt sofort Zugang.",
+      "desc_en": "Mighty, the legendary Korean 5-player trick-taking card game from 1980s college boarding rooms, is now online: nobody knows who's on whose side, so the mind games begin. The Steam Playtest opened on December 24, 2026 with instant access.",
+      "url": "https://store.steampowered.com/app/5520590/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520590/b6df53090dcb4c8af2f1cab5a896c0adbcde2e19/header.jpg",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "paper-pranks-playtest",
+      "title": "Paper Pranks — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Co-op",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "desc_de": "Papier-Koop-Abenteuer: Teilt euch eine Tastatur für 24 Koop-Kurse, fangt einen Freund in der Luft, tragt einen Ball über eine wackelige Brücke – oder faltet solo das Papier, um Lücken zu schließen und Brücken zu zeichnen. Die Playtest-Anmeldung ist seit dem 24. Dezember 2026 auf Steam offen (Zugang anfordern); Release für Februar 2027 geplant.",
+      "desc_en": "A paper co-op adventure: share a keyboard for 24 co-op courses, catch a friend in midair, carry a ball across a swaying bridge — or fold the paper solo to close a gap or draw a bridge. Playtest sign-ups opened on Steam on December 24, 2026 (request access); release planned for February 2027.",
+      "url": "https://store.steampowered.com/app/5485580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485580/d249281b20b9dbdea7c721ebd2443763e511944c/header.jpg",
+      "accent": "#EC4899"
+    },
+    {
+      "id": "saga-allstars-playtest",
+      "title": "Saga Allstars — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "MOBA",
+        "Action",
+        "Strategy",
+        "Free to Play"
+      ],
+      "desc_de": "Klassisches 5v5-MOBA mit eigenen Items, neuen Kampfmechaniken, Helden und Controller-Support: Gewinne deine Lane, passe dein Build ans Matchup an und verwandle einen Teamfight in einen Push auf die gegnerische Basis. Die Playtest-Anmeldung ist seit dem 24. Dezember 2026 auf Steam offen (Zugang anfordern); Release für 2027 geplant.",
+      "desc_en": "A classic 5v5 MOBA with original items, new combat mechanics, heroes and controller support: win your lane, adapt your build to the matchup, and turn a teamfight into a push for the enemy base. Playtest sign-ups opened on Steam on December 24, 2026 (request access); release planned for 2027.",
+      "url": "https://store.steampowered.com/app/5516840/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516840/d09c203f1ec1eaafb56ccb31b02a6e25924690bf/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "nope-jong-playtest",
+      "title": "Nope Jong — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Party",
+        "Physics",
+        "Casual",
+        "Multiplayer"
+      ],
+      "desc_de": "Physik-Partyspiel für bis zu 4 Spieler online: wildes Action-Mahjong auf einer sonnigen Resort-Insel – tragt Steine, baut Gewinnhände, rammt Rivalen und schnappt euch ihre Jade, während alberne Streiche und Charaktertalente den Tisch auf den Kopf stellen. Die Playtest-Anmeldung ist seit dem 24. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "A physics party game for up to 4 players online: wild action mahjong on a sunny resort island — haul tiles, build winning hands, smash rivals and grab their Jade while goofy pranks and character talents turn the table upside down. Playtest sign-ups opened on Steam on December 24, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/5412750/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412750/4adbc3cf80a67aff6e660aaeb9b82df184f19884/header.jpg",
+      "accent": "#06B6D4"
+    },
+    {
+      "id": "siegepath-playtest",
+      "title": "Siegepath — Closed Playtest (25.–27. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Tower Defense",
+        "Roguelite",
+        "Strategy",
+        "Indie"
+      ],
+      "desc_de": "Pixeliges 3D-Roguelite-Tower-Defense: Baue deinen Pfad, verteidige den König, entwirf Türme, kombiniere Segen und schalte Omega-Upgrades in sieben Reichen frei – 35 Wellen, Endlosmodus und Weekly Challenge. Die Anmeldung zum Closed Playtest ist offen (Plätze begrenzt, Zugang auf der Steam-Seite anfordern); der Test läuft vom 25. Dezember, 20:00 Uhr CST, bis 27. Dezember, 23:59 Uhr CST, mit vier Karten und Fortschritt bis Level 50. Vollversion am 15. Juli 2027, kostenlose Demo am 15. Januar.",
+      "desc_en": "A pixelated 3D roguelite tower defense: build your path and defend the King, draft towers, combine blessings and unleash Omega upgrades across seven realms — 35 waves, Endless mode and a Weekly Challenge. Sign-ups for the Closed Playtest are open (seats limited, request access on the Steam page); the test runs from December 25 at 8:00 PM CST to December 27 at 11:59 PM CST, with four maps and progression up to level 50. Full game launches July 15, 2027, with a free demo on January 15.",
+      "url": "https://store.steampowered.com/app/5358280/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358280/b14e6807e944a025412b89ec0748af4182ac5bb1/header.jpg",
+      "accent": "#6366F1"
+    },
+    {
+      "id": "the-inducted-playtest",
+      "title": "The Inducted — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Co-op",
+        "Tower Defense",
+        "Indie"
+      ],
+      "desc_de": "Third-Person-Koop-Tower-Defense für 1 bis 4 Spieler: Baue Geschütztürme, die aus dem Boden fahren und selbst feuern, und springe dann als Held selbst in den Kampf – Gegner fliegen in voller Ragdoll durch die Luft, Kräfte lassen sich im Team kombinieren. Die Playtest-Anmeldung ist auf der Steam-Seite offen (Zugang anfordern); der neue Gameplay-Trailer ist seit dem 16. Dezember 2026 online.",
+      "desc_en": "A third-person co-op tower defense for 1 to 4 players: build turrets that rise out of the floor and fire on their own, then jump into the fight with your hero — enemies go flying in full ragdoll and powers combine across the team. Playtest sign-ups are open on the Steam page (request access); a new gameplay trailer arrived on December 16, 2026.",
+      "url": "https://store.steampowered.com/app/4840480/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840480/a1625a05a4a4c7afa4c518e5c66b39db008ccfed/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "terra-taker-playtest",
+      "title": "Terra Taker — Global CBT (Playtest)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Crafting",
+        "Simulation",
+        "Adventure"
+      ],
+      "desc_de": "Open-World-Survival-Crafting: Terraformiere einen von Aether verschmutzten Planeten, sammle Ressourcen mit Drohnen, automatisiere deine Basis und baue Megastrukturen, die das Land vor deinen Augen reinigen. Die Anmeldung zum ersten globalen CBT läuft über Steam Playtest (Zugang anfordern); der Testplan wird in einem späteren Beitrag bekannt gegeben.",
+      "desc_en": "An open-world survival crafting game where you terraform a planet polluted by Aether: gather resources with drones to automate your base and build megastructures that purify the land before your eyes. Sign-ups for the first global CBT are open through Steam Playtest (request access); the test schedule will be announced in a later post.",
+      "url": "https://store.steampowered.com/app/4353680/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4353680/8ea06738c6c4658563b6ceccb8842569af70d92a/header.jpg",
+      "accent": "#14B8A6"
+    },
+    {
       "id": "wild-world-online-playtest",
       "title": "Wild World: Online — Closed Playtest (opens Dec 26)",
       "platform": "Steam",
@@ -2176,7 +2318,7 @@
       "id": "the-division-resurgence-horde-experiment",
       "title": "The Division Resurgence — The Horde Experiment (8.–23. Dez.)",
       "platform": "Mobile",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": null,
       "tags": [
         "Shooter",
@@ -6003,5 +6145,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-23T09:40:51Z"
+  "updated": "2026-12-24T08:39:06Z"
 }
