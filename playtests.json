@@ -1,6 +1,164 @@
 {
   "playtests": [
     {
+      "id": "for-hire-christmas-playtest",
+      "title": "For Hire — Christmas Playtest (24.–27. Dez.)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": "2026-12-28T04:00:00Z",
+      "tags": [
+        "Simulation",
+        "Jobs",
+        "Indie"
+      ],
+      "desc_de": "Arbeite dich aus einem Motel am Straßenrand im Alder Grove der 1990er heraus: Erledige Jobs für Jo, fahre Stadtbus, sammle Müll ein oder übernimm Nachtschichten. Der Christmas Playtest läuft vom 24. Dezember, 18:00 Uhr Central (25. Dez. 00:00 UTC), bis 27. Dezember, 22:00 Uhr Central – alle Angemeldeten können über die Steam-Seite mitmachen, kein Key nötig.",
+      "desc_en": "Work your way out of a roadside motel in 1990s Alder Grove: run errands for Jo, drive a city bus, collect curbside trash or take late-night shifts. The Christmas Playtest runs from December 24 at 6 PM Central (Dec 25 00:00 UTC) to December 27 at 10 PM Central — everyone who signs up via the Steam page can join, no key needed.",
+      "url": "https://store.steampowered.com/app/5785910/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785910/c76c917bc7678c6eee0d07ecc49ebeffed003dc7/header.jpg",
+      "accent": "#D97706"
+    },
+    {
+      "id": "draculas-heist-open-playtest",
+      "title": "Dracula's Heist — Open Playtest (24.–27. Dez.)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Multiplayer",
+        "Horror",
+        "Indie"
+      ],
+      "desc_de": "Einen Vampir ausrauben klang nach einer guten Idee: Schleppe Beute zum Van, rette deine Freunde und entkomme vor Sonnenaufgang – in diesem asymmetrischen Multiplayer-Horror jagen dich andere Spieler als Vampir und seine Diener. Der kostenlose Open Playtest läuft vom 24. bis 27. Dezember 2026 (Update 0.2.7), Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "Robbing Dracula sounded like a good idea: haul loot to the van, rescue your friends and get out before dawn in this asymmetric multiplayer horror game where other players hunt you as the Vampire and his minions. The free Open Playtest runs December 24–27, 2026 (update 0.2.7) — request access on the Steam page.",
+      "url": "https://store.steampowered.com/app/5719950/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719950/1c3a83f680a3a814cda55d64d78638aba3977c28/header.jpg",
+      "accent": "#991B1B"
+    },
+    {
+      "id": "its-a-flop-christmas-playtest",
+      "title": "It's A Flop — Christmas Holiday Playtest (24.–28. Dez.)",
+      "platform": "Steam",
+      "status": "Live now",
+      "deadline": null,
+      "tags": [
+        "Casual",
+        "Party",
+        "Sports",
+        "Indie"
+      ],
+      "desc_de": "Fisch-Flop-Physik trifft Party-Chaos: Passe deinen Kämpfer an und floppe dich lokal oder online mit bis zu 8 Freunden durch verrückte Modi. Der kostenlose Christmas Holiday Playtest läuft vom 24. bis 28. Dezember 2026 auf Steam – einfach über die Steam-Seite dem Playtest beitreten. Release für den 8. Februar 2027 geplant.",
+      "desc_en": "Fish-flopping physics meet party-game chaos: customize your fighter and flop through zany modes with up to 8 friends locally or online. The free Christmas Holiday Playtest runs December 24–28, 2026 on Steam — just join the playtest via the Steam page. Release planned for February 8, 2027.",
+      "url": "https://store.steampowered.com/app/4618940/Its_A_Flop/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618940/50519301ff08ef57f36d00994cddaa58f4af2bc0/header.jpg",
+      "accent": "#0EA5E9"
+    },
+    {
+      "id": "six-stones-playtest",
+      "title": "Six Stones — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "RPG",
+        "Adventure",
+        "Indie",
+        "Match-3"
+      ],
+      "desc_de": "Steige in sechs verfluchte First-Person-3D-Dungeons hinab und kämpfe in taktischen Match-3-Zauberkämpfen: Wähle aus 6 D&D-inspirierten Klassen, meistere 120 Zauber und sammle 360 Roguelite-Kuriositäten. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "Descend into six cursed first-person 3D dungeons and clash in tactical Match-3 spell combat: choose from 6 D&D-inspired classes, master 120 spells and collect 360 roguelite curios. Playtest sign-ups opened on Steam on December 25, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/4176890/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176890/64ab49b8524326de8611cb0c3173bce7d8b67bff/header.jpg",
+      "accent": "#7C3AED"
+    },
+    {
+      "id": "cold-freight-playtest",
+      "title": "Cold Freight — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Roguelike",
+        "Tactical",
+        "RPG",
+        "Indie"
+      ],
+      "desc_de": "Rundenbasiertes taktisches Roguelike rund um schnelle, brutale Feuergefechte: Kämpfe dich durch Dutzende prozeduraler Decks zu einem lauten Synth-Soundtrack – Permadeath, keine Rettung. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern); Release für 2027 geplant.",
+      "desc_en": "A turn-based tactical roguelike built around fast, gruesome gunfights: fight through dozens of procedural decks to a loud synth soundtrack — permadeath, no rescue. Playtest sign-ups opened on Steam on December 25, 2026 (request access); release planned for 2027.",
+      "url": "https://store.steampowered.com/app/5819980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819980/a7b59900185d52be107d6efd45605601ebd12251/header.jpg",
+      "accent": "#0891B2"
+    },
+    {
+      "id": "cell-eats-city-playtest",
+      "title": "Cell Eats City — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Casual",
+        "Roguelite",
+        "Indie"
+      ],
+      "desc_de": "Beginne als einzelne Zelle in einer Petrischale: Friss, wachse und arbeite dich hinaus – durchs Labor, hinauf in die Stadt, dann über Länder, den Planeten und den Mond. Ein Third-Person-Roguelite, in dem deine Nahrung deine Entwicklung bestimmt. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "Start as one cell in a petri dish: eat, grow and get out — through the lab, up into the city, then across whole countries, the planet and the Moon. A third-person roguelite where what you eat decides how you evolve. Playtest sign-ups opened on Steam on December 25, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/5462670/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462670/894f58b258bc4b02f2eb5e7c20ff07ea272b8959/header.jpg",
+      "accent": "#22C55E"
+    },
+    {
+      "id": "gearbound-odyssey-playtest",
+      "title": "Gearbound: Odyssey — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Platformer"
+      ],
+      "desc_de": "Renne Wände hoch, schwinge dich über Schluchten und gleite über fremde Welten in diesem 3D-Action-Plattformer: Als Weltraumkadettin Ember deckt deine erste Mission alles auf, was dir über deine verschwundene Schwester erzählt wurde. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "Run up walls, swing across canyons and glide over alien worlds in this 3D action platformer: as rookie space cadet Ember, your first mission unravels everything you've been told about your missing sister. Playtest sign-ups opened on Steam on December 25, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/3612790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3612790/4d9daf5f71eaeb17a049ae75082da70af7ec7204/header.jpg",
+      "accent": "#F97316"
+    },
+    {
+      "id": "martian-isolation-playtest",
+      "title": "Martian Isolation — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Survival",
+        "Horror",
+        "Adventure",
+        "Simulation"
+      ],
+      "desc_de": "Einzelspieler-First-Person-Survival auf dem Mars mit psychologischen Horror-Elementen: Halte dein Habitat am Laufen, erkunde den Roten Planeten und behalte deine geistige Gesundheit im einsamen Überlebenskampf. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "A single-player, first-person survival game set on Mars with psychological horror elements: maintain your habitat, explore the Red Planet and watch your sanity as you struggle to survive alone. Playtest sign-ups opened on Steam on December 25, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/5534570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534570/dd748c16102ff5d866442acf1e5558162eb379a7/header.jpg",
+      "accent": "#DC2626"
+    },
+    {
+      "id": "ook-boxing-playtest",
+      "title": "Ook Boxing — Playtest",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": null,
+      "tags": [
+        "Action",
+        "Brawler",
+        "Indie"
+      ],
+      "desc_de": "First-Person-Melee-Crowd-Brawler: Nutze elementare Superkräfte und clevere Umgebungswaffen gegen endlose Horden anthropomorpher Affen, der Ooks. Die Playtest-Anmeldung ist seit dem 25. Dezember 2026 auf Steam offen (Zugang anfordern).",
+      "desc_en": "A first-person melee crowd brawler where you harness elemental superpowers and clever environmental weapons to take on relentless hordes of anthropomorphic apes known as Ooks. Playtest sign-ups opened on Steam on December 25, 2026 (request access).",
+      "url": "https://store.steampowered.com/app/1876870/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876870/header.jpg",
+      "accent": "#EAB308"
+    },
+    {
       "id": "grid-brawlers-playtest",
       "title": "Grid Brawlers — Playtest",
       "platform": "Steam",
@@ -163,7 +321,7 @@
       "id": "paws-and-shine-playtest",
       "title": "Paws and Shine — Playtest",
       "platform": "Steam",
-      "status": "Live now",
+      "status": "Ended",
       "deadline": "2026-12-25T08:00:00Z",
       "tags": [
         "Casual",
@@ -180,7 +338,7 @@
       "id": "kohlrabi-starship-playtest",
       "title": "Kohlrabi Starship — Christmas Playtest",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Cozy",
@@ -6145,5 +6303,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-24T08:39:06Z"
+  "updated": "2026-12-25T08:39:29Z"
 }
