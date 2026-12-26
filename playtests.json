@@ -1,6 +1,23 @@
 {
   "playtests": [
     {
+      "id": "99-nights-in-the-apocalypse-server-test",
+      "title": "99 Nights in the Apocalypse — Server Test (26.–27. Dez.)",
+      "platform": "Steam",
+      "status": "Signups open",
+      "deadline": "2026-12-27T13:00:00Z",
+      "tags": [
+        "Survival",
+        "Co-op",
+        "Indie"
+      ],
+      "desc_de": "Koop-Survival für 1–5 Spieler von Crater Studios: Sammle Ressourcen, baue dein Lager, crafte Waffen und überlebe 99 Nächte in einer postapokalyptischen Welt. Vor dem Early-Access-Start am 1. Januar 2027 läuft ein 24-Stunden-Server-Test vom 26. Dezember, 13:00 Uhr UTC, bis 27. Dezember, 13:00 Uhr UTC – Zugang über den Steam Playtest auf der Store-Seite. Freigeschaltete Klassen bleiben zum Launch erhalten, übriger Fortschritt wird zurückgesetzt.",
+      "desc_en": "A 1–5 player co-op survival game from Crater Studios: gather resources, build your camp, craft weapons and survive 99 nights in a post-apocalyptic world. Ahead of its Early Access launch on January 1, 2027, a 24-hour server test runs from December 26 at 13:00 UTC to December 27 at 13:00 UTC — join via the Steam Playtest on the store page. Classes you unlock stay unlocked at launch; levels, XP and other progress will be wiped.",
+      "url": "https://store.steampowered.com/app/4362490/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4362490/642a98fb81dede140a7ec9904ba82c0310853bd3/header.jpg",
+      "accent": "#B45309"
+    },
+    {
       "id": "for-hire-christmas-playtest",
       "title": "For Hire — Christmas Playtest (24.–27. Dez.)",
       "platform": "Steam",
@@ -250,7 +267,7 @@
       "id": "siegepath-playtest",
       "title": "Siegepath — Closed Playtest (25.–27. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Tower Defense",
@@ -302,9 +319,9 @@
     },
     {
       "id": "wild-world-online-playtest",
-      "title": "Wild World: Online — Closed Playtest (opens Dec 26)",
+      "title": "Wild World: Online — Closed Playtest (ab 26. Dez.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Action",
@@ -794,7 +811,7 @@
     },
     {
       "id": "afterlight-survival-playtest",
-      "title": "Afterlight Survival — Playtest (bis 25. Dez.)",
+      "title": "Afterlight Survival — Playtest (bis 4. Jan.)",
       "platform": "Steam",
       "status": "Live now",
       "deadline": null,
@@ -803,8 +820,8 @@
         "Horror",
         "Co-op"
       ],
-      "desc_de": "Open-World-Sandbox-Survival-Horror mit Base-Building, Crafting und Tower Defense: Plündere Vorräte und verteidige dein Zuhause gegen Untote – solo oder im Online-Koop mit bis zu 4 Spielern. Der Playtest ist auf der Steam-Seite per Join-Button offen und schließt am 25. Dezember 2026.",
-      "desc_en": "Open-world sandbox survival horror with base-building, crafting and tower defense: scavenge supplies and defend your home against the undead — solo or in online co-op with up to 4 players. The playtest is open via the join button on the Steam page and closes December 25, 2026.",
+      "desc_de": "Open-World-Sandbox-Survival-Horror mit Base-Building, Crafting und Tower Defense: Plündere Vorräte und verteidige dein Zuhause gegen Untote – solo oder im Online-Koop mit bis zu 4 Spielern. Der Playtest ist auf der Steam-Seite per Join-Button offen und wurde am 23. Dezember als Weihnachts-Dankeschön bis zum 4. Januar verlängert.",
+      "desc_en": "Open-world sandbox survival horror with base-building, crafting and tower defense: scavenge supplies and defend your home against the undead — solo or in online co-op with up to 4 players. The playtest is open via the join button on the Steam page and was extended on December 23 as a Christmas thank-you until January 4.",
       "url": "https://store.steampowered.com/app/4546540/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546540/decbf0372c718aaadb247fe514d71350fc0b0d9c/header.jpg",
       "accent": "#78716C"
@@ -1440,17 +1457,17 @@
     },
     {
       "id": "dataclysm-playtest",
-      "title": "Dataclysm — Playtest",
+      "title": "Dataclysm — Online Playtest (26. Dez.–7. Jan.)",
       "platform": "Steam",
-      "status": "Signups open",
+      "status": "Live now",
       "deadline": null,
       "tags": [
         "Card Battler",
         "Strategy",
         "Indie"
       ],
-      "desc_de": "Digital-Fantasy-Sammelkartenspiel von Pet The Dog, das in einem verlassenen Computer lebt: Stelle aus über 100 Karten Armeen aus Truppen, Methoden und Cheats zusammen und kämpfe gegen deine Gegner – Einzelspieler und Online-PvP. Der Playtest öffnete am 11. Dezember 2026 – Zugang auf der Steam-Seite anfordern.",
-      "desc_en": "A digital-fantasy trading card game from Pet The Dog that lives inside an abandoned computer: build armies of Troops, Methods and Cheats from 100+ cards and battle your enemies — single-player and online PvP. The playtest opened on December 11, 2026 — request access on the Steam page.",
+      "desc_de": "Digital-Fantasy-Sammelkartenspiel von Pet The Dog, das in einem verlassenen Computer lebt: Stelle aus über 100 Karten Armeen aus Truppen, Methoden und Cheats zusammen und kämpfe gegen deine Gegner – Einzelspieler und Online-PvP. Vom 26. Dezember 2026 bis 7. Januar 2027 testet der Playtest gezielt das Online-Multiplayer – Zugang auf der Steam-Seite anfordern.",
+      "desc_en": "A digital-fantasy trading card game from Pet The Dog that lives inside an abandoned computer: build armies of Troops, Methods and Cheats from 100+ cards and battle your enemies — single-player and online PvP. From December 26, 2026 to January 7, 2027 the playtest focuses on online multiplayer — request access on the Steam page.",
       "url": "https://store.steampowered.com/app/3303720/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303720/header.jpg",
       "accent": "#0891B2"
@@ -3585,8 +3602,8 @@
         "Horror",
         "Shooter"
       ],
-      "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Die November-Runde (26.–28. Nov.) ist vorbei; ein neuer kostenloser geschlossener Playtest läuft vom 26. bis 28. Dezember 2026, die Anmeldung dafür ist über FirstLook offen. Der Early Access wurde auf Q3 2027 verschoben.",
-      "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. The November round (Nov 26–28) has ended; a new free closed playtest runs December 26–28, 2026, with sign-ups open via FirstLook. Early Access has been delayed to Q3 2027.",
+      "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Die bisher größte Runde läuft vom 26. Dezember, 16:00 Uhr MEZ, bis 28. Dezember, 23:00 Uhr MEZ über Steam: Zugang auf der Steam-Seite anfordern, rund 20.000 neue Spieler werden im Verlauf des Tests ausgewählt. Achtung: technischer Playtest, kein Streaming erlaubt. Der Early Access wurde auf Q3 2027 verschoben.",
+      "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. Its biggest round yet runs December 26 at 10 AM ET to December 28 at 5 PM ET via Steam: request access on the Steam page, with around 20,000 new players selected throughout the test. Note: this is a highly technical playtest and streaming is not allowed. Early Access has been delayed to Q3 2027.",
       "url": "https://beautiful-light.firstlook.gg",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313230/d6c1ffdbbe474c7828365e472481b00e5f239ecd/header.jpg",
       "accent": "#0F766E"
@@ -6303,5 +6320,5 @@
       "accent": "#5B21B6"
     }
   ],
-  "updated": "2026-12-25T08:39:29Z"
+  "updated": "2026-12-26T08:39:04Z"
 }
