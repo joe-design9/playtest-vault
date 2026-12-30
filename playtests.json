@@ -1,6 +1,161 @@
 {
     "playtests": [
         {
+            "id": "lost-in-trash-playtest",
+            "title": "Lost In Trash — Playtest",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Action",
+                "Casual",
+                "Indie"
+            ],
+            "desc_de": "Erkunde als kleiner Roboter einen riesigen Schrottplatz: Sammle Ressourcen, räume Müll weg, kämpfe gegen Trash-Monster und rüste deine Ausrüstung auf – in einer Welt, in der selbst Müll wertvoll ist. Der Steam-Playtest ist seit 30. Dezember 2026 geöffnet und für alle mit Steam-Account sofort und kostenlos spielbar, ganz ohne Warten auf eine Einladung.",
+            "desc_en": "Explore a massive junkyard as a small robot: collect resources, clean up garbage, fight trash monsters and upgrade your equipment — in a world where even trash has value. The Steam playtest opened on December 30, 2026 and anyone with a Steam account can join instantly for free, with no invitation wait.",
+            "url": "https://store.steampowered.com/app/5531590/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531590/ae513521c8515e9314691500178babe5d6e5eddb/header.jpg",
+            "accent": "#C6B576"
+        },
+        {
+            "id": "public-backrooms-playtest",
+            "title": "Public Backrooms — Public Playtest (30. Dez.–1. Jan.)",
+            "platform": "Steam",
+            "status": "Signups open",
+            "deadline": "2027-01-01T14:00:00Z",
+            "tags": [
+                "Action",
+                "Adventure",
+                "Horror",
+                "Co-op"
+            ],
+            "desc_de": "Eine einzige unendliche Backrooms, die sich alle Online-Spieler teilen: Schnapp dir mit Freunden eine Videokamera, filme die Anomalien und Entities in den endlosen Biomen, bring die Bänder zurück und verkaufe das Material, um tiefer vorzudringen. Der öffentliche Playtest läuft erneut für 48 Stunden – vom 30. Dezember 2026, 06:00 Uhr PT, bis 1. Januar 2027, 06:00 Uhr PT. Zugang auf der Steam-Seite anfordern; wer reinkommt, kann bis zu 3 Freunde einladen.",
+            "desc_en": "One infinite Backrooms shared by every online player: grab a camcorder and your friends, film the anomalies and entities lurking in its endless biomes, bring the tapes back, sell the footage and gear up to go deeper. The public playtest opens again for 48 hours — from December 30, 2026 at 6:00 AM PT to January 1, 2027 at 6:00 AM PT. Request access on the Steam store page; if you get in, you can invite up to 3 friends to playtest with you.",
+            "url": "https://store.steampowered.com/app/4885090/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4885090/f4cab1aa0824b98748806b0bcf968ecfc233fc44/header.jpg",
+            "accent": "#C1272D"
+        },
+        {
+            "id": "kage-playtest",
+            "title": "KAGE — Closed Playtest (Ende Januar)",
+            "platform": "FirstLook",
+            "status": "Signups open",
+            "deadline": null,
+            "tags": [
+                "Action",
+                "Adventure",
+                "Co-op",
+                "RPG"
+            ],
+            "desc_de": "Anime-Co-op-Action von Polnoch für bis zu 4 Spieler: Entfessle Anime-Techniken, indem du sie laut rufst, kämpfe gegen Gegnerhorden und riesige Bosse, sammle seltene Beute und baue verrückte Builds, während du dein Dorf ausbaust. Die Anmeldung für den geschlossenen PC-Playtest (Steam, Windows) Ende Januar 2027 ist seit 29. Dezember geöffnet – über die FirstLook-Anmeldeseite kommst du auf die Warteliste, ausgewählte Tester erhalten eine Einladung per E-Mail; ein genauer Starttermin steht noch nicht fest.",
+            "desc_en": "Anime co-op action from Polnoch for up to 4 players: unleash anime-style techniques by shouting them to activate their true power, fight hordes of enemies and massive bosses, gather rare loot and craft insane builds while upgrading your village. Sign-ups opened on December 29 for the closed PC playtest (Steam, Windows) planned for late January 2027 — join the waitlist via the FirstLook signup page and selected testers will receive an invitation by email; no exact start date has been announced yet.",
+            "url": "https://store.steampowered.com/app/4440650/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4440650/ccd1d5099ef97726e30dd5cbca6c2fb8d9713a17/header.jpg",
+            "accent": "#9E2223"
+        },
+        {
+            "id": "veinfall-playtest",
+            "title": "Veinfall — Playtest (verlängert bis 18. Jan.)",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Indie",
+                "Simulation",
+                "Strategy"
+            ],
+            "desc_de": "Automation- und Crafting-Spiel von Doca: Erobere eine riesige, endlose Untergrundwelt durch Industrie – produziere Werkzeuge, erweitere deine Basis, kämpfe gegen unbekannte Gegner und nutze alle Ressourcen des Planeten, um deine Technologie voranzubringen. Der Steam-Playtest wurde verlängert und läuft nun bis 18. Januar 2027; Neueinsteiger fordern einfach auf der Steam-Seite den Zugang an bzw. fügen den Playtest ihrer Bibliothek hinzu.",
+            "desc_en": "An automation crafting game from Doca: conquer a vast, endless underground world through industry — produce tools, expand your base, battle unknown enemies and harness all of the planet's resources to advance your technology. The Steam playtest has been extended and now runs until January 18, 2027; new players just request access / add the playtest to their library via the Steam page.",
+            "url": "https://store.steampowered.com/app/4676190/Veinfall/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676190/4ce8d33655144421bea8bcbd73716c2cc8548d62/header.jpg",
+            "accent": "#22385A"
+        },
+        {
+            "id": "moonlit-vigil-playtest",
+            "title": "Moonlit Vigil — Playtest",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Horror",
+                "Adventure",
+                "Indie"
+            ],
+            "desc_de": "First-Person-Erzähl-Horror von Chomski Games (Chomski): Als neuer Friedhofswärter beginnt deine erste Schicht – und wird schnell zum Albtraum, in dem du herausfindest, was mit den Toten nach ihrer Beerdigung wirklich geschieht. Der kostenlose Playtest ist seit 29. Dezember 2026 auf Steam für alle offen (einfach über die Steam-Seite beitreten); er enthält komplett neue Inhalte, die direkt dort ansetzen, wo die kostenlose Demo endet. Der Release des Vollspiels ist für Q1 2027 geplant.",
+            "desc_en": "A first-person narrative horror game from Chomski Games (Chomski): you are the cemetery's new caretaker, and your first shift quickly turns into a nightmare as you uncover what really happens to bodies once they're buried. The free playtest opened to everyone on Steam on December 29, 2026 (just join via the Steam page); it is all-new content that starts right where the free demo ends. The full game launches in Q1 2027.",
+            "url": "https://store.steampowered.com/app/5476970/Moonlit_Vigil/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476970/6b1a568648e8bd03750c6dce3ce53c7028812adc/header.jpg",
+            "accent": "#1E3A5F"
+        },
+        {
+            "id": "commandtide-playtest",
+            "title": "Commandtide — Playtest",
+            "platform": "Steam",
+            "status": "Signups open",
+            "deadline": null,
+            "tags": [
+                "Simulation",
+                "Strategy",
+                "Multiplayer"
+            ],
+            "desc_de": "Seitenansicht-Kampfsimulator von PolyVoxel, NoyException und Bella: Stelle ein 1v1- oder 2v2-Gefecht zusammen und sieh zu, wie die Armeen von selbst kämpfen – hüpfende Bälle lösen dabei die Schlachtbefehle aus. Im Modus Keen Eye tippst du auf den Sieger, oder du baust dir im Workshop mit KI-Hilfe eine eigene Fraktion. Die Anmeldung zum Steam Playtest ist seit 29. Dezember 2026 geöffnet – Zugang auf der Store-Seite anfordern.",
+            "desc_en": "A side-view battle simulator from PolyVoxel, NoyException and Bella: set up a 1v1 or 2v2 clash and watch the armies fight on their own, as bouncing balls trigger battlefield orders. Call the winner in Keen Eye, or use AI to help build your own faction in the in-game Workshop. Steam Playtest sign-ups opened on December 29, 2026 — request access on the store page.",
+            "url": "https://store.steampowered.com/app/5485470/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485470/5ada9d352379f73e7c10fe449faa735f663cdb48/header.jpg",
+            "accent": "#2563EB"
+        },
+        {
+            "id": "stagehands-crew-call-playtest",
+            "title": "Stagehands! — Crew Call Playtest (28.–30. Dez.)",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Co-op",
+                "Casual",
+                "Simulation"
+            ],
+            "desc_de": "Backstage-Koop für 1–4 Spieler von iterco, lokal oder online: Baue die Bühne auf, starte die Show und versuche, sie nicht abzufackeln, während Lautsprecher funken, Requisiten Feuer fangen und der Sänger einfach weitersingt. Beim kostenlosen Crew-Call-Playtest vom 28. bis 30. Dezember 2026 laufen zwei Schichten pro Tag (02:00 und 14:00 Uhr UTC), dazwischen ist das Spiel durchgehend offen – die Schicht wählst du im offiziellen Discord, dort gibt es auch den Steam-Key; wer bereits Zugang angefordert hat, wird in diesen drei Tagen freigeschaltet.",
+            "desc_en": "A backstage co-op game for 1–4 players from iterco, local or online: build the stage, start the show and try not to burn it down as speakers spark, props catch fire and the singer keeps singing. The free Crew Call playtest runs December 28–30, 2026 with two hosted shifts a day (02:00 and 14:00 UTC) and the game open in between — pick your shift in the official Discord, where you also get your Steam key; players who already requested access are let in during these three days.",
+            "url": "https://store.steampowered.com/app/1385060/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385060/38fca08b7c6d6dda0245c9a91e62fec38cf4e206/header.jpg",
+            "accent": "#BE123C"
+        },
+        {
+            "id": "dead-carrier-playtest",
+            "title": "DEAD CARRIER — Playtest",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Extraction",
+                "Shooter",
+                "Survival"
+            ],
+            "desc_de": "Isometrischer Singleplayer-PvE-Extraction-Shooter von ThemePunch OHG in einem verstummten Sonnensystem: Fliege zu Kolonien, die nicht mehr antworten, kämpfe gegen Tote und Räuber und entkomme mit deiner Beute – stirbst du, bleibt deine Ausrüstung an deinem Körper zurück und du hast genau einen Versuch, sie zurückzuholen. Der Playtest ist seit 28. Dezember 2026 auf Steam mit Sofortzugang offen; enthalten sind die ersten beiden Zonen bis Stufe 10, dein Runner samt Ausrüstung und bis zu 25.000 Credits geht ins Vollspiel über.",
+            "desc_en": "A single-player, isometric PvE extraction shooter from ThemePunch OHG in a solar system gone silent: fly out to colonies that stopped answering, fight the dead and the raiders there, and get out with what you find — die, and your gear stays on your body, with one try to take it back. The playtest opened on Steam on December 28, 2026 with instant access; it covers the first two zones up to level 10, and your runner carries over to the full game with their gear and up to 25,000 credits.",
+            "url": "https://store.steampowered.com/app/5666220/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/831409fc8b037540a5be80e74de19490b6515f9d/header.jpg",
+            "accent": "#EA580C"
+        },
+        {
+            "id": "cauldron-chaos-playtest",
+            "title": "Cauldron Chaos: Co-op Potion Shop — Playtest",
+            "platform": "Steam",
+            "status": "Signups open",
+            "deadline": null,
+            "tags": [
+                "Co-op",
+                "Casual",
+                "Simulation"
+            ],
+            "desc_de": "Koop-Trankladen von RavenMark Games: Führe mit bis zu 3 Freunden als hölzerne Hexenpuppen einen Potion Shop – braue Tränke, lass alles schweben, schleudere deine Mitspieler quer durch den Raum und versuche, den Kessel nicht in die Luft zu jagen. Die Anmeldung zum Steam Playtest ist seit 28. Dezember 2026 geöffnet – Zugang auf der Store-Seite anfordern; das Spiel selbst ist auf Steam noch als „noch nicht verfügbar“ gelistet.",
+            "desc_en": "A co-op potion shop from RavenMark Games: run a potion shop with up to 3 friends as wooden witch dolls — brew potions, levitate everything, fling each other across the room, and try not to blow up the cauldron. You will. Steam Playtest sign-ups opened on December 28, 2026 — request access on the store page; the game itself is still listed as not yet available on Steam.",
+            "url": "https://store.steampowered.com/app/4221270/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221270/cc9176c87b7a91de371e512dad370fb8100aa9e0/header.jpg",
+            "accent": "#16A34A"
+        },
+        {
             "id": "yaarrgh-battle-island-open-playtest",
             "title": "YAARRGH! Battle Island! — Open Playtest (31. Dez.–4. Jan.)",
             "platform": "Steam",
@@ -279,7 +434,7 @@
             "id": "its-a-flop-christmas-playtest",
             "title": "It's A Flop — Christmas Holiday Playtest (24.–28. Dez.)",
             "platform": "Steam",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": null,
             "tags": [
                 "Casual",
@@ -900,7 +1055,7 @@
             "id": "steel-core-playtest",
             "title": "STEEL CORE — Open Playtest (until Dec 28)",
             "platform": "Steam",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": null,
             "tags": [
                 "Strategy",
@@ -1070,7 +1225,7 @@
             "id": "ark-survival-of-the-fittest-playtest",
             "title": "ARK: The Survival of the Fittest — Playtest (17.–29. Dez.)",
             "platform": "PC",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": null,
             "tags": [
                 "Action",
@@ -1427,7 +1582,7 @@
             "id": "left-left-left-christmas-playtest",
             "title": "Left! Left! LEFT! — Christmas Playtest",
             "platform": "Steam",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": null,
             "tags": [
                 "Racing",
@@ -1444,7 +1599,7 @@
             "id": "snapped-in-the-act-playtest",
             "title": "Snapped In The Act! — Playtest (28.–29. Dez.)",
             "platform": "Steam",
-            "status": "Signups open",
+            "status": "Ended",
             "deadline": "2026-12-29T16:00:00Z",
             "tags": [
                 "Party",
@@ -3428,7 +3583,7 @@
             "id": "dark-machine-the-game-playtest",
             "title": "DARK MACHINE THE GAME — Technical Beta Test",
             "platform": "Steam",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": "2026-12-30T03:00:00Z",
             "tags": [
                 "Mecha",
@@ -3818,15 +3973,15 @@
             "id": "beautiful-light-playtest",
             "title": "Beautiful Light — Playtest (26.–28. Dez.)",
             "platform": "FirstLook",
-            "status": "Signups open",
-            "deadline": "2026-12-28T22:00:00Z",
+            "status": "Ended",
+            "deadline": "2026-12-29T05:00:00Z",
             "tags": [
                 "Extraction",
                 "Horror",
                 "Shooter"
             ],
-            "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Die bisher größte Runde läuft vom 26. Dezember, 16:00 Uhr MEZ, bis 28. Dezember, 23:00 Uhr MEZ über Steam: Zugang auf der Steam-Seite anfordern, rund 20.000 neue Spieler werden im Verlauf des Tests ausgewählt. Achtung: technischer Playtest, kein Streaming erlaubt. Der Early Access wurde auf Q3 2027 verschoben.",
-            "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. Its biggest round yet runs December 26 at 10 AM ET to December 28 at 5 PM ET via Steam: request access on the Steam page, with around 20,000 new players selected throughout the test. Note: this is a highly technical playtest and streaming is not allowed. Early Access has been delayed to Q3 2027.",
+            "desc_de": "PvPvE-Extraction-Shooter von Deep Worlds: Sechs Squads aus je drei Operatoren sichern ein Artefakt in einer feindseligen Horror-Umgebung – gegen andere Operatoren und spielergesteuerte Anomalien. Die bisher größte Runde läuft vom 26. Dezember, 16:00 Uhr MEZ, bis zum um sieben Stunden verlängerten Ende am 29. Dezember, 06:00 Uhr MEZ über Steam: Zugang auf der Steam-Seite anfordern, rund 20.000 neue Spieler werden im Verlauf des Tests ausgewählt. Achtung: technischer Playtest, kein Streaming erlaubt. Der Early Access wurde auf Q3 2027 verschoben.",
+            "desc_en": "A PvPvE tactical extraction shooter from Deep Worlds: six squads of three operators enter, secure and extract an artifact in a hostile, horrific environment, facing other operators and player-controlled anomalies. Its biggest round yet runs December 26 at 10 AM ET to its end, extended by seven hours, on December 29 at 05:00 UTC via Steam: request access on the Steam page, with around 20,000 new players selected throughout the test. Note: this is a highly technical playtest and streaming is not allowed. Early Access has been delayed to Q3 2027.",
             "url": "https://beautiful-light.firstlook.gg",
             "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313230/d6c1ffdbbe474c7828365e472481b00e5f239ecd/header.jpg",
             "accent": "#0F766E"
@@ -6543,5 +6698,5 @@
             "accent": "#5B21B6"
         }
     ],
-    "updated": "2026-12-28T08:39:36Z"
+    "updated": "2026-12-30T08:39:10Z"
 }
