@@ -1,6 +1,70 @@
 {
     "playtests": [
         {
+            "id": "triad-playtest-2",
+            "title": "Triad — Second Playtest (31. Dez.–11. Jan.)",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Casual",
+                "Indie",
+                "Strategy"
+            ],
+            "desc_de": "TRIAD verwandelt Schere-Stein-Papier in eine tödliche Multiplayer-Kartenparty: Spiele, kontere oder bluffe deine Freunde – und entlarve ihre Lügen. Wer eine Herausforderung verliert, muss sich selbst erschießen; zufällige Themen und Fähigkeiten halten jede Runde unberechenbar. Der zweite Steam-Playtest läuft vom 31. Dezember 2026 bis 11. Januar 2027; Zugang und Fortschritt aus dem ersten Test werden übernommen, Neueinsteiger fordern den Zugang auf der Steam-Seite an.",
+            "desc_en": "TRIAD turns rock-paper-scissors into a deadly multiplayer card party: play, counter or bluff your friends — then call out their lies. Lose a challenge and you must shoot yourself; random themes and skills keep every match unpredictable. The second Steam playtest runs from December 31, 2026 through January 11, 2027; access and save data from the first test carry over, and new players can request access on the Steam store page.",
+            "url": "https://store.steampowered.com/app/4759850/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759850/9b8d49157a03d438a629c51c76ce5a42c419b14f/header.jpg",
+            "accent": "#5B4B8A"
+        },
+        {
+            "id": "hexfire-playtest",
+            "title": "Hexfire — Playtest (bis 11. Jan.)",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Action"
+            ],
+            "desc_de": "Hexfire ist ein schneller FPS-Roguelite-Mix aus Dungeon-Crawling, Elementarmagie und zauberndem Kampf in einer mittelalterlichen Fantasywelt voller schräger Charaktere. Der Steam-Playtest läuft bereits und geht bis zum 11. Januar 2027: Zugang auf der Steam-Seite anfordern, Playtest-Build herunterladen und losspielen.",
+            "desc_en": "Hexfire is a fast-paced FPS roguelite serving up a mix of dungeon crawling, elemental magic and spell-slinging combat in a medieval fantasy world full of quirky characters. The Steam playtest is already running and runs until January 11, 2027: request access on the Steam page, download the playtest build and jump in.",
+            "url": "https://store.steampowered.com/app/5528980/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528980/add4e4459ccfde31ea26d1c80c2357ea6b7a9996/header.jpg",
+            "accent": "#E86A17"
+        },
+        {
+            "id": "a-boring-game-playtest",
+            "title": "A boring game — Playtest (bis 31. Jan.)",
+            "platform": "Steam",
+            "status": "Live now",
+            "deadline": null,
+            "tags": [
+                "Casual",
+                "Indie"
+            ],
+            "desc_de": "Warum liegt eine Fußmatte 18 Meter unter der Erde? Grabe dich durch 22 seltsame Welten, entdecke geheime Räume und löse die Rätsel in Daves Notizen – Ziel ist Amerika, 1.000 Meter gerade nach unten, und du startest mit einem Löffel. Der kostenlose Steam-Playtest ist geöffnet und läuft bis zum 31. Januar 2027; der Zugang erfolgt sofort über die Steam-Seite, ganz ohne Warten.",
+            "desc_en": "Why is there a doormat 18 metres underground? Dig through 22 strange worlds, uncover secret rooms and solve the riddles in Dave's notes — you're trying to reach America, 1,000 metres straight down, and you start with a spoon. The free Steam playtest is open until January 31, 2027, with instant access via the Steam store page and no waiting.",
+            "url": "https://store.steampowered.com/app/5685750/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685750/fa73c398b349915a248216187444ea0fadd023f9/header.jpg",
+            "accent": "#8A6D3B"
+        },
+        {
+            "id": "necrolord-playtest",
+            "title": "Necrolord — Playtest (7.–10. Jan.)",
+            "platform": "Steam",
+            "status": "Signups open",
+            "deadline": "2027-01-10T18:00:00Z",
+            "tags": [
+                "Indie",
+                "Strategy"
+            ],
+            "desc_de": "Werde zum Lich in einem Dark-Fantasy-Auto-Battler-Roguelite: Erwecke und rüste eine untote Armee aus, erkunde prozedural generierte Länder und wende Schlachten mit mächtigen Zaubern. Der öffentliche Windows-Playtest auf Steam läuft vom 7. Januar 2027, 18:00 Uhr UTC, bis 10. Januar 2027, 18:00 Uhr UTC – Zugang kannst du schon jetzt auf der Steam-Seite anfordern; wer schon einen Closed-Alpha-Key aktiviert hat, muss sich nicht erneut anmelden.",
+            "desc_en": "Become a Lich in a dark fantasy auto-battler roguelite: raise and equip an undead army, explore procedurally generated lands and turn battles with powerful spells. The public Windows playtest on Steam runs from January 7, 2027 at 18:00 UTC to January 10, 2027 at 18:00 UTC — you can request access now on the Steam store page, and anyone who already activated a Closed Alpha key does not need to sign up again.",
+            "url": "https://store.steampowered.com/app/5282860/",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282860/727cc07e739620e295bcfce6db928a9d4db41699/header.jpg",
+            "accent": "#3E5C3A"
+        },
+        {
             "id": "lost-in-trash-playtest",
             "title": "Lost In Trash — Playtest",
             "platform": "Steam",
@@ -21,7 +85,7 @@
             "id": "public-backrooms-playtest",
             "title": "Public Backrooms — Public Playtest (30. Dez.–1. Jan.)",
             "platform": "Steam",
-            "status": "Signups open",
+            "status": "Live now",
             "deadline": "2027-01-01T14:00:00Z",
             "tags": [
                 "Action",
@@ -108,7 +172,7 @@
             "id": "stagehands-crew-call-playtest",
             "title": "Stagehands! — Crew Call Playtest (28.–30. Dez.)",
             "platform": "Steam",
-            "status": "Live now",
+            "status": "Ended",
             "deadline": null,
             "tags": [
                 "Co-op",
@@ -159,7 +223,7 @@
             "id": "yaarrgh-battle-island-open-playtest",
             "title": "YAARRGH! Battle Island! — Open Playtest (31. Dez.–4. Jan.)",
             "platform": "Steam",
-            "status": "Coming soon",
+            "status": "Live now",
             "deadline": null,
             "tags": [
                 "Action",
@@ -6698,5 +6762,5 @@
             "accent": "#5B21B6"
         }
     ],
-    "updated": "2026-12-30T08:39:10Z"
+    "updated": "2026-12-31T09:15:04Z"
 }
